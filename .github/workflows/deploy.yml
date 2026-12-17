@@ -40,6 +40,9 @@ jobs:
       - name: Configure Pages
         if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
+        with:
+          # 首次部署时仓库尚未启用 Pages，由本步骤自动启用（一次性；需要 pages: write 权限，已配置）
+          enablement: true
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
