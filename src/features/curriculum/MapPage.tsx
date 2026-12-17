@@ -1,0 +1,263 @@
+/**
+ * S03 课程地图（UI 稿：Level 行 ✓/当前/🔒 + 先修锁定弹窗 S25）
+ * 三级浏览：Level（6 个）→ Unit → Lesson；解锁状态由 8.2.1 纯函数判定。
+ * 复习入口不受锁定影响（Phase 5 复习中心上线前提示）。
+ */
+import { useEffect, useMemo, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import { AppBar } from '@/components/AppBar';
+import { Button, Modal } from '@/components/ui';
+import { SproutBuddy } from '@/components/SproutBuddy';
+import { TabBar } from '@/components/TabBar';
+import { t } from '@/services/copy';
+import { course, getLessonsOfUnit, getUnitsOfLevel } from '@/services/courseData';
+import {
+  findNextLesson,
+  getLevelStatus,
+  getUnitStatus,
+  type UnlockContext,
+} from '@/services/progress/unlock';
+import { useApp } from '@/services/storage/AppContext';
+import { db } from '@/services/storage/db';
+import type { LearningSession } from '@/data/entities';
+
+type View = { kind: 'levels' } | { kind: 'units'; level: number } | { kind: 'lessons'; unitId: string };
+
+const unitEmoji: Record<number, string> = {
+  1: '👋', 2: '🪑', 3: '🎨', 4: '🔢', 5: '🐾', 6: '👨‍👩‍👧', 7: '🖐️', 8: '🍎',
+};
+
+export function MapPage() {
+  const navigate = useNavigate();
+  const { profile, settings, ready } = useApp();
+  const [completedLessonIds, setCompletedLessonIds] = useState<Set<string>>(new Set());
+  const [view, setView] = useState<View>({ kind: 'levels' });
+  const [lockModalLevel, setLockModalLevel] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (!ready || !profile) return;
+    let cancelled = false;
+    void (async () => {
+      const sessions: LearningSession[] = await db.sessions
+        .where('profileId')
+        .equals(profile.id)
+        .and((s) => s.completed === true)
+        .toArray();
+      if (!cancelled) setCompletedLessonIds(new Set(sessions.map((s) => s.lessonId)));
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [ready, profile]);
+
+  const ctx: UnlockContext = useMemo(
+    () => ({
+      completedLessonIds,
+      masteryStates: [],
+      openedUnits: settings?.openedUnits ?? [],
+    }),
+    [completedLessonIds, settings?.openedUnits],
+  );
+
+  const levels = course.levels;
+  const units = course.units;
+  const lessons = course.lessons;
+
+  const overallDone = useMemo(() => {
+    const total = course.lessons.length;
+    return total === 0 ? 0 : Math.round((completedLessonIds.size / total) * 100);
+  }, [completedLessonIds]);
+
+  if (!ready || !profile) return <div className="screen" aria-busy="true" />;
+
+  const nextLesson = findNextLesson(levels, units, lessons, ctx);
+  const currentLevel = nextLesson ? nextLesson.level : 0;
+
+  const title = view.kind === 'levels'
+    ? t('copy.map.title', undefined, settings?.zhAssist)
+    : view.kind === 'units'
+      ? `${course.levels.find((l) => l.level === view.level)?.titleZh ?? ''} · ${t('copy.map.unitsTitle', undefined, settings?.zhAssist)}`
+      : (course.units.find((u) => u.id === view.unitId)?.titleZh ?? '');
+
+  const back = () => {
+    if (view.kind === 'lessons') {
+      const unit = course.units.find((u) => u.id === view.unitId);
+      setView(unit ? { kind: 'units', level: unit.level } : { kind: 'levels' });
+    } else if (view.kind === 'units') {
+      setView({ kind: 'levels' });
+    } else {
+      navigate('/home');
+    }
+  };
+
+  return (
+    <div className="screen">
+      <AppBar title={title} backToHome={view.kind === 'levels'} onBack={back} />
+      <div className="content">
+        <div className="scroll map-path">
+          {view.kind === 'levels' && (
+            <>
+              <div className="map-hero">
+                <SproutBuddy size={56} className="bob" />
+                <div>
+                  <b>{t('copy.map.heroTitle', undefined, settings?.zhAssist)}</b>
+                  <span>
+                    {t('copy.map.heroSub', { level: currentLevel, pct: overallDone }, settings?.zhAssist)}
+                  </span>
+                </div>
+                <div className="mh-emo" aria-hidden="true">🌈</div>
+              </div>
+              {levels.map((level) => {
+                const status = getLevelStatus(level, levels, units, ctx);
+                return (
+                  <button
+                    key={level.id}
+                    className="level-row"
+                    onClick={() => (status === 'locked' ? setLockModalLevel(level.level) : setView({ kind: 'units', level: level.level }))}
+                  >
+                    <div className={`level-node ${status}`}>
+                      {status === 'done' ? '✓' : status === 'locked' ? '🔒' : level.emoji}
+                    </div>
+                    <div className="level-info">
+                      <div className="lt">{level.titleZh} · {level.title}</div>
+                      <div className="ld">{level.description}</div>
+                      <div className="level-prog">
+                        <i
+                          style={{
+                            width: `${status === 'done' ? 100 : levelProgress(level, units, completedLessonIds)}%`,
+                            background: status === 'done' ? 'var(--green-500)' : status === 'current' ? 'var(--orange-500)' : 'var(--locked-bg)',
+                          }}
+                        />
+                      </div>
+                    </div>
+                    <span className={`level-badge ${status === 'current' ? 'chip orange' : 'chip'}`}>
+                      {status === 'done'
+                        ? t('copy.map.done', undefined, settings?.zhAssist)
+                        : status === 'current'
+                          ? t('copy.map.continue', undefined, settings?.zhAssist)
+                          : t('copy.map.locked', undefined, settings?.zhAssist)}
+                    </span>
+                  </button>
+                );
+              })}
+            </>
+          )}
+
+          {view.kind === 'units' && (
+            <>
+              <div className="map-hero">
+                <span aria-hidden="true" style={{ fontSize: 40 }}>🌱</span>
+                <div>
+                  <b>{course.levels.find((l) => l.level === view.level)?.titleZh}</b>
+                  <span>{course.levels.find((l) => l.level === view.level)?.description}</span>
+                </div>
+              </div>
+              {getUnitsOfLevel(view.level).map((unit) => {
+                const status = getUnitStatus(unit, units, levels, ctx);
+                const doneCount = unit.lessonIds.filter((id) => completedLessonIds.has(id)).length;
+                return (
+                  <button
+                    key={unit.id}
+                    className="level-row"
+                    onClick={() => (status === 'locked' ? setLockModalLevel(view.level) : setView({ kind: 'lessons', unitId: unit.id }))}
+                  >
+                    <div className={`level-node ${status === 'done' ? 'done' : status === 'locked' ? 'lock' : status === 'current' ? 'now' : ''}`}>
+                      {status === 'done' ? '✓' : status === 'locked' ? '🔒' : unitEmoji[unit.order] ?? '📚'}
+                    </div>
+                    <div className="level-info">
+                      <div className="lt">{unit.titleZh} · {unit.title}</div>
+                      <div className="ld">
+                        {t('copy.map.lessonsUnit', { n: unit.lessonIds.length }, settings?.zhAssist)}
+                        {doneCount > 0 ? ` · ${doneCount}/${unit.lessonIds.length}` : ''}
+                      </div>
+                    </div>
+                    <span className={`level-badge ${status === 'current' ? 'chip orange' : 'chip'}`}>
+                      {status === 'done'
+                        ? t('copy.map.unitDone', undefined, settings?.zhAssist)
+                        : status === 'current'
+                          ? t('copy.map.unitNow', undefined, settings?.zhAssist)
+                          : status === 'upcoming'
+                            ? t('copy.map.unitUpcoming', undefined, settings?.zhAssist)
+                            : t('copy.map.unitLocked', undefined, settings?.zhAssist)}
+                    </span>
+                  </button>
+                );
+              })}
+            </>
+          )}
+
+          {view.kind === 'lessons' && (
+            <>
+              {getLessonsOfUnit(view.unitId).map((lesson) => {
+                const done = completedLessonIds.has(lesson.lessonId);
+                return (
+                  <button key={lesson.lessonId} className="level-row" onClick={() => navigate(`/lesson/${lesson.lessonId}`)}>
+                    <div className={`level-node ${done ? 'done' : 'now'}`}>{done ? '✓' : lesson.order}</div>
+                    <div className="level-info">
+                      <div className="lt">{lesson.title}</div>
+                      <div className="ld">
+                        {t('copy.detail.minutes', { m: lesson.estimatedMinutes }, settings?.zhAssist)} ·{' '}
+                        {t('copy.map.objectivesCount', { n: lesson.learningObjectives.length }, settings?.zhAssist)}
+                      </div>
+                    </div>
+                    <span className={`level-badge ${done ? 'chip' : 'chip orange'}`}>
+                      {done ? t('copy.map.done', undefined, settings?.zhAssist) : t('copy.map.continue', undefined, settings?.zhAssist)}
+                    </span>
+                  </button>
+                );
+              })}
+            </>
+          )}
+        </div>
+      </div>
+
+      <TabBar active="map" />
+
+      {lockModalLevel !== null && (
+        <Modal onClose={() => setLockModalLevel(null)} ariaLabel="先修锁定说明">
+          <div className="m-em" style={{ marginBottom: -4 }}>🌱</div>
+          <h3 style={{ textAlign: 'left' }}>{t('copy.lock.title', undefined, settings?.zhAssist)}</h3>
+          <p style={{ marginBottom: 12, textAlign: 'left' }}>
+            {t('copy.lock.body', { level: `Level ${lockModalLevel}`, prev: `Level ${lockModalLevel - 1}`, pct: '80' }, settings?.zhAssist)}
+          </p>
+          <div
+            style={{
+              background: 'var(--green-050)',
+              borderRadius: 18,
+              padding: '14px 18px',
+              fontSize: 18,
+              fontWeight: 600,
+              color: 'var(--ink-700)',
+              lineHeight: 1.6,
+              marginBottom: 12,
+              textAlign: 'left',
+            }}
+          >
+            {t('copy.lock.note1', undefined, settings?.zhAssist)}
+            <br />
+            {t('copy.lock.note2', undefined, settings?.zhAssist)}
+          </div>
+          <div className="row" style={{ justifyContent: 'flex-end' }}>
+            <Button variant="ghost" size="sm" onClick={() => setLockModalLevel(null)}>
+              {t('copy.lock.gotIt', undefined, settings?.zhAssist)}
+            </Button>
+            <Button size="sm" onClick={() => { setLockModalLevel(null); navigate(`/lesson/${nextLesson?.lessonId ?? ''}`); }}>
+              {t('copy.lock.goCurrent', undefined, settings?.zhAssist)}
+            </Button>
+          </div>
+        </Modal>
+      )}
+    </div>
+  );
+}
+
+/** Level 进度：已定义课程中完成的课占比（规划总量仅在描述中展示） */
+function levelProgress(
+  level: { level: number },
+  units: readonly { level: number; lessonIds: readonly string[] }[],
+  completedLessonIds: ReadonlySet<string>,
+): number {
+  const lessonIds = units.filter((u) => u.level === level.level).flatMap((u) => u.lessonIds);
+  if (lessonIds.length === 0) return 0;
+  return Math.round((lessonIds.filter((id) => completedLessonIds.has(id)).length / lessonIds.length) * 100);
+}

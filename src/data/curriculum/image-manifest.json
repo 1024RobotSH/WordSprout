@@ -1,0 +1,18 @@
+{
+  "$schema": "../schemas/image-manifest.schema.json",
+  "version": 1,
+  "images": [
+    { "imageId": "img_C01_word_hello_v1", "categoryId": "C01", "wordId": "word_hello", "file": "img_C01_word_hello_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C01_word_bye_v1", "categoryId": "C01", "wordId": "word_bye", "file": "img_C01_word_bye_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C01_word_thank_you_v1", "categoryId": "C01", "wordId": "word_thank_you", "file": "img_C01_word_thank_you_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C01_word_please_v1", "categoryId": "C01", "wordId": "word_please", "file": "img_C01_word_please_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C08_word_cat_v1", "categoryId": "C08", "wordId": "word_cat", "file": "img_C08_word_cat_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C08_word_dog_v1", "categoryId": "C08", "wordId": "word_dog", "file": "img_C08_word_dog_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C09_word_bird_v1", "categoryId": "C09", "wordId": "word_bird", "file": "img_C09_word_bird_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C08_word_fish_v1", "categoryId": "C08", "wordId": "word_fish", "file": "img_C08_word_fish_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C10_word_apple_v1", "categoryId": "C10", "wordId": "word_apple", "file": "img_C10_word_apple_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C10_word_banana_v1", "categoryId": "C10", "wordId": "word_banana", "file": "img_C10_word_banana_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C03_word_red_v1", "categoryId": "C03", "wordId": "word_red", "file": "img_C03_word_red_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C03_word_blue_v1", "categoryId": "C03", "wordId": "word_blue", "file": "img_C03_word_blue_v1.png", "size": 512, "status": "draft", "version": 1 }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://wordsprout.app/schemas/knowledge-points.schema.json",
+  "title": "知识点清单（PRD 4.2 / 10.4.1）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "points"
+  ],
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1
+    },
+    "points": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "domain",
+          "skill",
+          "title",
+          "level",
+          "prerequisites",
+          "checkpoint"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^kp:[a-z0-9_.]+$"
+          },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "letter",
+              "phonics",
+              "word",
+              "phonemic",
+              "sentence",
+              "story",
+              "speak",
+              "use"
+            ]
+          },
+          "skill": {
+            "type": "string",
+            "enum": [
+              "listening",
+              "speaking",
+              "phonological",
+              "phonics",
+              "reading",
+              "languageUse"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 5
+          },
+          "prerequisites": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "checkpoint": {
+            "type": "boolean"
+          },
+          "refId": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "$schema": {
+      "type": "string"
+    }
+  }
+}

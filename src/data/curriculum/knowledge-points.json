@@ -1,0 +1,188 @@
+{
+  "$schema": "../schemas/knowledge-points.schema.json",
+  "version": 1,
+  "points": [
+    {
+      "id": "kp:word.word_hello",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hello",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": true,
+      "refId": "word_hello",
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bye",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bye",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": true,
+      "refId": "word_bye",
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_thank_you",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 thank you",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_thank_you",
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_please",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 please",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_please",
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cat",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": true,
+      "refId": "word_cat",
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_dog",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dog",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": true,
+      "refId": "word_dog",
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bird",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bird",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bird",
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_fish",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fish",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_fish",
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_apple",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 apple",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": true,
+      "refId": "word_apple",
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_banana",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 banana",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": true,
+      "refId": "word_banana",
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_red",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 red",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": true,
+      "refId": "word_red",
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_blue",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 blue",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": true,
+      "refId": "word_blue",
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.s.sound",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母音 /s/",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": true,
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.s.name",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母名称 S",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.s.form",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母形状 Ss",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonemic.rhyme",
+      "domain": "phonemic",
+      "skill": "phonological",
+      "title": "押韵辨别",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:speak.greeting",
+      "domain": "speak",
+      "skill": "speaking",
+      "title": "问候表达 Hello / Bye",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    }
+  ]
+}

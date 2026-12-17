@@ -1,0 +1,488 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://wordsprout.app/schemas/curriculum.schema.json",
+  "title": "课程结构（PRD 6.2 / 10.4.1）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "version",
+    "title",
+    "levels",
+    "releaseBatch",
+    "units",
+    "lessons"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string"
+    },
+    "releaseBatch": {
+      "type": "string"
+    },
+    "updatedAt": {
+      "type": "string"
+    },
+    "levels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "level",
+          "title",
+          "titleZh",
+          "emoji",
+          "unitCount",
+          "lessonCount",
+          "plannedWordCount",
+          "checkpointIds",
+          "description"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^L[0-5]$"
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 5
+          },
+          "title": {
+            "type": "string"
+          },
+          "titleZh": {
+            "type": "string"
+          },
+          "emoji": {
+            "type": "string"
+          },
+          "unitCount": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "lessonCount": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "plannedWordCount": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "checkpointIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "level",
+          "title",
+          "titleZh",
+          "order",
+          "lessonIds",
+          "checkpointIds"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 5
+          },
+          "title": {
+            "type": "string"
+          },
+          "titleZh": {
+            "type": "string"
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "lessonIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "checkpointIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "updatedAt": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "lessons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "lessonId",
+          "title",
+          "level",
+          "unitId",
+          "order",
+          "estimatedMinutes",
+          "learningObjectives",
+          "primarySkills",
+          "secondarySkills",
+          "prerequisites",
+          "parentTip",
+          "teachingScript",
+          "vocabulary",
+          "graphemes",
+          "phonemes",
+          "media",
+          "activities",
+          "answerFeedback",
+          "completionCriteria",
+          "reviewPlan",
+          "contentReview"
+        ],
+        "properties": {
+          "lessonId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 5
+          },
+          "unitId": {
+            "type": "string"
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "estimatedMinutes": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30
+          },
+          "learningObjectives": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "primarySkills": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "listening",
+                "speaking",
+                "phonological",
+                "phonics",
+                "reading",
+                "languageUse"
+              ]
+            }
+          },
+          "secondarySkills": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "listening",
+                "speaking",
+                "phonological",
+                "phonics",
+                "reading",
+                "languageUse"
+              ]
+            }
+          },
+          "prerequisites": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "parentTip": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "teachingScript": {
+            "type": "string"
+          },
+          "vocabulary": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "graphemes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "phonemes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "media": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "activities": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "activityId",
+                "lessonId",
+                "gCode",
+                "type",
+                "difficulty",
+                "knowledgePointIds",
+                "primarySkill",
+                "feedback",
+                "hintSteps",
+                "config"
+              ],
+              "properties": {
+                "activityId": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "lessonId": {
+                  "type": "string"
+                },
+                "gCode": {
+                  "type": "string",
+                  "enum": [
+                    "G01",
+                    "G02",
+                    "G03",
+                    "G04",
+                    "G05",
+                    "G06",
+                    "G07",
+                    "G08",
+                    "G09",
+                    "G10",
+                    "G11",
+                    "G12",
+                    "G13",
+                    "G14",
+                    "G15",
+                    "G16",
+                    "G17",
+                    "G18",
+                    "G19",
+                    "G20",
+                    "G21",
+                    "G22",
+                    "G23"
+                  ]
+                },
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "listen_choose_image",
+                    "look_choose_word",
+                    "sound_to_letter",
+                    "upper_lower_match",
+                    "rhyme_detective",
+                    "first_sound",
+                    "word_builder",
+                    "sound_boxes",
+                    "word_match",
+                    "look_speak",
+                    "listen_choose_scene",
+                    "word_hunt",
+                    "spot_difference",
+                    "story_sequence",
+                    "story_explorer",
+                    "match_clear",
+                    "sort_it",
+                    "word_hunt_plus",
+                    "shadow_match",
+                    "balloon_spell",
+                    "word_chain",
+                    "role_play",
+                    "letter_trace"
+                  ]
+                },
+                "difficulty": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 5
+                },
+                "knowledgePointIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "primarySkill": {
+                  "type": "string",
+                  "enum": [
+                    "listening",
+                    "speaking",
+                    "phonological",
+                    "phonics",
+                    "reading",
+                    "languageUse"
+                  ]
+                },
+                "promptAudio": {
+                  "type": "string"
+                },
+                "promptText": {
+                  "type": "string"
+                },
+                "promptImage": {
+                  "type": "string"
+                },
+                "options": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "answer": {
+                  "type": "string"
+                },
+                "feedback": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "correct",
+                    "retry"
+                  ],
+                  "properties": {
+                    "correct": {
+                      "type": "string"
+                    },
+                    "retry": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "hintSteps": {
+                  "type": "array",
+                  "maxItems": 2,
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "replay_prompt",
+                      "narrow_options"
+                    ]
+                  }
+                },
+                "config": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "answerFeedback": {
+            "type": "object"
+          },
+          "completionCriteria": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "minActivitiesCompleted",
+              "allowRetry"
+            ],
+            "properties": {
+              "minActivitiesCompleted": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "allowRetry": {
+                "type": "boolean"
+              }
+            }
+          },
+          "reviewPlan": {
+            "type": "string"
+          },
+          "contentReview": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "reviewer",
+              "reviewedAt",
+              "version"
+            ],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "draft",
+                  "reviewed"
+                ]
+              },
+              "reviewer": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "reviewedAt": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "version": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "$schema": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schemas/audio-scripts.schema.json",
+  "version": 1,
+  "scripts": [
+    { "audioId": "word_hello", "type": "word", "text": "hello", "accent": "en-US", "status": "draft", "version": 1 },
+    { "audioId": "word_hello", "type": "word", "text": "hello", "accent": "en-GB", "status": "draft", "version": 1 },
+    { "audioId": "word_bye", "type": "word", "text": "bye", "accent": "en-US", "status": "draft", "version": 1 },
+    { "audioId": "word_bye", "type": "word", "text": "bye", "accent": "en-GB", "status": "draft", "version": 1 },
+    { "audioId": "word_thank_you", "type": "word", "text": "thank you", "accent": "en-US", "status": "draft", "version": 1 },
+    { "audioId": "word_thank_you", "type": "word", "text": "thank you", "accent": "en-GB", "status": "draft", "version": 1 },
+    { "audioId": "word_please", "type": "word", "text": "please", "accent": "en-US", "status": "draft", "version": 1 },
+    { "audioId": "word_please", "type": "word", "text": "please", "accent": "en-GB", "status": "draft", "version": 1 },
+    { "audioId": "word_cat", "type": "word", "text": "cat", "accent": "en-US", "status": "draft", "version": 1 },
+    { "audioId": "word_cat", "type": "word", "text": "cat", "accent": "en-GB", "status": "draft", "version": 1 },
+    { "audioId": "word_dog", "type": "word", "text": "dog", "accent": "en-US", "status": "draft", "version": 1 },
+    { "audioId": "word_dog", "type": "word", "text": "dog", "accent": "en-GB", "status": "draft", "version": 1 },
+    { "audioId": "word_bird", "type": "word", "text": "bird", "accent": "en-US", "status": "draft", "version": 1 },
+    { "audioId": "word_bird", "type": "word", "text": "bird", "accent": "en-GB", "status": "draft", "version": 1 },
+    { "audioId": "word_fish", "type": "word", "text": "fish", "accent": "en-US", "status": "draft", "version": 1 },
+    { "audioId": "word_fish", "type": "word", "text": "fish", "accent": "en-GB", "status": "draft", "version": 1 },
+    { "audioId": "word_apple", "type": "word", "text": "apple", "accent": "en-US", "status": "draft", "version": 1 },
+    { "audioId": "word_apple", "type": "word", "text": "apple", "accent": "en-GB", "status": "draft", "version": 1 },
+    { "audioId": "word_banana", "type": "word", "text": "banana", "accent": "en-US", "status": "draft", "version": 1 },
+    { "audioId": "word_banana", "type": "word", "text": "banana", "accent": "en-GB", "status": "draft", "version": 1 },
+    { "audioId": "word_red", "type": "word", "text": "red", "accent": "en-US", "status": "draft", "version": 1 },
+    { "audioId": "word_red", "type": "word", "text": "red", "accent": "en-GB", "status": "draft", "version": 1 },
+    { "audioId": "word_blue", "type": "word", "text": "blue", "accent": "en-US", "status": "draft", "version": 1 },
+    { "audioId": "word_blue", "type": "word", "text": "blue", "accent": "en-GB", "status": "draft", "version": 1 }
+  ]
+}

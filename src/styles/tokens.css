@@ -1,0 +1,102 @@
+/* ============================================================
+   芽语 WordSprout · 设计令牌（DESIGN TOKENS）
+   来源：docs/WordSprout-UI-Kit.html V2.2 —— 全部为确定值，逐项移植
+   ============================================================ */
+:root {
+  /* 品牌绿 Sprout */
+  --green-700: #2f7d57;
+  --green-600: #358a61;
+  --green-500: #3f9a6d;
+  --green-400: #5cb88a;
+  --green-200: #b9e4cc;
+  --green-100: #e7f5ec;
+  --green-050: #f3faf5;
+  /* 墨色 Ink（V2.2 对比度修订） */
+  --ink-900: #173a2b;
+  --ink-700: #335744;
+  --ink-500: #55705f;
+  --ink-300: #a9beb0;
+  /* 天空蓝 Sky */
+  --blue-500: #5eb4d8;
+  --blue-400: #7fc9e5;
+  --blue-100: #e7f5fb;
+  /* 暖杏橙 Apricot */
+  --orange-500: #f2a24a;
+  --orange-400: #f6b76e;
+  --orange-100: #fff1e0;
+  /* 星星金 Gold */
+  --gold: #f7c548;
+  --gold-100: #fff6db;
+  /* 语义色（V2.2 对比度修订） */
+  --success: #276b4a;
+  --success-bg: #e7f5ec;
+  --warn: #e9a23b;
+  --warn-bg: #fff1e0;
+  --gentle-error: #e08474;
+  --gentle-error-bg: #fcede9;
+  --locked: #b7c6bc;
+  --locked-bg: #eef3ef;
+  --locked-ink: #5a7265;
+  /* 中性 */
+  --cream: #fffcf4;
+  --white: #ffffff;
+  --line: #e4ede6;
+  --line-2: #d4e2d9;
+  /* 渐变（替代纯白背景） */
+  --grad-page: linear-gradient(165deg, #fffdf4 0%, #f3faf3 48%, #e8f4fa 100%);
+  --grad-card: linear-gradient(152deg, #fffef8 0%, #f5faf4 55%, #eef7f1 100%);
+  --grad-green: linear-gradient(150deg, #2f7d57 0%, #3a9166 100%);
+  --grad-forest: linear-gradient(150deg, #256a49 0%, #2f7d57 100%);
+  --grad-blue: linear-gradient(150deg, #5eb4d8 0%, #8fd3ea 100%);
+  --grad-blue-deep: linear-gradient(150deg, #1b6f8c 0%, #217c9c 100%);
+  --grad-orange: linear-gradient(150deg, #f2a24a 0%, #f7be7e 100%);
+  --grad-tile-g: linear-gradient(150deg, #e7f5ec 0%, #d3eddd 100%);
+  --grad-tile-b: linear-gradient(150deg, #e7f5fb 0%, #d3ecf8 100%);
+  --grad-tile-o: linear-gradient(150deg, #fff1e0 0%, #ffe7cc 100%);
+  --grad-tile-sun: linear-gradient(140deg, #fff6dc 0%, #ffebb8 100%);
+  --grad-soft-mint: linear-gradient(140deg, #e9f7ee 0%, #d6f0df 46%, #fff2cc 100%);
+  --grad-soft-sky: linear-gradient(140deg, #e3f3fb 0%, #e6f6ee 56%, #fff3d6 100%);
+  --grad-soft-sun: linear-gradient(140deg, #fff4d8 0%, #e7f5ec 56%, #dff1f8 100%);
+  --grad-surface: linear-gradient(160deg, #fffef9 0%, #f1f8f3 100%);
+  --shadow: 0 10px 30px rgba(23, 58, 43, 0.1);
+  --shadow-sm: 0 4px 14px rgba(23, 58, 43, 0.08);
+  /* 圆角 */
+  --r-card: 28px;
+  --r-panel: 22px;
+  --r-btn: 999px;
+  --r-chip: 14px;
+  --r-input: 18px;
+  /* 间距（8pt 栅格） */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s6: 24px;
+  --s8: 32px;
+  --s10: 40px;
+  --s12: 48px;
+  --s16: 64px;
+  /* 字号/行高/字重（加大以适合 5–6 岁儿童阅读） */
+  --f-display: 40px/1.15 800;
+  --f-title: 32px/1.2 800;
+  --f-card: 26px/1.25 800;
+  --f-body: 21px/1.45 600;
+  --f-body-b: 21px/1.45 800;
+  --f-cap: 18px/1.4 600;
+  --f-huge: 72px/1 800;
+  --f-btn: 23px/1 800;
+  --f-letter: 64px/1 800;
+  /* 字体栈（Nunito 自托管，随包发布，见 app.css @font-face） */
+  --font: 'Nunito', -apple-system, BlinkMacSystemFont, 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+  /* V2.2 对比度修订：彩色文字在浅底 ≥ 4.5:1 */
+  --orange-ink: #8a4f12;
+  --blue-ink: #1b6985;
+  --warn-ink: #7a4e12;
+  --blue-700: #1e7898;
+  --blue-700-shadow: #155b74;
+  --danger: #b54d36;
+  --danger-dark: #8a3927;
+  /* 教学字母体（Andika 单层 a / g） */
+  --font-letter: 'Andika', 'Nunito', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}

@@ -1,0 +1,58 @@
+# 芽语 WordSprout · GitHub Actions → GitHub Pages（PRD 10.12）
+# push 到 main 自动发布；PR 只跑检查不部署；workflow_dispatch 支持手动重跑（回滚用）。
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      # 质量门禁（PRD 12.8 顺序）：任一失败即中止，不发布
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run test
+      - run: npm run validate:content
+      - run: npm run validate:assets
+      # 生产构建（仅收录审核通过内容；产物输出 dist/）
+      - run: npm run build
+        env:
+          VITE_BASE: /WordSprout/
+      - name: Configure Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

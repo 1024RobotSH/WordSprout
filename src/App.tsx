@@ -1,0 +1,43 @@
+/**
+ * 路由（HashRouter：GitHub Pages 无服务端重写，深链刷新不 404，PRD 10.12）
+ * 主线：引导页 → 首页 → 课程地图 → 课程详情（播放器 Phase 2）
+ * 家长线：长按 2 秒 → 家长验证门 → 家长中心 → 学习设置
+ */
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { ToastProvider } from '@/components/Toast';
+import { AppProvider, useApp } from '@/services/storage/AppContext';
+import { OnboardingPage } from '@/features/home/OnboardingPage';
+import { HomePage } from '@/features/home/HomePage';
+import { MapPage } from '@/features/curriculum/MapPage';
+import { LessonDetailPage } from '@/features/curriculum/LessonDetailPage';
+import { ParentGatePage } from '@/features/parent/ParentGatePage';
+import { ParentCenterPage } from '@/features/parent/ParentCenterPage';
+import { SettingsPage } from '@/features/parent/SettingsPage';
+
+function RootRedirect() {
+  const { ready, settings } = useApp();
+  if (!ready) return <div className="screen" aria-busy="true" />;
+  return <Navigate to={settings?.onboardingDone ? '/home' : '/onboarding'} replace />;
+}
+
+export default function App() {
+  return (
+    <AppProvider>
+      <ToastProvider>
+        <HashRouter>
+          <Routes>
+            <Route path="/" element={<RootRedirect />} />
+            <Route path="/onboarding" element={<OnboardingPage />} />
+            <Route path="/home" element={<HomePage />} />
+            <Route path="/map" element={<MapPage />} />
+            <Route path="/lesson/:lessonId" element={<LessonDetailPage />} />
+            <Route path="/parent-gate" element={<ParentGatePage />} />
+            <Route path="/parent" element={<ParentCenterPage />} />
+            <Route path="/parent/settings" element={<SettingsPage />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </HashRouter>
+      </ToastProvider>
+    </AppProvider>
+  );
+}

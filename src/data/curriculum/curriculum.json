@@ -1,0 +1,228 @@
+{
+  "$schema": "../schemas/curriculum.schema.json",
+  "id": "wordsprout-course",
+  "version": "0.1.0",
+  "title": "芽语 WordSprout 课程",
+  "releaseBatch": "dev",
+  "updatedAt": "2026-12-17T00:00:00+08:00",
+  "levels": [
+    {
+      "id": "L0",
+      "level": 0,
+      "title": "Sounds & Words",
+      "titleZh": "英语声音启蒙",
+      "emoji": "🌱",
+      "unitCount": 8,
+      "lessonCount": 16,
+      "plannedWordCount": 90,
+      "checkpointIds": [
+        "kp:word.word_hello", "kp:word.word_bye", "kp:word.word_cat", "kp:word.word_dog",
+        "kp:word.word_apple", "kp:word.word_banana", "kp:word.word_red", "kp:word.word_blue"
+      ],
+      "description": "问候 / 颜色 / 动物 · 8 单元 16 课"
+    },
+    {
+      "id": "L1",
+      "level": 1,
+      "title": "Letters & Sounds",
+      "titleZh": "字母与字母音",
+      "emoji": "🔤",
+      "unitCount": 4,
+      "lessonCount": 30,
+      "plannedWordCount": 36,
+      "checkpointIds": ["kp:letter.s.sound"],
+      "description": "s a t i p n · 4 单元 30 课"
+    },
+    {
+      "id": "L2",
+      "level": 2,
+      "title": "First Phonics",
+      "titleZh": "初级自然拼读",
+      "emoji": "🧩",
+      "unitCount": 8,
+      "lessonCount": 12,
+      "plannedWordCount": 54,
+      "checkpointIds": [],
+      "description": "CVC / 短元音 · 8 单元 12 课"
+    },
+    {
+      "id": "L3",
+      "level": 3,
+      "title": "More Phonics",
+      "titleZh": "扩展自然拼读",
+      "emoji": "🌊",
+      "unitCount": 12,
+      "lessonCount": 16,
+      "plannedWordCount": 150,
+      "checkpointIds": [],
+      "description": "二合字母 / 辅音连缀 · 12 单元 16 课"
+    },
+    {
+      "id": "L4",
+      "level": 4,
+      "title": "Advanced & Reading",
+      "titleZh": "进阶规则与初级阅读",
+      "emoji": "📖",
+      "unitCount": 4,
+      "lessonCount": 12,
+      "plannedWordCount": 120,
+      "checkpointIds": [],
+      "description": "Magic E / 短句 · 4 单元 12 课"
+    },
+    {
+      "id": "L5",
+      "level": 5,
+      "title": "Reading & Speaking",
+      "titleZh": "阅读与表达",
+      "emoji": "🌟",
+      "unitCount": 4,
+      "lessonCount": 8,
+      "plannedWordCount": 84,
+      "checkpointIds": [],
+      "description": "原创故事 · 4 单元 8 课"
+    }
+  ],
+  "units": [
+    {
+      "id": "u0-1",
+      "level": 0,
+      "title": "Hello!",
+      "titleZh": "你好！",
+      "order": 1,
+      "lessonIds": ["l0-1-1"],
+      "checkpointIds": ["kp:word.word_hello", "kp:word.word_bye", "kp:word.word_thank_you", "kp:word.word_please"],
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "u0-2",
+      "level": 0,
+      "title": "My Classroom",
+      "titleZh": "我的教室",
+      "order": 2,
+      "lessonIds": [],
+      "checkpointIds": [],
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "u0-3",
+      "level": 0,
+      "title": "Colors",
+      "titleZh": "颜色",
+      "order": 3,
+      "lessonIds": [],
+      "checkpointIds": ["kp:word.word_red", "kp:word.word_blue"],
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "u0-4",
+      "level": 0,
+      "title": "Numbers",
+      "titleZh": "数字",
+      "order": 4,
+      "lessonIds": [],
+      "checkpointIds": [],
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "u0-5",
+      "level": 0,
+      "title": "Animals",
+      "titleZh": "动物",
+      "order": 5,
+      "lessonIds": [],
+      "checkpointIds": ["kp:word.word_cat", "kp:word.word_dog", "kp:word.word_bird", "kp:word.word_fish"],
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "u0-6",
+      "level": 0,
+      "title": "My Family",
+      "titleZh": "我的家庭",
+      "order": 6,
+      "lessonIds": [],
+      "checkpointIds": [],
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "u0-7",
+      "level": 0,
+      "title": "My Body",
+      "titleZh": "我的身体",
+      "order": 7,
+      "lessonIds": [],
+      "checkpointIds": [],
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "u0-8",
+      "level": 0,
+      "title": "Food & Fruit",
+      "titleZh": "食物与水果",
+      "order": 8,
+      "lessonIds": [],
+      "checkpointIds": ["kp:word.word_apple", "kp:word.word_banana"],
+      "updatedAt": "2026-12-17T00:00:00+08:00"
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "l0-1-1",
+      "title": "Hello!",
+      "level": 0,
+      "unitId": "u0-1",
+      "order": 1,
+      "estimatedMinutes": 8,
+      "learningObjectives": ["kp:word.word_hello", "kp:word.word_bye", "kp:speak.greeting"],
+      "primarySkills": ["listening"],
+      "secondarySkills": ["speaking"],
+      "prerequisites": [],
+      "parentTip": "陪孩子听 hello 和 bye，一起挥挥手打招呼；孩子愿意模仿声音就很好，不要求马上会说。",
+      "teachingScript": "① 播放 hello 音频，挥手打招呼；② 播放 bye 音频，挥手告别；③ 让孩子听两遍后跟着做动作；④ 活动：听音寻图找出 hello。",
+      "vocabulary": ["word_hello", "word_bye"],
+      "graphemes": [],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l0-1-1-listen",
+          "lessonId": "l0-1-1",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:word.word_hello"],
+          "primarySkill": "listening",
+          "promptAudio": "word_hello",
+          "options": ["img_C01_word_hello_v1", "img_C01_word_bye_v1", "img_C01_word_please_v1"],
+          "answer": "img_C01_word_hello_v1",
+          "feedback": { "correct": "Great listening!", "retry": "Listen one more time." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        },
+        {
+          "activityId": "act-l0-1-1-choose",
+          "lessonId": "l0-1-1",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:word.word_bye"],
+          "primarySkill": "reading",
+          "promptImage": "img_C01_word_bye_v1",
+          "options": ["bye", "hello", "please"],
+          "answer": "bye",
+          "feedback": { "correct": "Well done!", "retry": "Let's try again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": { "minActivitiesCompleted": 1, "allowRetry": true },
+      "reviewPlan": "次日复习 hello / bye：听音寻图 + 情景问候。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    }
+  ]
+}

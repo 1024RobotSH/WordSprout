@@ -1,0 +1,78 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://wordsprout.app/schemas/audio-scripts.schema.json",
+  "title": "音频脚本清单 audio-scripts.json（PRD 12.7 / 12.5）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "scripts"
+  ],
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1
+    },
+    "scripts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "audioId",
+          "type",
+          "text",
+          "accent",
+          "status",
+          "version"
+        ],
+        "properties": {
+          "audioId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "phoneme",
+              "word",
+              "sentence",
+              "instruction",
+              "story"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ipa": {
+            "type": "string"
+          },
+          "accent": {
+            "type": "string",
+            "enum": [
+              "en-US",
+              "en-GB"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "draft",
+              "pending",
+              "approved",
+              "deprecated"
+            ]
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "$schema": {
+      "type": "string"
+    }
+  }
+}

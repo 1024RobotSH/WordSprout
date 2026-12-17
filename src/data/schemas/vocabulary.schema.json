@@ -1,0 +1,145 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://wordsprout.app/schemas/vocabulary.schema.json",
+  "title": "芽语词汇库（PRD 12.2）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "complete",
+    "words"
+  ],
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1
+    },
+    "complete": {
+      "type": "boolean",
+      "description": "词库是否已全量录入；为 true 时校验总数必须等于 534（PRD 12.2 唯一性约束）"
+    },
+    "words": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "word",
+          "meaningZh",
+          "category",
+          "image",
+          "audio",
+          "decodableAt",
+          "vocabularyType",
+          "accents",
+          "reviewed"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^word_[a-z0-9_]+$"
+          },
+          "word": {
+            "type": "string",
+            "minLength": 1
+          },
+          "meaningZh": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "C01",
+              "C02",
+              "C03",
+              "C04",
+              "C05",
+              "C06",
+              "C07",
+              "C08",
+              "C09",
+              "C10",
+              "C11",
+              "C12",
+              "C13",
+              "C14",
+              "C15",
+              "C16",
+              "C17",
+              "C18",
+              "C19",
+              "C20",
+              "C21",
+              "C22",
+              "C23",
+              "C24",
+              "C25",
+              "C26",
+              "C27",
+              "C28"
+            ]
+          },
+          "image": {
+            "type": "string",
+            "minLength": 1
+          },
+          "audio": {
+            "type": "string",
+            "minLength": 1
+          },
+          "emoji": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "phonemes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "graphemes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "decodableAt": {
+            "type": "string"
+          },
+          "vocabularyType": {
+            "type": "string",
+            "enum": [
+              "decodable",
+              "taught_sight_word",
+              "story_word",
+              "listening_only"
+            ]
+          },
+          "accents": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "en-US",
+                "en-GB"
+              ]
+            }
+          },
+          "reviewed": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "$schema": {
+      "type": "string"
+    }
+  }
+}
