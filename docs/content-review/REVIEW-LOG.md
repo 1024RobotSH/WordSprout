@@ -53,6 +53,14 @@
 | l1-3-7 | Group 3 Review | draft | — | — | Phase 6.3 新增（G03×2 + G09） |
 | l2-3-1 | Blend with o | draft | — | — | Phase 6.3 新增；CVC 目标词须逐词核验 |
 | l2-3-2 | Blend with u | draft | — | — | Phase 6.3 新增；CVC 目标词须逐词核验 |
+| l1-4-1 | Letter Jj | draft | — | — | Phase 6.4 新增；音素须逐条人工核验 |
+| l1-4-2 | Letter Qq | draft | — | — | Phase 6.4 新增 |
+| l1-4-3 | Letter Vv | draft | — | — | Phase 6.4 新增 |
+| l1-4-4 | Letter Ww | draft | — | — | Phase 6.4 新增 |
+| l1-4-5 | Letter Xx | draft | — | — | Phase 6.4 新增 |
+| l1-4-6 | Letter Yy | draft | — | — | Phase 6.4 新增 |
+| l1-4-7 | Letter Zz | draft | — | — | Phase 6.4 新增 |
+| l1-4-8 | 26 Letters Review | draft | — | — | Phase 6.4 新增（跨组辨析 + 易混形状配对） |
 
 ## 资产（audio-scripts.json / image-manifest.json）
 

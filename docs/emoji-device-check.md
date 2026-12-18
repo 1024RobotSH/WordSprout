@@ -73,6 +73,13 @@
 | 55 | pot | 🍲 | ☐ | ☐ | Phase 6.3 新增 |
 | 56 | cup | ☕ | ☐ | ☐ | Phase 6.3 新增 |
 | 57 | nut | 🥜 | ☐ | ☐ | Phase 6.3 新增 |
+| 58 | juice | 🧃 | ☐ | ☐ | Phase 6.4 新增（Emoji 13，iOS 14.2+） |
+| 59 | queen | 👑 | ☐ | ☐ | Phase 6.4 新增 |
+| 60 | van | 🚐 | ☐ | ☐ | Phase 6.4 新增 |
+| 61 | whale | 🐳 | ☐ | ☐ | Phase 6.4 新增 |
+| 62 | fox | 🦊 | ☐ | ☐ | Phase 6.4 新增 |
+| 63 | yo-yo | 🪀 | ☐ | ☐ | Phase 6.4 新增（Emoji 12，iOS 13.2+） |
+| 64 | zebra | 🦓 | ☐ | ☐ | Phase 6.4 新增 |
 
 ## 风险与规避记录
 
