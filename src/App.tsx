@@ -10,9 +10,12 @@ import { OnboardingPage } from '@/features/home/OnboardingPage';
 import { HomePage } from '@/features/home/HomePage';
 import { MapPage } from '@/features/curriculum/MapPage';
 import { LessonDetailPage } from '@/features/curriculum/LessonDetailPage';
+import { PlayerPage } from '@/features/lesson-player/PlayerPage';
+import { CompletionPage } from '@/features/lesson-player/CompletionPage';
 import { ParentGatePage } from '@/features/parent/ParentGatePage';
 import { ParentCenterPage } from '@/features/parent/ParentCenterPage';
 import { SettingsPage } from '@/features/parent/SettingsPage';
+import { OfflinePage } from '@/features/parent/OfflinePage';
 
 function RootRedirect() {
   const { ready, settings } = useApp();
@@ -31,9 +34,12 @@ export default function App() {
             <Route path="/home" element={<HomePage />} />
             <Route path="/map" element={<MapPage />} />
             <Route path="/lesson/:lessonId" element={<LessonDetailPage />} />
+            <Route path="/lesson/:lessonId/play" element={<PlayerPage />} />
+            <Route path="/lesson/:lessonId/complete" element={<CompletionPage />} />
             <Route path="/parent-gate" element={<ParentGatePage />} />
             <Route path="/parent" element={<ParentCenterPage />} />
             <Route path="/parent/settings" element={<SettingsPage />} />
+            <Route path="/parent/offline" element={<OfflinePage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </HashRouter>

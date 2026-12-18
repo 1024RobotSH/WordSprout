@@ -4,20 +4,19 @@
  * - 开始按钮：Phase 2 课程播放器上线前给出真实提示（PRD 16.6 不做假按钮）
  */
 import { useEffect, useState } from 'react';
-import { useParams } from 'react-router-dom';
+import { useNavigate, useParams } from 'react-router-dom';
 import { AppBar } from '@/components/AppBar';
 import { Button, Chip, ParentTip, PicFrame } from '@/components/ui';
 import { t } from '@/services/copy';
 import { getLesson, getLessonWords, getKnowledgePointTitle, getUnit } from '@/services/courseData';
 import { ACTIVITY_TYPE_LABELS } from '@/data/activityTypes';
 import { useApp } from '@/services/storage/AppContext';
-import { useToast } from '@/components/Toast';
 import { db } from '@/services/storage/db';
 import type { LearningSession } from '@/data/entities';
 
 export function LessonDetailPage() {
   const { lessonId } = useParams<{ lessonId: string }>();
-  const { show } = useToast();
+  const navigate = useNavigate();
   const { profile, settings, ready } = useApp();
   const [resume, setResume] = useState<LearningSession | null>(null);
 
@@ -61,7 +60,7 @@ export function LessonDetailPage() {
   const resumeIndex = resume?.resumePoint?.activityIndex ?? -1;
 
   const start = () => {
-    show(t('copy.detail.playerComing', undefined, settings?.zhAssist));
+    navigate(`/lesson/${lesson.lessonId}/play`);
   };
 
   return (

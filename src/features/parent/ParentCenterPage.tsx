@@ -27,7 +27,7 @@ const ENTRIES: EntryDef[] = [
   { ic: '📚', nameKey: 'copy.parent.entry.customWords', descKey: 'copy.parent.entry.customWordsD', color: 'green' },
   { ic: '⚙️', nameKey: 'copy.parent.entry.settings', descKey: 'copy.parent.entry.settingsD', color: 'blue', path: '/parent/settings' },
   { ic: '💾', nameKey: 'copy.parent.entry.backup', descKey: 'copy.parent.entry.backupD', color: 'orange' },
-  { ic: '📦', nameKey: 'copy.parent.entry.offline', descKey: 'copy.parent.entry.offlineD', color: 'green' },
+  { ic: '📦', nameKey: 'copy.parent.entry.offline', descKey: 'copy.parent.entry.offlineD', color: 'green', path: '/parent/offline' },
   { ic: '🗂️', nameKey: 'copy.parent.entry.profiles', descKey: 'copy.parent.entry.profilesD', color: 'blue' },
   { ic: '💡', nameKey: 'copy.parent.entry.guide', descKey: 'copy.parent.entry.guideD', color: 'orange' },
   { ic: '❓', nameKey: 'copy.parent.entry.help', descKey: 'copy.parent.entry.helpD', color: 'green' },

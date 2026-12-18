@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"Get-ChildItem -Path 'C:\\\\Users\\\\xuyin\\\\Desktop\\\\WordSprout' -Recurse -Filter 'word_hello*.wav' -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName\")",
+      "Bash(npm run *)"
+    ]
+  }
+}
