@@ -1,6 +1,6 @@
 /**
  * 底部标签栏（UI 稿 .tabbar：🏠首页 / 🗺️地图 / 🔁复习 / 🎁宝箱 / 👨‍👩‍👧家长）
- * 复习与宝箱在后续阶段上线：点击给出真实提示，不做假跳转（PRD 16.6）。
+ * 复习中心 Phase 5 上线；宝箱在后续阶段上线：点击给出真实提示，不做假跳转（PRD 16.6）。
  */
 import { useNavigate } from 'react-router-dom';
 import { t } from '@/services/copy';
@@ -32,7 +32,7 @@ export function TabBar({ active }: { active: TabId }) {
         navigate('/map');
         break;
       case 'review':
-        show(t('copy.common.reviewComingSoon', undefined, settings?.zhAssist));
+        navigate('/review');
         break;
       case 'box':
         show(t('copy.common.boxComingSoon', undefined, settings?.zhAssist));

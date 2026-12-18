@@ -20,6 +20,9 @@ export type Difficulty = 1 | 2 | 3 | 4 | 5;
 /** 英语口音（PRD 1.6 / 8.6） */
 export type Accent = 'en-US' | 'en-GB';
 
+/** 口语观察四级标记（PRD 8.6.1：愿意模仿 / 能说单词 / 能说短语 / 能独立表达） */
+export type SpeakingLevel = 'imitate' | 'word' | 'phrase' | 'express';
+
 /** 中文辅助显示范围（PRD 10.4.1 AppSettings） */
 export type ZhAssist = 'off' | 'initial' | 'always';
 
@@ -237,6 +240,8 @@ export interface SkillEvidence {
   usedHint: boolean;
   result: AttemptResult;
   difficultyLevel: Difficulty;
+  /** 口语观察标记等级（8.6.1：仅 skill=speaking 的证据携带；家长标记四级） */
+  speakingLevel?: SpeakingLevel;
   updatedAt: string;
 }
 
@@ -253,7 +258,7 @@ export interface MasteryState {
   updatedAt: string;
 }
 
-/** 复习计划（PRD 10.4.1 ReviewSchedule） */
+/** 复习计划（PRD 10.4.1 ReviewSchedule；consecutiveCorrect 等为 7.5.1 调度状态） */
 export interface ReviewSchedule {
   id: string;
   profileId: string;
@@ -262,6 +267,12 @@ export interface ReviewSchedule {
   intervalDays: number;
   difficultyLevel: Difficulty;
   lastActivityType: GCode | null;
+  /** 连续独立正确次数（7.5.1：连续 3 次按增量延长间隔） */
+  consecutiveCorrect: number;
+  /** 最近一次活动时间（风险排序：距上次复查久者优先） */
+  lastActivityAt: string | null;
+  /** 历史错误次数（风险排序） */
+  mistakeCount: number;
   updatedAt: string;
 }
 

@@ -17,6 +17,7 @@ import {
   getUnitStatus,
   type UnlockContext,
 } from '@/services/progress/unlock';
+import type { CheckpointMastery } from '@/services/progress/checkpoint';
 import { useApp } from '@/services/storage/AppContext';
 import { db } from '@/services/storage/db';
 import type { LearningSession } from '@/data/entities';
@@ -31,6 +32,7 @@ export function MapPage() {
   const navigate = useNavigate();
   const { profile, settings, ready } = useApp();
   const [completedLessonIds, setCompletedLessonIds] = useState<Set<string>>(new Set());
+  const [masteryStates, setMasteryStates] = useState<CheckpointMastery[]>([]);
   const [view, setView] = useState<View>({ kind: 'levels' });
   const [lockModalLevel, setLockModalLevel] = useState<number | null>(null);
 
@@ -43,7 +45,12 @@ export function MapPage() {
         .equals(profile.id)
         .and((s) => s.completed === true)
         .toArray();
-      if (!cancelled) setCompletedLessonIds(new Set(sessions.map((s) => s.lessonId)));
+      // 掌握状态（7.2.1）：检查点解锁（8.2.1）以 (knowledgePointId) 取最佳等级
+      const mastery = await db.mastery.where('profileId').equals(profile.id).toArray();
+      if (!cancelled) {
+        setCompletedLessonIds(new Set(sessions.map((s) => s.lessonId)));
+        setMasteryStates(mastery.map((m) => ({ knowledgePointId: m.knowledgePointId, level: m.level })));
+      }
     })();
     return () => {
       cancelled = true;
@@ -53,10 +60,10 @@ export function MapPage() {
   const ctx: UnlockContext = useMemo(
     () => ({
       completedLessonIds,
-      masteryStates: [],
+      masteryStates,
       openedUnits: settings?.openedUnits ?? [],
     }),
-    [completedLessonIds, settings?.openedUnits],
+    [completedLessonIds, masteryStates, settings?.openedUnits],
   );
 
   const levels = course.levels;

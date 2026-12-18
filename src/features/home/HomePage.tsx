@@ -17,15 +17,21 @@ import { course, getLesson, getLessonWords, getUnit } from '@/services/courseDat
 import { buildDailyPlan, type DailyPlan } from '@/services/plan/dailyPlan';
 import { useApp } from '@/services/storage/AppContext';
 import { db } from '@/services/storage/db';
+import { getDueReviewItems, type DueReviewItem } from '@/services/review/reviewService';
+import { localDayKey } from '@/services/progress/rewards';
+import type { CheckpointMastery } from '@/services/progress/checkpoint';
 import type { LearningSession } from '@/data/entities';
 
 interface HomeData {
   completedLessonIds: Set<string>;
+  masteryStates: CheckpointMastery[];
   resumeSession: LearningSession | null;
   stars: number;
   collectedWords: number;
   todayMinutes: number;
   completedToday: number;
+  reviewItems: DueReviewItem[];
+  completedReviewToday: number;
 }
 
 export function HomePage() {
@@ -65,8 +71,15 @@ export function HomePage() {
         }, 0),
       );
       const completedToday = todaySessions.filter((s) => s.completed).length;
+      // 今日计划完整版（7.6）：到期复习清单（7.5.1）+ 当日已完成的复习任务数
+      const reviewItems = await getDueReviewItems(profile.id);
+      const completedReviewToday = rewards.filter(
+        (r) => r.reason === 'review_complete' && r.dateKey === dayKey,
+      ).length;
+      const mastery = await db.mastery.where('profileId').equals(profile.id).toArray();
+      const masteryStates = mastery.map((m) => ({ knowledgePointId: m.knowledgePointId, level: m.level }));
       if (!cancelled) {
-        setData({ completedLessonIds, resumeSession, stars, collectedWords, todayMinutes, completedToday });
+        setData({ completedLessonIds, masteryStates, resumeSession, stars, collectedWords, todayMinutes, completedToday, reviewItems, completedReviewToday });
       }
     })();
     return () => {
@@ -82,11 +95,13 @@ export function HomePage() {
       lessons: course.lessons,
       ctx: {
         completedLessonIds: data?.completedLessonIds ?? new Set(),
-        masteryStates: [],
+        masteryStates: data?.masteryStates ?? [],
         openedUnits: settings?.openedUnits ?? [],
       },
       completedToday: data?.completedToday ?? 0,
-      dueReviewCount: 0,
+      dueReviewCount: data?.reviewItems.length ?? 0,
+      reviewItems: data?.reviewItems,
+      completedReviewToday: data?.completedReviewToday ?? 0,
       todayMinutes: data?.todayMinutes ?? 0,
       dailySoftLimitMinutes: settings?.dailySoftLimitMinutes ?? 15,
       resumeSession: data?.resumeSession ?? null,
@@ -109,6 +124,7 @@ export function HomePage() {
   };
 
   const planText = (() => {
+    if (plan.reachedSoftLimit) return t('copy.home.softLimit', undefined, settings?.zhAssist);
     if (plan.studiedToday && !nextLesson) return t('copy.home.planDoneAll', undefined, settings?.zhAssist);
     const title = nextLesson ? `${nextLesson.title}` : '';
     if (plan.reviewCount > 0) {
@@ -189,7 +205,7 @@ export function HomePage() {
             <div className="big-ic">🗺️</div>
           </button>
 
-          <button className="tile blue" onClick={() => show(t('copy.common.reviewComingSoon', undefined, settings?.zhAssist))}>
+          <button className="tile blue" onClick={() => navigate('/review')}>
             <div className="tic">{zh ? '今日复习' : 'Review'}</div>
             <div className="ttl">{t('copy.home.reviewTitle', undefined, settings?.zhAssist)}</div>
             <div className="sub">
@@ -226,12 +242,4 @@ function starValue(reason: string): number {
     default:
       return 0;
   }
-}
-
-/** 本地自然日 key（YYYY-MM-DD，PRD 7.2.1：时间窗以设备本地日期为准） */
-function localDayKey(d: Date): string {
-  const y = d.getFullYear();
-  const m = String(d.getMonth() + 1).padStart(2, '0');
-  const day = String(d.getDate()).padStart(2, '0');
-  return `${y}-${m}-${day}`;
 }

@@ -1,6 +1,7 @@
 /**
  * 应用状态：档案 / 设置 / 轻提示
- * - 首次启动自动创建默认档案与设置（骨架；档案管理完整界面在后续阶段）
+ * - 多档案（PRD 8.1.1）：同一设备最多 3 个档案，数据按 profileId 隔离；
+ *   新建/切换/删除均须家长验证（入口在家长中心，路由层经家长验证门进入）
  * - 设置按档案保存；高对比度开关联动 body.hc
  * - 启动时申请 navigator.storage.persist()（PRD 10.9）
  */
@@ -20,23 +21,78 @@ import { db, KV_KEYS } from './db';
 
 const nowIso = () => new Date().toISOString();
 
+export const MAX_PROFILES = 3; // PRD 8.1.1
+
 export interface AppState {
   ready: boolean;
   profile: ChildProfile | null;
   settings: AppSettings | null;
+  profiles: ChildProfile[];
   updateSettings: (patch: Partial<AppSettings>) => Promise<void>;
   markOnboardingDone: () => Promise<void>;
   resetProfileData: () => Promise<void>;
+  /** 新建档案（≤3 个；超出返回 null）并切换过去 */
+  createProfile: (nickname: string, avatar: string) => Promise<ChildProfile | null>;
+  switchProfile: (profileId: string) => Promise<void>;
+  /** 删除档案（连带其全部数据；须调用方完成二次确认） */
+  deleteProfile: (profileId: string) => Promise<void>;
+  /** 备份恢复后重新加载当前档案（恢复可能替换了档案集合） */
+  reloadProfiles: () => Promise<void>;
 }
 
 const AppContext = createContext<AppState | null>(null);
+
+async function loadProfileState(currentId: string | undefined) {
+  let current: ChildProfile | undefined = currentId ? await db.profiles.get(currentId) : undefined;
+  if (!current) {
+    const first = await db.profiles.orderBy('updatedAt').first();
+    if (first) {
+      current = first;
+    } else {
+      const id = `profile_${Date.now()}`;
+      const profileId = id;
+      current = {
+        id,
+        nickname: '小芽',
+        avatar: '🐣',
+        createdAt: nowIso(),
+        settingsRef: `settings_${profileId}`,
+        updatedAt: nowIso(),
+      };
+      await db.profiles.add(current);
+      await db.settings.add({
+        id: current.settingsRef,
+        profileId: id,
+        ...structuredClone(DEFAULT_SETTINGS),
+        updatedAt: nowIso(),
+      });
+    }
+    await db.kv.put({ key: KV_KEYS.currentProfileId, value: current.id });
+    currentId = current.id;
+  }
+  const settingsRow = await db.settings.get(`settings_${current.id}`);
+  return { profile: current, settings: settingsRow ?? null };
+}
 
 export function AppProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
   const [profile, setProfile] = useState<ChildProfile | null>(null);
   const [settings, setSettings] = useState<AppSettings | null>(null);
+  const [profiles, setProfiles] = useState<ChildProfile[]>([]);
   const profileRef = useRef<ChildProfile | null>(null);
   profileRef.current = profile;
+
+  const refreshProfiles = useCallback(async () => {
+    setProfiles(await db.profiles.toArray());
+  }, []);
+
+  const reloadProfiles = useCallback(async () => {
+    const currentId = (await db.kv.get(KV_KEYS.currentProfileId))?.value as string | undefined;
+    const loaded = await loadProfileState(currentId);
+    setProfile(loaded.profile);
+    setSettings(loaded.settings);
+    await refreshProfiles();
+  }, [refreshProfiles]);
 
   useEffect(() => {
     let cancelled = false;
@@ -49,41 +105,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
         /* 非安全上下文（开发环境 localhost 除外）等场景下忽略 */
       }
 
-      let currentId = (await db.kv.get(KV_KEYS.currentProfileId))?.value as string | undefined;
-      let current: ChildProfile | undefined = currentId ? await db.profiles.get(currentId) : undefined;
-
-      if (!current) {
-        // 首次启动：创建默认档案（档案管理界面在后续阶段，此处保证流程可走通）
-        const first = await db.profiles.orderBy('updatedAt').first();
-        if (first) {
-          current = first;
-        } else {
-          const id = `profile_${Date.now()}`;
-          const profileId = id;
-          current = {
-            id,
-            nickname: '小芽',
-            avatar: '🐣',
-            createdAt: nowIso(),
-            settingsRef: `settings_${profileId}`,
-            updatedAt: nowIso(),
-          };
-          await db.profiles.add(current);
-          await db.settings.add({
-            id: current.settingsRef,
-            profileId: id,
-            ...structuredClone(DEFAULT_SETTINGS),
-            updatedAt: nowIso(),
-          });
-        }
-        await db.kv.put({ key: KV_KEYS.currentProfileId, value: current.id });
-        currentId = current.id;
-      }
-
-      const settingsRow = await db.settings.get(`settings_${current.id}`);
+      const currentId = (await db.kv.get(KV_KEYS.currentProfileId))?.value as string | undefined;
+      const loaded = await loadProfileState(currentId);
       if (!cancelled) {
-        setProfile(current);
-        setSettings(settingsRow ?? null);
+        setProfile(loaded.profile);
+        setSettings(loaded.settings);
+        setProfiles(await db.profiles.toArray());
         setReady(true);
       }
     }
@@ -126,14 +153,93 @@ export function AppProvider({ children }: { children: ReactNode }) {
     );
   }, []);
 
+  const switchProfile = useCallback(
+    async (profileId: string) => {
+      const target = await db.profiles.get(profileId);
+      if (!target) return;
+      await db.kv.put({ key: KV_KEYS.currentProfileId, value: profileId });
+      const settingsRow = await db.settings.get(`settings_${profileId}`);
+      setProfile(target);
+      setSettings(settingsRow ?? null);
+    },
+    [],
+  );
+
+  const createProfile = useCallback(
+    async (nickname: string, avatar: string) => {
+      const existing = await db.profiles.count();
+      if (existing >= MAX_PROFILES) return null;
+      const id = `profile_${Date.now()}`;
+      const profileId = id;
+      const row: ChildProfile = {
+        id,
+        nickname: nickname.trim() || '小芽',
+        avatar: avatar.trim() || '🐣',
+        createdAt: nowIso(),
+        settingsRef: `settings_${profileId}`,
+        updatedAt: nowIso(),
+      };
+      await db.transaction('rw', [db.profiles, db.settings], async () => {
+        await db.profiles.add(row);
+        await db.settings.add({
+          id: row.settingsRef,
+          profileId: id,
+          ...structuredClone(DEFAULT_SETTINGS),
+          updatedAt: nowIso(),
+        });
+      });
+      await refreshProfiles();
+      await switchProfile(id);
+      return row;
+    },
+    [refreshProfiles, switchProfile],
+  );
+
+  const deleteProfile = useCallback(
+    async (profileId: string) => {
+      await db.transaction(
+        'rw',
+        [db.profiles, db.settings, db.sessions, db.attempts, db.evidence, db.mastery, db.reviewSchedule, db.rewards],
+        async () => {
+          await db.profiles.delete(profileId);
+          await db.settings.delete(`settings_${profileId}`);
+          await db.sessions.where('profileId').equals(profileId).delete();
+          await db.attempts.where('profileId').equals(profileId).delete();
+          await db.evidence.where('profileId').equals(profileId).delete();
+          await db.mastery.where('profileId').equals(profileId).delete();
+          await db.reviewSchedule.where('profileId').equals(profileId).delete();
+          await db.rewards.where('profileId').equals(profileId).delete();
+        },
+      );
+      await refreshProfiles();
+      if (profileRef.current?.id === profileId) {
+        const first = await db.profiles.orderBy('updatedAt').first();
+        if (first) await switchProfile(first.id);
+      }
+    },
+    [refreshProfiles, switchProfile],
+  );
+
   // 高对比度开关联动 body.hc（PRD 9.3.1）
   useEffect(() => {
     document.body.classList.toggle('hc', settings?.highContrast === true);
   }, [settings?.highContrast]);
 
   const value = useMemo<AppState>(
-    () => ({ ready, profile, settings, updateSettings, markOnboardingDone, resetProfileData }),
-    [ready, profile, settings, updateSettings, markOnboardingDone, resetProfileData],
+    () => ({
+      ready,
+      profile,
+      settings,
+      profiles,
+      updateSettings,
+      markOnboardingDone,
+      resetProfileData,
+      createProfile,
+      switchProfile,
+      deleteProfile,
+      reloadProfiles,
+    }),
+    [ready, profile, settings, profiles, updateSettings, markOnboardingDone, resetProfileData, createProfile, switchProfile, deleteProfile, reloadProfiles],
   );
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;

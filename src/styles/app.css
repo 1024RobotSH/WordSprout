@@ -1815,6 +1815,22 @@ button {
   text-decoration: line-through;
   text-decoration-thickness: 2px;
 }
+/* 口语观察四级选择（S40，UI 稿 pill 风格） */
+.speak-lv {
+  padding: 10px 16px;
+  border-radius: 99px;
+  background: var(--green-050);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink-500);
+  border: 3px solid transparent;
+  white-space: nowrap;
+}
+.speak-lv.sel {
+  background: var(--green-700);
+  color: #fff;
+  border-color: var(--green-700);
+}
 .range {
   width: 220px;
   accent-color: var(--green-500);

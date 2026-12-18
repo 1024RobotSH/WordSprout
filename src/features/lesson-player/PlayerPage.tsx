@@ -14,7 +14,7 @@ import { Button, Modal, PicFrame, PillProgress, Tag } from '@/components/ui';
 import { SproutBuddy } from '@/components/SproutBuddy';
 import { useToast } from '@/components/Toast';
 import { t } from '@/services/copy';
-import { getLesson, getLessonWords } from '@/services/courseData';
+import { course, getLesson, getLessonWords } from '@/services/courseData';
 import { audioManager } from '@/services/audio/AudioManager';
 import { playSfx, setSfxEnabled } from '@/services/audio/Sfx';
 import { awardStar, totalStars } from '@/services/progress/rewards';
@@ -213,7 +213,19 @@ export function PlayerPage() {
     if (record) {
       await db.rewards.add(record);
     }
-    const after = totalStars([...existing, ...(record ? [record] : [])]);
+    // 单元完成 +5⭐（8.5.1：该单元全部 lesson 完成，仅首次发放）
+    const unit = course.units.find((u) => u.id === lesson.unitId);
+    const completedLessons = await db.sessions
+      .where('profileId')
+      .equals(profile.id)
+      .and((s) => s.completed === true)
+      .toArray();
+    if (unit && unit.lessonIds.every((id) => completedLessons.some((s) => s.lessonId === id))) {
+      const updated = await db.rewards.where('profileId').equals(profile.id).toArray();
+      const unitRecord = awardStar({ profileId: profile.id, reason: 'unit_complete', objectId: unit.id, existing: updated });
+      if (unitRecord) await db.rewards.add(unitRecord);
+    }
+    const after = totalStars(await db.rewards.where('profileId').equals(profile.id).toArray());
     navigate(`/lesson/${lesson.lessonId}/complete`, { state: { awarded: after - before } });
   };
 

@@ -1,6 +1,8 @@
 /**
- * S18 家长中心（Phase 1 壳：10 个功能入口 + 重置学习进度）
- * - 学习设置（S22）真实可用并持久化；其余入口在后续阶段上线，点击给出真实提示
+ * S18 家长中心（10 个功能入口 + 重置学习进度）
+ * - Phase 5 已上线：能力报告（S19/S20）、口语观察（S40）、多档案（S41）、
+ *   新手引导（S42，首次自动弹出）、帮助（S44）、备份恢复（S23/S43）、学习设置（S22）、离线资源（S24）
+ * - 自定义词（S50）后续阶段上线，点击给出真实提示
  * - 重置学习进度：危险操作二次确认（S49 样式），确认后清空当前档案学习数据
  */
 import { useEffect, useState } from 'react';
@@ -10,6 +12,7 @@ import { t, type CopyKey } from '@/services/copy';
 import { useApp } from '@/services/storage/AppContext';
 import { useToast } from '@/components/Toast';
 import { db } from '@/services/storage/db';
+import { GuidePage } from './GuidePage';
 
 interface EntryDef {
   ic: string;
@@ -21,16 +24,16 @@ interface EntryDef {
 }
 
 const ENTRIES: EntryDef[] = [
-  { ic: '📊', nameKey: 'copy.parent.entry.report', descKey: 'copy.parent.entry.reportD', color: 'blue' },
-  { ic: '🔎', nameKey: 'copy.parent.entry.evidence', descKey: 'copy.parent.entry.evidenceD', color: 'green' },
-  { ic: '🗣️', nameKey: 'copy.parent.entry.speaking', descKey: 'copy.parent.entry.speakingD', color: 'orange' },
+  { ic: '📊', nameKey: 'copy.parent.entry.report', descKey: 'copy.parent.entry.reportD', color: 'blue', path: '/parent/report' },
+  { ic: '🔎', nameKey: 'copy.parent.entry.evidence', descKey: 'copy.parent.entry.evidenceD', color: 'green', path: '/parent/report' },
+  { ic: '🗣️', nameKey: 'copy.parent.entry.speaking', descKey: 'copy.parent.entry.speakingD', color: 'orange', path: '/parent/speaking' },
   { ic: '📚', nameKey: 'copy.parent.entry.customWords', descKey: 'copy.parent.entry.customWordsD', color: 'green' },
   { ic: '⚙️', nameKey: 'copy.parent.entry.settings', descKey: 'copy.parent.entry.settingsD', color: 'blue', path: '/parent/settings' },
-  { ic: '💾', nameKey: 'copy.parent.entry.backup', descKey: 'copy.parent.entry.backupD', color: 'orange' },
+  { ic: '💾', nameKey: 'copy.parent.entry.backup', descKey: 'copy.parent.entry.backupD', color: 'orange', path: '/parent/backup' },
   { ic: '📦', nameKey: 'copy.parent.entry.offline', descKey: 'copy.parent.entry.offlineD', color: 'green', path: '/parent/offline' },
-  { ic: '🗂️', nameKey: 'copy.parent.entry.profiles', descKey: 'copy.parent.entry.profilesD', color: 'blue' },
-  { ic: '💡', nameKey: 'copy.parent.entry.guide', descKey: 'copy.parent.entry.guideD', color: 'orange' },
-  { ic: '❓', nameKey: 'copy.parent.entry.help', descKey: 'copy.parent.entry.helpD', color: 'green' },
+  { ic: '🗂️', nameKey: 'copy.parent.entry.profiles', descKey: 'copy.parent.entry.profilesD', color: 'blue', path: '/parent/profiles' },
+  { ic: '💡', nameKey: 'copy.parent.entry.guide', descKey: 'copy.parent.entry.guideD', color: 'orange', path: '/parent/guide' },
+  { ic: '❓', nameKey: 'copy.parent.entry.help', descKey: 'copy.parent.entry.helpD', color: 'green', path: '/parent/help' },
 ];
 
 const APP_VERSION = '0.1.0';
@@ -71,6 +74,11 @@ export function ParentCenterPage() {
     setConfirmReset(false);
     show(t('copy.modal.resetDone', undefined, settings?.zhAssist));
   };
+
+  // 新手引导：首次进入家长中心自动弹出（8.6.2；完成后自动回到中心）
+  if (settings && !settings.onboardingDone) {
+    return <GuidePage onDone={() => undefined} />;
+  }
 
   return (
     <div className="screen">

@@ -16,6 +16,13 @@ import { ParentGatePage } from '@/features/parent/ParentGatePage';
 import { ParentCenterPage } from '@/features/parent/ParentCenterPage';
 import { SettingsPage } from '@/features/parent/SettingsPage';
 import { OfflinePage } from '@/features/parent/OfflinePage';
+import { ReportPage } from '@/features/parent/ReportPage';
+import { SpeakingPage } from '@/features/parent/SpeakingPage';
+import { ProfilesPage } from '@/features/parent/ProfilesPage';
+import { GuidePage } from '@/features/parent/GuidePage';
+import { HelpPage } from '@/features/parent/HelpPage';
+import { BackupPage } from '@/features/parent/BackupPage';
+import { ReviewPage } from '@/features/review/ReviewPage';
 
 function RootRedirect() {
   const { ready, settings } = useApp();
@@ -36,10 +43,17 @@ export default function App() {
             <Route path="/lesson/:lessonId" element={<LessonDetailPage />} />
             <Route path="/lesson/:lessonId/play" element={<PlayerPage />} />
             <Route path="/lesson/:lessonId/complete" element={<CompletionPage />} />
+            <Route path="/review" element={<ReviewPage />} />
             <Route path="/parent-gate" element={<ParentGatePage />} />
             <Route path="/parent" element={<ParentCenterPage />} />
             <Route path="/parent/settings" element={<SettingsPage />} />
             <Route path="/parent/offline" element={<OfflinePage />} />
+            <Route path="/parent/report" element={<ReportPage />} />
+            <Route path="/parent/speaking" element={<SpeakingPage />} />
+            <Route path="/parent/profiles" element={<ProfilesPage />} />
+            <Route path="/parent/guide" element={<GuidePage />} />
+            <Route path="/parent/help" element={<HelpPage />} />
+            <Route path="/parent/backup" element={<BackupPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </HashRouter>

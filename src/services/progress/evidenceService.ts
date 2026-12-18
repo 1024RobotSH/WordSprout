@@ -4,10 +4,13 @@
  *   每题级知识点映射随课程扩充分批完善）
  * - 证据在题目结束时落盘：首次提交即正确 / 经提示或重试后答对 / 跳过退出
  * - 同一次活动写一条 ActivityAttempt（保留每次提交明细）
+ * - 写入后联动：掌握状态重算（7.2.1）+ 复习调度统计更新（7.5.1，口语除外）
  */
 import type { ActivityDefinition, ActivityAttempt, AnswerRecord, SkillEvidence } from '@/data/entities';
 import { course } from '@/services/courseData';
 import { db } from '@/services/storage/db';
+import { recomputeMastery } from './masteryService';
+import { touchSchedule } from '@/services/review/reviewService';
 
 const nowIso = () => new Date().toISOString();
 
@@ -60,6 +63,16 @@ export async function writeActivityEvidence(input: EvidenceWriteInput): Promise<
     await db.evidence.add(evidence);
     await db.attempts.add(attempt);
   });
+
+  // 联动：掌握重算（7.2.1）+ 复习调度统计（7.5.1；口语不建调度）
+  const wrongCount = input.answers.filter((a) => a.result === 'incorrect').length;
+  try {
+    await recomputeMastery(input.profileId, knowledgePointId, evidence.skill);
+    await touchSchedule(input.profileId, knowledgePointId, evidence.activityType, wrongCount);
+  } catch (err) {
+    // 联动失败不阻断证据主链路（证据已落盘）；问题以控制台记录（PRD 8.1.1 可见提示由调用方处理）
+    console.warn('[evidence] 联动更新失败（掌握/复习调度）', err);
+  }
 
   return { evidenceId: evidence.id, attemptId: attempt.id };
 }

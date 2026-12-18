@@ -53,17 +53,43 @@ describe('buildDailyPlan', () => {
     expect(plan.resumeLessonId).toBeNull();
   });
 
-  it('有复习、有新课：复习计数保留，新课仍推荐', () => {
+  it('有复习、有新课：复习计数保留，新课仍推荐（当日尚未完成复习则不算已学习）', () => {
     const plan = buildDailyPlan({
       ...baseInput,
       completedToday: 0,
       dueReviewCount: 3,
+      completedReviewToday: 0,
       todayMinutes: 5,
       resumeSession: null,
     });
     expect(plan.reviewCount).toBe(3);
     expect(plan.nextLessonId).toBe('l1');
+    expect(plan.studiedToday).toBe(false); // 7.6 规则 3：到期 ≠ 完成
+  });
+
+  it('当日完成 ≥1 项复习任务 → 今日已学习（无课完成也计入）', () => {
+    const plan = buildDailyPlan({
+      ...baseInput,
+      completedToday: 0,
+      dueReviewCount: 0,
+      completedReviewToday: 1,
+      todayMinutes: 4,
+      resumeSession: null,
+    });
     expect(plan.studiedToday).toBe(true);
+  });
+
+  it('口语轻提示：满 7 天未复查的口语知识点数透传（不计入复习上限）', () => {
+    const plan = buildDailyPlan({
+      ...baseInput,
+      completedToday: 0,
+      dueReviewCount: 0,
+      todayMinutes: 0,
+      resumeSession: null,
+      speakingNudgeCount: 2,
+    });
+    expect(plan.speakingNudgeCount).toBe(2);
+    expect(plan.reviewCount).toBe(0);
   });
 
   it('已完成 l1 后推荐 l2', () => {
