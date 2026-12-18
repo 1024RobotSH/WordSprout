@@ -150,3 +150,73 @@ Phase 3 验收 4 条：活动由 JSON 配置驱动 / 答案反馈证据正确 / 
 家长中心「学习证据」查看（该页面 Phase 5 上线前以数据为准）。
 **状态：待目标 iPad 实测（代码已本地提交，等待上传指令后部署）。**
 
+---
+
+## Phase 4 首批高质量课程（2026-12-18 交付，待上传）
+
+### 交付内容
+
+- **L0 补齐 4 个主题单元（8 课）**：Hello!（+1 课）、Colors（2 课）、Animals（2 课）、Food & Fruit（2 课）；
+  每课 2–3 个活动（G01 听音寻图 / G02 看图选词）、每单元 4 个核心词入掌握检查点（3.8）
+- **L1 第一组 s a t i p n 完整教学（7 课）**：6 个字母课（G03 听音找字母 + G04 大小写配对 +
+  G01 锚点词听音寻图）+ 1 节混合复习课（6 字母音 + 6 组大小写配对）；单元检查点 = 6 个字母音
+- **L2 CVC 体验（3 课）**：Blend with a / Blend with i / CVC Mix —— G07 拼词（sat/sit/tin，
+  s a t i p n 可解码）+ G02 认读（sit/sat/sip 辨析）+ G03 音素复习
+- **词库 12 → 29 词**（18 课所需分批录入，complete=false 按批次维护）：L0 16 词 + L1 锚点 6 词 +
+  L2 CVC 7 词（decodableAt=kp:phonics.cvc，graphemes/phonemes 齐全）
+- **知识点 17 → 53 条**：新词 kp:word.*（核心词 checkpoint）、字母 a/t/i/p/n ×3（sound 按教学
+  顺序成先修链 s→a→t→i→p→n）、kp:phonics.cvc/short_a/short_i、kp:phonemic.blend；
+  L0 检查点 = 16 核心词（4 单元 × 4 词，3.8）
+- **资产三清单同步**：audio-scripts 24 → 70 行（29 词 + 6 字母音，双口音成对）、
+  image-manifest 12 → 29 条；占位音频 TTS 生成 46 条新 wav（draft，不进发布版）
+- **lint:decodable 完整版（A15）**：①拼读课课内词汇受控（decodable 词 decodableAt ∈ 本课已学，
+  listening_only/sight/story 允许）；②G03 答案字母的字母音必须已学；③decodableAt 引用闭合
+  （词汇级）；④已学判定按知识点先修图取**传递闭包**（穿透 kp:phonemic.* 中间域，
+  如 blend→cvc→字母音）；单测 6 → 18 例
+- **内容审核记录机制**（12.3/12.7）：`docs/content-review/`（README 七步流程 + 状态流转 +
+  REVIEW-LOG 总表 + TEMPLATE 单课模板）；reviewed 流转后 validate:content 才按已审核课程执行
+  资产闭合校验
+- **内容生产管线准备（关键路径）**：`docs/content-production/` 音频生产计划（12.5：委托清单、
+  录制规范、工期 17–21 工作日、入库动作）+ 词图生产计划（12.6：29 张清单、视觉规范、
+  工期 20–25 工作日）；`npm run audio:inventory` 实时导出录制委托清单
+- **Emoji 真机核验清单**（9.5.1）：`docs/emoji-device-check.md`（30 个在役 Emoji 逐一核验表 +
+  同图不同词风险规避记录）
+- **可用性测试计划**（13.2）：`docs/usability-test-plan.md`（儿童 3–5 名 × 5 任务、家长 3–5 名 ×
+  4 任务、80% 独立完成通过标准、观察记录表、问题清单模板）
+- 课程数据版本 0.1.0 → **0.2.0**（courseVersion 校验自动让旧断点优雅回退）；移除 4 个无课
+  空单元（u0-2/4/6/7，Phase 6 补内容时按 PRD 编号恢复），L0 单元顺序重排为 1–4
+
+### 测试结果（2026-12-18）
+
+| 门禁 | 结果 |
+|---|---|
+| typecheck / lint | ✅ 0 错误 0 警告 |
+| 单元+组件测试 | ✅ 99 例 / 11 文件（+18：lint:decodable 完整版规则与传递闭包；修复 vitest include 不含 .tsx 的遗漏——Phase 3 的 3 例组件测试自此真正纳入套件） |
+| validate:content | ✅（29 词批次警告属预期，complete=false） |
+| validate:assets | ✅（70 条占位音频 draft 状态） |
+| lint:decodable | ✅ 18 课全部拼读合规（含传递闭包） |
+| 生产构建 | ✅ 首屏 JS+CSS gzip 164 KB（预算 ≤250 KB）；dist 含 70 条占位音频 |
+
+### 已知问题 / 阶段差异
+
+1. **内容生产阻塞项（PRD 13.1）**：真人录音与词图尚未启动——Phase 4 验收要求
+   "核心音素录音人工核验"：至少 6 个字母音须先行真人录制并逐条人工通过；
+   委托清单用 `npm run audio:inventory` 导出，生产计划见 docs/content-production/
+2. 全部 18 课为 draft 状态（AI 起草）；12.3 七步人工审核与 reviewed 流转在真人资产到位后执行
+3. 词图仍为 Emoji 占位（29 词）；Emoji 真机核验清单待 iPad 实测（docs/emoji-device-check.md）
+4. L0 首发范围为 4 单元 8 课（PRD 3.8 基线 8 单元 16 课）；其余 4 单元（My Classroom /
+   Numbers / My Family / My Body）随 Phase 6 课程扩充补入
+5. G04 复习课证据落在 knowledgePointIds[0]（单条证据）；多知识点每题证据仍为 Phase 3 已知
+   限制，随 Phase 5 computeMastery 一并扩展
+6. L2 只交付 s a t i p n 可解码的 CVC 体验课；其余短元音（e/o/u）与 G08 声音拆分随
+   Phase 6 扩充
+
+### 真机验收（待执行）
+
+Phase 4 验收 4 条：课程先修关系正确（由 unlock 单测 + validate:content 先修无环保障）/
+题目不超已学拼读知识（lint:decodable 全绿）/ 核心音素人工核验（真人录音，用户侧）/
+13.2 可用性测试（通过方可进入 Phase 5）。
+真机重点：iPad 逐课试学 L0→L1→L2 解锁链路与检查点、7 课字母课触控、CVC 拼词、
+Emoji 渲染核验清单、可用性测试物色。
+**状态：待目标 iPad 实测（代码已本地提交，等待上传指令后部署）。**
+

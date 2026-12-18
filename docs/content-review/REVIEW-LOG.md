@@ -1,0 +1,33 @@
+# 内容审核总表（REVIEW-LOG）
+
+> 状态：draft（初稿）→ pending（待核验）→ reviewed（已通过）。
+> 真人录音（12.5）与词图（12.6）到位前，本表所有条目保持 draft；占位资产（TTS wav / Emoji）不进发布版。
+
+## 课程（curriculum.json）
+
+| 课程 | 标题 | 状态 | 审核人 | 日期 | 备注 |
+|---|---|---|---|---|---|
+| l0-1-1 | Hello! | draft | — | — | Phase 1 示例课 |
+| l0-1-2 | Please & Thank You | draft | — | — | Phase 4 新增 |
+| l0-3-1 | Colors I | draft | — | — | Phase 4 新增 |
+| l0-3-2 | Colors II | draft | — | — | Phase 4 新增 |
+| l0-5-1 | Animals I | draft | — | — | Phase 4 新增 |
+| l0-5-2 | Animals II | draft | — | — | Phase 4 新增 |
+| l0-8-1 | Fruit | draft | — | — | Phase 4 新增 |
+| l0-8-2 | Food | draft | — | — | Phase 4 新增 |
+| l1-1-1 | Letter Ss | draft | — | — | Phase 4 新增；音素须逐条人工核验（12.5） |
+| l1-1-2 | Letter Aa | draft | — | — | Phase 4 新增 |
+| l1-1-3 | Letter Tt | draft | — | — | Phase 4 新增 |
+| l1-1-4 | Letter Ii | draft | — | — | Phase 4 新增 |
+| l1-1-5 | Letter Pp | draft | — | — | Phase 4 新增 |
+| l1-1-6 | Letter Nn | draft | — | — | Phase 4 新增 |
+| l1-1-7 | Group 1 Review | draft | — | — | Phase 4 新增 |
+| l2-1-1 | Blend with a | draft | — | — | Phase 4 新增；CVC 目标词须逐词核验 |
+| l2-1-2 | Blend with i | draft | — | — | Phase 4 新增 |
+| l2-1-3 | CVC Mix | draft | — | — | Phase 4 新增 |
+
+## 资产（audio-scripts.json / image-manifest.json）
+
+- 音频脚本：70 行（29 词 + 6 字母音，双口音成对）—— 全部 draft
+- 图片清单：29 条 —— 全部 draft
+- 审核通过后逐条改为 approved，并同步词汇 `reviewed=true`（image/audio 双通过）与 `accents` 字段

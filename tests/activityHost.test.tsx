@@ -59,7 +59,8 @@ describe('ActivityHost（G01 主流程）', () => {
     renderHost(vi.fn(), writeEvidence);
 
     fireEvent.click(screen.getByText('bye'));
-    expect(screen.getByText("Let's try again.")).toBeTruthy();
+    // S13 反馈层展示配置的 feedback.retry 文案（未配置时回退 copy.activity.retry）
+    expect(screen.getByText('Listen one more time.')).toBeTruthy();
 
     fireEvent.click(screen.getByText('再试一次'));
     fireEvent.click(screen.getByText('hello'));

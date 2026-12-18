@@ -13,6 +13,23 @@
     { "imageId": "img_C10_word_apple_v1", "categoryId": "C10", "wordId": "word_apple", "file": "img_C10_word_apple_v1.png", "size": 512, "status": "draft", "version": 1 },
     { "imageId": "img_C10_word_banana_v1", "categoryId": "C10", "wordId": "word_banana", "file": "img_C10_word_banana_v1.png", "size": 512, "status": "draft", "version": 1 },
     { "imageId": "img_C03_word_red_v1", "categoryId": "C03", "wordId": "word_red", "file": "img_C03_word_red_v1.png", "size": 512, "status": "draft", "version": 1 },
-    { "imageId": "img_C03_word_blue_v1", "categoryId": "C03", "wordId": "word_blue", "file": "img_C03_word_blue_v1.png", "size": 512, "status": "draft", "version": 1 }
+    { "imageId": "img_C03_word_blue_v1", "categoryId": "C03", "wordId": "word_blue", "file": "img_C03_word_blue_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C03_word_yellow_v1", "categoryId": "C03", "wordId": "word_yellow", "file": "img_C03_word_yellow_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C03_word_green_v1", "categoryId": "C03", "wordId": "word_green", "file": "img_C03_word_green_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C12_word_milk_v1", "categoryId": "C12", "wordId": "word_milk", "file": "img_C12_word_milk_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C12_word_egg_v1", "categoryId": "C12", "wordId": "word_egg", "file": "img_C12_word_egg_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C19_word_sun_v1", "categoryId": "C19", "wordId": "word_sun", "file": "img_C19_word_sun_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C08_word_ant_v1", "categoryId": "C08", "wordId": "word_ant", "file": "img_C08_word_ant_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C18_word_tap_v1", "categoryId": "C18", "wordId": "word_tap", "file": "img_C18_word_tap_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C02_word_ink_v1", "categoryId": "C02", "wordId": "word_ink", "file": "img_C02_word_ink_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C02_word_pin_v1", "categoryId": "C02", "wordId": "word_pin", "file": "img_C02_word_pin_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C21_word_nap_v1", "categoryId": "C21", "wordId": "word_nap", "file": "img_C21_word_nap_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C21_word_sat_v1", "categoryId": "C21", "wordId": "word_sat", "file": "img_C21_word_sat_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C21_word_pat_v1", "categoryId": "C21", "wordId": "word_pat", "file": "img_C21_word_pat_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C18_word_pan_v1", "categoryId": "C18", "wordId": "word_pan", "file": "img_C18_word_pan_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C21_word_sit_v1", "categoryId": "C21", "wordId": "word_sit", "file": "img_C21_word_sit_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C21_word_sip_v1", "categoryId": "C21", "wordId": "word_sip", "file": "img_C21_word_sip_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C12_word_tin_v1", "categoryId": "C12", "wordId": "word_tin", "file": "img_C12_word_tin_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C21_word_nip_v1", "categoryId": "C21", "wordId": "word_nip", "file": "img_C21_word_nip_v1.png", "size": 512, "status": "draft", "version": 1 }
   ]
 }

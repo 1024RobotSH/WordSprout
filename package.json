@@ -20,6 +20,7 @@
     "lint:decodable": "node scripts/lint-decodable.mjs",
     "extract:fonts": "node scripts/extract-fonts.mjs",
     "audio:placeholder": "node scripts/generate-placeholder-audio.mjs",
+    "audio:inventory": "node scripts/audio-inventory.mjs",
     "check": "npm run typecheck && npm run lint && npm run test && npm run validate:content && npm run validate:assets && npm run lint:decodable"
   },
   "dependencies": {

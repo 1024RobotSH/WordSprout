@@ -14,16 +14,22 @@ declare module '*contentValidation.mjs' {
 declare module '*decodableValidation.mjs' {
   export const DECODING_GCODES: ReadonlySet<string>;
   export const NON_DECODABLE_TYPES: ReadonlySet<string>;
-  export function taughtPhonicsKps(lesson: { prerequisites?: string[]; learningObjectives?: string[] }): Set<string>;
+  export function taughtPhonicsKps(
+    lesson: { prerequisites?: string[]; learningObjectives?: string[] },
+    kpPrereqs?: Record<string, string[]>,
+  ): Set<string>;
   export function lintDecodable(
     curriculum: {
       lessons?: Array<{
         lessonId: string;
         prerequisites?: string[];
         learningObjectives?: string[];
-        activities?: Array<{ activityId: string; gCode: string; type: string; config?: Record<string, unknown> }>;
+        vocabulary?: string[];
+        activities?: Array<{ activityId: string; gCode: string; type: string; config?: Record<string, unknown>; answer?: string }>;
       }>;
     },
     wordIdToVocab: Record<string, { id: string; word: string; vocabularyType: string; decodableAt: string }>,
+    kpIds?: Iterable<string>,
+    kpPrereqs?: Record<string, string[]>,
   ): Array<{ file: string; path: string; message: string }>;
 }

@@ -22,14 +22,33 @@ const act = (overrides: Record<string, unknown>) => ({
   ...overrides,
 });
 
-type ActMeta = { activityId: string; gCode: string; type: string; config?: Record<string, unknown> };
+type ActMeta = {
+  activityId: string;
+  gCode: string;
+  type: string;
+  config?: Record<string, unknown>;
+  answer?: string;
+};
 
-const lesson = (activities: ActMeta[], prereqs: string[] = [], objectives: string[] = []) => ({
+const lesson = (activities: ActMeta[], prereqs: string[] = [], objectives: string[] = [], vocabulary: string[] = []) => ({
   lessonId: 'l1',
   prerequisites: prereqs,
   learningObjectives: objectives,
+  vocabulary,
   activities,
 });
+
+const ALL_SOUNDS = ['s', 'a', 't', 'i', 'p', 'n'].map((l) => `kp:letter.${l}.sound`);
+const KP_PREREQS: Record<string, string[]> = {
+  'kp:phonics.cvc': ALL_SOUNDS,
+  'kp:phonics.short_a': ['kp:letter.a.sound'],
+  'kp:phonics.short_i': ['kp:letter.i.sound'],
+  'kp:phonemic.blend': ['kp:phonics.cvc'],
+  'kp:letter.a.sound': [],
+  'kp:letter.i.sound': [],
+  'kp:letter.n.sound': [],
+  'kp:letter.s.sound': [],
+};
 
 describe('taughtPhonicsKps', () => {
   it('先修 ∪ 本课目标中的拼读知识点（忽略词汇/口语类）', () => {
@@ -38,6 +57,16 @@ describe('taughtPhonicsKps', () => {
       learningObjectives: ['kp:phonics.cvc', 'kp:speak.greeting'],
     });
     expect([...kps].sort()).toEqual(['kp:phonics.cvc', 'kp:phonics.short_a']);
+  });
+
+  it('传入先修图时按传递闭包展开（short_i → i.sound）', () => {
+    const kps = taughtPhonicsKps(
+      { prerequisites: ['kp:phonics.short_i'], learningObjectives: ['kp:phonemic.blend'] },
+      KP_PREREQS,
+    );
+    expect(kps.has('kp:letter.i.sound')).toBe(true);
+    // blend → cvc → 全部字母音
+    for (const s of ALL_SOUNDS) expect(kps.has(s)).toBe(true);
   });
 });
 
@@ -96,6 +125,103 @@ describe('lintDecodable', () => {
         ],
       },
       {},
+    );
+    expect(errors).toEqual([]);
+  });
+});
+
+describe('lintDecodable 完整版（A15：拼读课课内词汇受控）', () => {
+  const phonicsLesson = (vocabulary: string[]) => lesson([], [], ['kp:phonics.cvc'], vocabulary);
+
+  it('拼读课中 decodable 词 decodableAt 超出已学规则 → 报错', () => {
+    const errors = lintDecodable(
+      { lessons: [phonicsLesson(['word_cat'])] },
+      { word_cat: vocab('word_cat', { word: 'cat', decodableAt: 'kp:phonics.digraph.sh' }) },
+    );
+    expect(errors).toHaveLength(1);
+    expect(errors[0].message).toContain('kp:phonics.digraph.sh');
+  });
+
+  it('拼读课中 decodable 词未填 decodableAt → 报错（12.2 必填）', () => {
+    const errors = lintDecodable(
+      { lessons: [phonicsLesson(['word_cat'])] },
+      { word_cat: vocab('word_cat', { word: 'cat', decodableAt: '' }) },
+    );
+    expect(errors).toHaveLength(1);
+    expect(errors[0].message).toContain('decodableAt');
+  });
+
+  it('拼读课中 listening_only 锚点词 → 允许（按听读理解教学）', () => {
+    const errors = lintDecodable(
+      { lessons: [phonicsLesson(['word_sun'])] },
+      { word_sun: vocab('word_sun', { word: 'sun', vocabularyType: 'listening_only' }) },
+    );
+    expect(errors).toEqual([]);
+  });
+
+  it('非拼读课（无拼读知识点）课内词汇不受解码约束', () => {
+    const errors = lintDecodable(
+      { lessons: [lesson([], [], ['kp:word.word_cat'], ['word_cat'])] },
+      { word_cat: vocab('word_cat', { word: 'cat', vocabularyType: 'listening_only' }) },
+    );
+    expect(errors).toEqual([]);
+  });
+
+  it('拼读课词汇引用不存在 → 报错', () => {
+    const errors = lintDecodable(
+      { lessons: [phonicsLesson(['word_ghost'])] },
+      {},
+    );
+    expect(errors).toHaveLength(1);
+    expect(errors[0].message).toContain('word_ghost');
+  });
+});
+
+describe('lintDecodable 完整版（G03 答案字母音与 decodableAt 引用）', () => {
+  const g03 = (answer: string) => act({ gCode: 'G03', type: 'sound_to_letter', config: {}, answer });
+
+  it('G03 答案字母已学过其字母音 → 通过', () => {
+    const errors = lintDecodable(
+      { lessons: [lesson([g03('A')], [], ['kp:letter.a.sound'])] },
+      {},
+    );
+    expect(errors).toEqual([]);
+  });
+
+  it('G03 答案字母未学过其字母音 → 报错', () => {
+    const errors = lintDecodable(
+      { lessons: [lesson([g03('A')], [], ['kp:letter.s.sound'])] },
+      {},
+    );
+    expect(errors).toHaveLength(1);
+    expect(errors[0].message).toContain('kp:letter.a.sound');
+  });
+
+  it('G03 答案字母音通过先修传递闭包获得 → 通过', () => {
+    const errors = lintDecodable(
+      { lessons: [lesson([g03('A')], ['kp:phonics.short_a'], ['kp:phonics.cvc'])] },
+      {},
+      ['kp:phonics.cvc', 'kp:phonics.short_a', 'kp:letter.a.sound'],
+      KP_PREREQS,
+    );
+    expect(errors).toEqual([]);
+  });
+
+  it('decodableAt 引用不存在的知识点 → 报错（词汇级引用闭合）', () => {
+    const errors = lintDecodable(
+      { lessons: [] },
+      { word_cat: vocab('word_cat', { word: 'cat', decodableAt: 'kp:phonics.ghost' }) },
+      ['kp:phonics.cvc'],
+    );
+    expect(errors).toHaveLength(1);
+    expect(errors[0].file).toBe('vocabulary.json');
+  });
+
+  it('decodableAt 引用存在的知识点 → 通过', () => {
+    const errors = lintDecodable(
+      { lessons: [] },
+      { word_cat: vocab('word_cat', { word: 'cat', decodableAt: 'kp:phonics.cvc' }) },
+      ['kp:phonics.cvc'],
     );
     expect(errors).toEqual([]);
   });
