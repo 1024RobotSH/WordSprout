@@ -22,3 +22,7 @@ npm-debug.log*
 .env
 .env.*
 !.env.example
+
+# Claude Code 本地设置（含本机路径与权限，不提交）
+.claude/settings.json
+.claude/settings.local.json
