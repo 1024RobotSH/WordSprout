@@ -328,18 +328,19 @@ export function PlayerPage() {
         </div>
       </div>
 
-      <div className="bottom-bar" style={{ display: 'flex', gap: 14 }}>
-        {stepIndex > 0 && (
+      <div className="bottom-bar" style={{ display: 'flex', gap: 14, alignItems: 'center' }}>
+        {stepIndex > 0 ? (
           <Button variant="ghost" size="sm" onClick={goPrev}>
             {t('copy.player.prev', undefined, settings?.zhAssist)}
           </Button>
-        )}
-        {isReviewStep ? (
-          <Button block onClick={() => void finish()}>
-            {t('copy.player.finish', undefined, settings?.zhAssist)}
-          </Button>
         ) : (
-          <Button block variant="blue" onClick={goNext}>
+          <span />
+        )}
+        <div style={{ flex: 1 }} />
+        {isReviewStep ? (
+          <Button onClick={() => void finish()}>{t('copy.player.finish', undefined, settings?.zhAssist)}</Button>
+        ) : (
+          <Button variant="blue" onClick={goNext}>
             {t('copy.player.next', undefined, settings?.zhAssist)}
           </Button>
         )}

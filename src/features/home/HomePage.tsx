@@ -105,7 +105,7 @@ export function HomePage() {
 
   const goContinue = () => {
     if (targetLesson) navigate(`/lesson/${targetLesson.lessonId}`);
-    else show(t('copy.detail.playerComing', undefined, settings?.zhAssist));
+    else show(t('copy.home.allDone', undefined, settings?.zhAssist));
   };
 
   const planText = (() => {
