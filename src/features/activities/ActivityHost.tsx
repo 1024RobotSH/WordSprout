@@ -307,6 +307,13 @@ export function resolveTarget(activity: ActivityDefinition): ActivityTarget {
     const vocab = getVocabularyByWord(target);
     return { word: target, emoji: vocab?.emoji ?? null, audioId: vocab?.audio ?? null, imageId: null, promptImageId: null };
   }
+  // G09：配对组的第一对（正确反馈层展示用）
+  if (activity.type === 'word_match') {
+    const first = (activity.config.pairs as { image?: string; word?: string }[] | undefined)?.[0];
+    const word = first?.word ?? null;
+    const vocab = word ? getVocabularyByWord(word) : undefined;
+    return { word, emoji: vocab?.emoji ?? null, audioId: vocab?.audio ?? null, imageId: first?.image ?? null, promptImageId: null };
+  }
   return { word: null, emoji: null, audioId: activity.promptAudio ?? null, imageId: null, promptImageId: null };
 }
 

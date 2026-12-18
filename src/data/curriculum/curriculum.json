@@ -1,10 +1,10 @@
 {
   "$schema": "../schemas/curriculum.schema.json",
   "id": "wordsprout-course",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "title": "芽语 WordSprout 课程",
-  "releaseBatch": "phase4",
-  "updatedAt": "2026-12-18T00:00:00+08:00",
+  "releaseBatch": "phase6",
+  "updatedAt": "2026-12-19T00:00:00+08:00",
   "levels": [
     {
       "id": "L0",
@@ -33,14 +33,17 @@
       "title": "Letters & Sounds",
       "titleZh": "字母与字母音",
       "emoji": "🔤",
-      "unitCount": 1,
-      "lessonCount": 7,
-      "plannedWordCount": 6,
+      "unitCount": 2,
+      "lessonCount": 15,
+      "plannedWordCount": 10,
       "checkpointIds": [
         "kp:letter.s.sound", "kp:letter.a.sound", "kp:letter.t.sound",
-        "kp:letter.i.sound", "kp:letter.p.sound", "kp:letter.n.sound"
+        "kp:letter.i.sound", "kp:letter.p.sound", "kp:letter.n.sound",
+        "kp:letter.c.sound", "kp:letter.k.sound", "kp:letter.e.sound",
+        "kp:letter.h.sound", "kp:letter.r.sound", "kp:letter.m.sound",
+        "kp:letter.d.sound"
       ],
-      "description": "s a t i p n 第一组 · 1 单元 7 课（Phase 4 批次）"
+      "description": "s a t i p n + c k e h r m d · 2 单元 15 课（Phase 4 + 6.2 批次）"
     },
     {
       "id": "L2",
@@ -48,11 +51,11 @@
       "title": "First Phonics",
       "titleZh": "初级自然拼读",
       "emoji": "🧩",
-      "unitCount": 1,
-      "lessonCount": 5,
-      "plannedWordCount": 7,
-      "checkpointIds": ["kp:phonics.cvc"],
-      "description": "CVC 拼读体验 · 1 单元 5 课（Phase 4 + 6 批次）"
+      "unitCount": 2,
+      "lessonCount": 6,
+      "plannedWordCount": 9,
+      "checkpointIds": ["kp:phonics.cvc", "kp:phonics.short_e"],
+      "description": "CVC / 短元音 a·i·e · 2 单元 6 课（Phase 4 + 6.2 批次）"
     },
     {
       "id": "L3",
@@ -186,6 +189,19 @@
       "updatedAt": "2026-12-18T00:00:00+08:00"
     },
     {
+      "id": "u1-2",
+      "level": 1,
+      "title": "Group 2: c k e h r m d",
+      "titleZh": "第二组：c k e h r m d",
+      "order": 2,
+      "lessonIds": ["l1-2-1", "l1-2-2", "l1-2-3", "l1-2-4", "l1-2-5", "l1-2-6", "l1-2-7", "l1-2-8"],
+      "checkpointIds": [
+        "kp:letter.c.sound", "kp:letter.k.sound", "kp:letter.e.sound", "kp:letter.h.sound",
+        "kp:letter.r.sound", "kp:letter.m.sound", "kp:letter.d.sound"
+      ],
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
       "id": "u2-1",
       "level": 2,
       "title": "CVC Blending",
@@ -194,6 +210,16 @@
       "lessonIds": ["l2-1-1", "l2-1-2", "l2-1-3", "l2-1-4", "l2-1-5"],
       "checkpointIds": ["kp:phonics.cvc"],
       "updatedAt": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "u2-2",
+      "level": 2,
+      "title": "Short Vowel e",
+      "titleZh": "短元音 e",
+      "order": 2,
+      "lessonIds": ["l2-2-1"],
+      "checkpointIds": ["kp:phonics.short_e"],
+      "updatedAt": "2026-12-19T00:00:00+08:00"
     }
   ],
   "lessons": [
@@ -1863,12 +1889,589 @@
       ],
       "answerFeedback": {},
       "completionCriteria": { "minActivitiesCompleted": 2, "allowRetry": true },
-      "reviewPlan": "单元复习完成；下阶段进入 CVC 拼读体验。",
+      "reviewPlan": "单元复习完成；下阶段进入第二组字母。",
       "contentReview": {
         "status": "draft",
         "reviewer": null,
         "reviewedAt": null,
         "version": "0.2.0"
+      }
+    },
+    {
+      "lessonId": "l1-2-1",
+      "title": "Letter Cc",
+      "level": 1,
+      "unitId": "u1-2",
+      "order": 1,
+      "estimatedMinutes": 10,
+      "learningObjectives": ["kp:letter.c.sound", "kp:letter.c.name", "kp:letter.c.form", "kp:word.word_cat"],
+      "primarySkills": ["phonics"],
+      "secondarySkills": ["listening"],
+      "prerequisites": ["kp:letter.n.sound"],
+      "parentTip": "c 和 k 都发 /k/ 音；用 cat 帮孩子记住 c 的发音。",
+      "teachingScript": "① 复习第一组字母音；② 学 /k/ 音（c），看 Cc 形状；③ 活动：听音找字母、大小写配对、听音寻图 cat。",
+      "vocabulary": ["word_cat"],
+      "graphemes": ["c"],
+      "phonemes": ["/k/"],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l1-2-1-sound",
+          "lessonId": "l1-2-1",
+          "gCode": "G03",
+          "type": "sound_to_letter",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.c.sound"],
+          "primarySkill": "phonics",
+          "promptAudio": "letter_c",
+          "options": ["C", "K", "E"],
+          "answer": "C",
+          "feedback": { "correct": "That's the /k/ sound!", "retry": "Listen again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        },
+        {
+          "activityId": "act-l1-2-1-match",
+          "lessonId": "l1-2-1",
+          "gCode": "G04",
+          "type": "upper_lower_match",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.c.form"],
+          "primarySkill": "phonics",
+          "feedback": { "correct": "All matched!", "retry": "Try matching again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": { "pairs": [{ "upper": "C", "lower": "c" }, { "upper": "K", "lower": "k" }, { "upper": "E", "lower": "e" }] }
+        },
+        {
+          "activityId": "act-l1-2-1-word",
+          "lessonId": "l1-2-1",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:word.word_cat"],
+          "primarySkill": "listening",
+          "promptAudio": "word_cat",
+          "options": ["img_C08_word_cat_v1", "img_C14_word_kid_v1", "img_C08_word_hen_v1"],
+          "answer": "img_C08_word_cat_v1",
+          "feedback": { "correct": "Great listening!", "retry": "Listen one more time." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": { "minActivitiesCompleted": 2, "allowRetry": true },
+      "reviewPlan": "次日复习：/k/ 音 + 大小写 Cc + 听音寻图 cat。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.3.0"
+      }
+    },
+    {
+      "lessonId": "l1-2-2",
+      "title": "Letter Kk",
+      "level": 1,
+      "unitId": "u1-2",
+      "order": 2,
+      "estimatedMinutes": 10,
+      "learningObjectives": ["kp:letter.k.sound", "kp:letter.k.name", "kp:letter.k.form", "kp:word.word_kid"],
+      "primarySkills": ["phonics"],
+      "secondarySkills": ["listening"],
+      "prerequisites": ["kp:letter.c.sound"],
+      "parentTip": "k 与 c 同音 /k/；用 kid 帮孩子记住 k 的样子。",
+      "teachingScript": "① 复习 c 的 /k/ 音；② 学 k（与 c 同音不同形），看 Kk 形状；③ 活动：听音找字母、大小写配对、听音寻图 kid。",
+      "vocabulary": ["word_kid"],
+      "graphemes": ["k"],
+      "phonemes": ["/k/"],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l1-2-2-sound",
+          "lessonId": "l1-2-2",
+          "gCode": "G03",
+          "type": "sound_to_letter",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.k.sound"],
+          "primarySkill": "phonics",
+          "promptAudio": "letter_k",
+          "options": ["K", "C", "E"],
+          "answer": "K",
+          "feedback": { "correct": "That's the /k/ sound!", "retry": "Listen again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        },
+        {
+          "activityId": "act-l1-2-2-match",
+          "lessonId": "l1-2-2",
+          "gCode": "G04",
+          "type": "upper_lower_match",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.k.form"],
+          "primarySkill": "phonics",
+          "feedback": { "correct": "All matched!", "retry": "Try matching again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": { "pairs": [{ "upper": "K", "lower": "k" }, { "upper": "C", "lower": "c" }, { "upper": "E", "lower": "e" }] }
+        },
+        {
+          "activityId": "act-l1-2-2-word",
+          "lessonId": "l1-2-2",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:word.word_kid"],
+          "primarySkill": "listening",
+          "promptAudio": "word_kid",
+          "options": ["img_C14_word_kid_v1", "img_C08_word_cat_v1", "img_C08_word_hen_v1"],
+          "answer": "img_C14_word_kid_v1",
+          "feedback": { "correct": "Great listening!", "retry": "Listen one more time." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": { "minActivitiesCompleted": 2, "allowRetry": true },
+      "reviewPlan": "次日复习：/k/ 音（c/k）+ 大小写 Kk + 听音寻图 kid。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.3.0"
+      }
+    },
+    {
+      "lessonId": "l1-2-3",
+      "title": "Letter Ee",
+      "level": 1,
+      "unitId": "u1-2",
+      "order": 3,
+      "estimatedMinutes": 10,
+      "learningObjectives": ["kp:letter.e.sound", "kp:letter.e.name", "kp:letter.e.form", "kp:word.word_hen"],
+      "primarySkills": ["phonics"],
+      "secondarySkills": ["listening"],
+      "prerequisites": ["kp:letter.k.sound"],
+      "parentTip": "短音 /e/ 像 'egg' 的开头音；嘴巴放松轻轻发。",
+      "teachingScript": "① 复习 c/k 的 /k/ 音；② 学 /e/ 音（egg 开头音），看 Ee 形状；③ 活动：听音找字母、大小写配对、听音寻图 hen。",
+      "vocabulary": ["word_hen"],
+      "graphemes": ["e"],
+      "phonemes": ["/e/"],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l1-2-3-sound",
+          "lessonId": "l1-2-3",
+          "gCode": "G03",
+          "type": "sound_to_letter",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.e.sound"],
+          "primarySkill": "phonics",
+          "promptAudio": "letter_e",
+          "options": ["E", "K", "H"],
+          "answer": "E",
+          "feedback": { "correct": "That's the /e/ sound!", "retry": "Listen again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        },
+        {
+          "activityId": "act-l1-2-3-match",
+          "lessonId": "l1-2-3",
+          "gCode": "G04",
+          "type": "upper_lower_match",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.e.form"],
+          "primarySkill": "phonics",
+          "feedback": { "correct": "All matched!", "retry": "Try matching again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": { "pairs": [{ "upper": "E", "lower": "e" }, { "upper": "K", "lower": "k" }, { "upper": "C", "lower": "c" }] }
+        },
+        {
+          "activityId": "act-l1-2-3-word",
+          "lessonId": "l1-2-3",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:word.word_hen"],
+          "primarySkill": "listening",
+          "promptAudio": "word_hen",
+          "options": ["img_C08_word_hen_v1", "img_C14_word_kid_v1", "img_C08_word_cat_v1"],
+          "answer": "img_C08_word_hen_v1",
+          "feedback": { "correct": "Great listening!", "retry": "Listen one more time." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": { "minActivitiesCompleted": 2, "allowRetry": true },
+      "reviewPlan": "次日复习：/e/ 音 + 大小写 Ee + 听音寻图 hen。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.3.0"
+      }
+    },
+    {
+      "lessonId": "l1-2-4",
+      "title": "Letter Hh",
+      "level": 1,
+      "unitId": "u1-2",
+      "order": 4,
+      "estimatedMinutes": 10,
+      "learningObjectives": ["kp:letter.h.sound", "kp:letter.h.name", "kp:letter.h.form", "kp:word.word_hat"],
+      "primarySkills": ["phonics"],
+      "secondarySkills": ["listening"],
+      "prerequisites": ["kp:letter.e.sound"],
+      "parentTip": "h 是哈气的声音，像小狗喘气；用 hat 帽子帮孩子记。",
+      "teachingScript": "① 复习 /e/；② 学 /h/ 音（哈气），看 Hh 形状；③ 活动：听音找字母、大小写配对、听音寻图 hat。",
+      "vocabulary": ["word_hat"],
+      "graphemes": ["h"],
+      "phonemes": ["/h/"],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l1-2-4-sound",
+          "lessonId": "l1-2-4",
+          "gCode": "G03",
+          "type": "sound_to_letter",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.h.sound"],
+          "primarySkill": "phonics",
+          "promptAudio": "letter_h",
+          "options": ["H", "E", "R"],
+          "answer": "H",
+          "feedback": { "correct": "That's the /h/ sound!", "retry": "Listen again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        },
+        {
+          "activityId": "act-l1-2-4-match",
+          "lessonId": "l1-2-4",
+          "gCode": "G04",
+          "type": "upper_lower_match",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.h.form"],
+          "primarySkill": "phonics",
+          "feedback": { "correct": "All matched!", "retry": "Try matching again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": { "pairs": [{ "upper": "H", "lower": "h" }, { "upper": "E", "lower": "e" }, { "upper": "K", "lower": "k" }] }
+        },
+        {
+          "activityId": "act-l1-2-4-word",
+          "lessonId": "l1-2-4",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:word.word_hat"],
+          "primarySkill": "listening",
+          "promptAudio": "word_hat",
+          "options": ["img_C16_word_hat_v1", "img_C08_word_hen_v1", "img_C02_word_map_v1"],
+          "answer": "img_C16_word_hat_v1",
+          "feedback": { "correct": "Great listening!", "retry": "Listen one more time." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": { "minActivitiesCompleted": 2, "allowRetry": true },
+      "reviewPlan": "次日复习：/h/ 音 + 大小写 Hh + 听音寻图 hat。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.3.0"
+      }
+    },
+    {
+      "lessonId": "l1-2-5",
+      "title": "Letter Rr",
+      "level": 1,
+      "unitId": "u1-2",
+      "order": 5,
+      "estimatedMinutes": 10,
+      "learningObjectives": ["kp:letter.r.sound", "kp:letter.r.name", "kp:letter.r.form", "kp:word.word_red"],
+      "primarySkills": ["phonics"],
+      "secondarySkills": ["listening"],
+      "prerequisites": ["kp:letter.h.sound"],
+      "parentTip": "r 舌头卷起不碰牙齿；用 red 红色帮孩子记。",
+      "teachingScript": "① 复习 /h/；② 学 /r/ 音（卷舌），看 Rr 形状；③ 活动：听音找字母、大小写配对、听音寻图 red。",
+      "vocabulary": ["word_red"],
+      "graphemes": ["r"],
+      "phonemes": ["/r/"],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l1-2-5-sound",
+          "lessonId": "l1-2-5",
+          "gCode": "G03",
+          "type": "sound_to_letter",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.r.sound"],
+          "primarySkill": "phonics",
+          "promptAudio": "letter_r",
+          "options": ["R", "H", "M"],
+          "answer": "R",
+          "feedback": { "correct": "That's the /r/ sound!", "retry": "Listen again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        },
+        {
+          "activityId": "act-l1-2-5-match",
+          "lessonId": "l1-2-5",
+          "gCode": "G04",
+          "type": "upper_lower_match",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.r.form"],
+          "primarySkill": "phonics",
+          "feedback": { "correct": "All matched!", "retry": "Try matching again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": { "pairs": [{ "upper": "R", "lower": "r" }, { "upper": "H", "lower": "h" }, { "upper": "E", "lower": "e" }] }
+        },
+        {
+          "activityId": "act-l1-2-5-word",
+          "lessonId": "l1-2-5",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:word.word_red"],
+          "primarySkill": "listening",
+          "promptAudio": "word_red",
+          "options": ["img_C03_word_red_v1", "img_C02_word_map_v1", "img_C08_word_hen_v1"],
+          "answer": "img_C03_word_red_v1",
+          "feedback": { "correct": "Great listening!", "retry": "Listen one more time." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": { "minActivitiesCompleted": 2, "allowRetry": true },
+      "reviewPlan": "次日复习：/r/ 音 + 大小写 Rr + 听音寻图 red。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.3.0"
+      }
+    },
+    {
+      "lessonId": "l1-2-6",
+      "title": "Letter Mm",
+      "level": 1,
+      "unitId": "u1-2",
+      "order": 6,
+      "estimatedMinutes": 10,
+      "learningObjectives": ["kp:letter.m.sound", "kp:letter.m.name", "kp:letter.m.form", "kp:word.word_map"],
+      "primarySkills": ["phonics"],
+      "secondarySkills": ["listening"],
+      "prerequisites": ["kp:letter.r.sound"],
+      "parentTip": "m 是抿嘴的声音，像吃东西 'mmm'；用 map 地图帮孩子记。",
+      "teachingScript": "① 复习 /r/；② 学 /m/ 音（抿嘴 mmm），看 Mm 形状；③ 活动：听音找字母、大小写配对、听音寻图 map。",
+      "vocabulary": ["word_map"],
+      "graphemes": ["m"],
+      "phonemes": ["/m/"],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l1-2-6-sound",
+          "lessonId": "l1-2-6",
+          "gCode": "G03",
+          "type": "sound_to_letter",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.m.sound"],
+          "primarySkill": "phonics",
+          "promptAudio": "letter_m",
+          "options": ["M", "R", "D"],
+          "answer": "M",
+          "feedback": { "correct": "That's the /m/ sound!", "retry": "Listen again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        },
+        {
+          "activityId": "act-l1-2-6-match",
+          "lessonId": "l1-2-6",
+          "gCode": "G04",
+          "type": "upper_lower_match",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.m.form"],
+          "primarySkill": "phonics",
+          "feedback": { "correct": "All matched!", "retry": "Try matching again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": { "pairs": [{ "upper": "M", "lower": "m" }, { "upper": "R", "lower": "r" }, { "upper": "H", "lower": "h" }] }
+        },
+        {
+          "activityId": "act-l1-2-6-word",
+          "lessonId": "l1-2-6",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:word.word_map"],
+          "primarySkill": "listening",
+          "promptAudio": "word_map",
+          "options": ["img_C02_word_map_v1", "img_C03_word_red_v1", "img_C08_word_dog_v1"],
+          "answer": "img_C02_word_map_v1",
+          "feedback": { "correct": "Great listening!", "retry": "Listen one more time." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": { "minActivitiesCompleted": 2, "allowRetry": true },
+      "reviewPlan": "次日复习：/m/ 音 + 大小写 Mm + 听音寻图 map。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.3.0"
+      }
+    },
+    {
+      "lessonId": "l1-2-7",
+      "title": "Letter Dd",
+      "level": 1,
+      "unitId": "u1-2",
+      "order": 7,
+      "estimatedMinutes": 10,
+      "learningObjectives": ["kp:letter.d.sound", "kp:letter.d.name", "kp:letter.d.form", "kp:word.word_dog"],
+      "primarySkills": ["phonics"],
+      "secondarySkills": ["listening"],
+      "prerequisites": ["kp:letter.m.sound"],
+      "parentTip": "d 是轻轻弹舌的音，不带尾音；用 dog 帮孩子记。",
+      "teachingScript": "① 复习 /m/；② 学 /d/ 音（轻弹舌），看 Dd 形状；③ 活动：听音找字母、大小写配对、听音寻图 dog。",
+      "vocabulary": ["word_dog"],
+      "graphemes": ["d"],
+      "phonemes": ["/d/"],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l1-2-7-sound",
+          "lessonId": "l1-2-7",
+          "gCode": "G03",
+          "type": "sound_to_letter",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.d.sound"],
+          "primarySkill": "phonics",
+          "promptAudio": "letter_d",
+          "options": ["D", "M", "R"],
+          "answer": "D",
+          "feedback": { "correct": "That's the /d/ sound!", "retry": "Listen again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        },
+        {
+          "activityId": "act-l1-2-7-match",
+          "lessonId": "l1-2-7",
+          "gCode": "G04",
+          "type": "upper_lower_match",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.d.form"],
+          "primarySkill": "phonics",
+          "feedback": { "correct": "All matched!", "retry": "Try matching again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": { "pairs": [{ "upper": "D", "lower": "d" }, { "upper": "M", "lower": "m" }, { "upper": "R", "lower": "r" }] }
+        },
+        {
+          "activityId": "act-l1-2-7-word",
+          "lessonId": "l1-2-7",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:word.word_dog"],
+          "primarySkill": "listening",
+          "promptAudio": "word_dog",
+          "options": ["img_C08_word_dog_v1", "img_C02_word_map_v1", "img_C16_word_hat_v1"],
+          "answer": "img_C08_word_dog_v1",
+          "feedback": { "correct": "Great listening!", "retry": "Listen one more time." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": { "minActivitiesCompleted": 2, "allowRetry": true },
+      "reviewPlan": "次日复习：/d/ 音 + 大小写 Dd + 听音寻图 dog。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.3.0"
+      }
+    },
+    {
+      "lessonId": "l1-2-8",
+      "title": "Group 2 Review",
+      "level": 1,
+      "unitId": "u1-2",
+      "order": 8,
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "kp:letter.c.sound", "kp:letter.k.sound", "kp:letter.e.sound", "kp:letter.h.sound",
+        "kp:letter.r.sound", "kp:letter.m.sound", "kp:letter.d.sound"
+      ],
+      "primarySkills": ["phonics"],
+      "secondarySkills": ["reading"],
+      "prerequisites": ["kp:letter.d.sound"],
+      "parentTip": "复习周：c 和 k 同音容易混，多听多指，不着急。",
+      "teachingScript": "① 依次听 7 个字母音；② 听音找字母（c、d）；③ 单词配对：图连词复习锚点词。",
+      "vocabulary": ["word_cat", "word_kid", "word_map"],
+      "graphemes": ["c", "k", "e", "h", "r", "m", "d"],
+      "phonemes": ["/k/", "/e/", "/h/", "/r/", "/m/", "/d/"],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l1-2-8-sound-c",
+          "lessonId": "l1-2-8",
+          "gCode": "G03",
+          "type": "sound_to_letter",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:letter.c.sound"],
+          "primarySkill": "phonics",
+          "promptAudio": "letter_c",
+          "options": ["C", "K", "E", "H", "R", "M", "D"],
+          "answer": "C",
+          "feedback": { "correct": "That's the /k/ sound!", "retry": "Listen again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        },
+        {
+          "activityId": "act-l1-2-8-match-words",
+          "lessonId": "l1-2-8",
+          "gCode": "G09",
+          "type": "word_match",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:word.word_kid"],
+          "primarySkill": "reading",
+          "feedback": { "correct": "All matched!", "retry": "Try matching again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {
+            "pairs": [
+              { "image": "img_C08_word_cat_v1", "word": "cat" },
+              { "image": "img_C14_word_kid_v1", "word": "kid" },
+              { "image": "img_C02_word_map_v1", "word": "map" }
+            ]
+          }
+        },
+        {
+          "activityId": "act-l1-2-8-sound-d",
+          "lessonId": "l1-2-8",
+          "gCode": "G03",
+          "type": "sound_to_letter",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:letter.d.sound"],
+          "primarySkill": "phonics",
+          "promptAudio": "letter_d",
+          "options": ["D", "M", "R", "H", "E", "K", "C"],
+          "answer": "D",
+          "feedback": { "correct": "That's the /d/ sound!", "retry": "Listen again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": { "minActivitiesCompleted": 2, "allowRetry": true },
+      "reviewPlan": "第二组复习完成；下阶段进入短元音 e 拼读。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.3.0"
       }
     },
     {
@@ -2230,6 +2833,78 @@
         "reviewer": null,
         "reviewedAt": null,
         "version": "0.2.0"
+      }
+    },
+    {
+      "lessonId": "l2-2-1",
+      "title": "Blend with e",
+      "level": 2,
+      "unitId": "u2-2",
+      "order": 1,
+      "estimatedMinutes": 10,
+      "learningObjectives": ["kp:phonics.short_e", "kp:phonics.cvc", "kp:phonemic.blend"],
+      "primarySkills": ["phonics"],
+      "secondarySkills": ["reading"],
+      "prerequisites": ["kp:phonemic.rhyme"],
+      "parentTip": "短元音 e 像 'egg' 的开头音；hen / pen / ten 一起拼。",
+      "teachingScript": "① 复习 /e/ 音；② 慢速拼读 hen：/h/ /e/ /n/ → hen；③ 活动：拼词、看图选词、听音寻图。",
+      "vocabulary": ["word_hen", "word_pen", "word_ten", "word_red"],
+      "graphemes": ["h", "e", "n", "p", "t", "d"],
+      "phonemes": ["/h/", "/e/", "/n/", "/p/", "/t/", "/d/"],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l2-2-1-build",
+          "lessonId": "l2-2-1",
+          "gCode": "G07",
+          "type": "word_builder",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:phonics.cvc"],
+          "primarySkill": "phonics",
+          "promptAudio": "word_ten",
+          "feedback": { "correct": "You built ten!", "retry": "Try building again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": { "targetWord": "ten", "graphemes": ["t", "e", "n"], "phonemes": ["/t/", "/e/", "/n/"], "distractors": ["h", "d"] }
+        },
+        {
+          "activityId": "act-l2-2-1-choose-pen",
+          "lessonId": "l2-2-1",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:word.word_pen"],
+          "primarySkill": "reading",
+          "promptImage": "img_C02_word_pen_v1",
+          "options": ["hen", "pen", "ten"],
+          "answer": "pen",
+          "feedback": { "correct": "Well done!", "retry": "Let's try again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        },
+        {
+          "activityId": "act-l2-2-1-word-hen",
+          "lessonId": "l2-2-1",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:word.word_hen"],
+          "primarySkill": "listening",
+          "promptAudio": "word_hen",
+          "options": ["img_C08_word_hen_v1", "img_C02_word_pen_v1", "img_C06_word_ten_v1"],
+          "answer": "img_C08_word_hen_v1",
+          "feedback": { "correct": "Great listening!", "retry": "Listen one more time." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": { "minActivitiesCompleted": 2, "allowRetry": true },
+      "reviewPlan": "次日复习：拼读 ten、听音寻图 hen、看图选词 pen。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.3.0"
       }
     }
   ]

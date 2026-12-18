@@ -35,6 +35,15 @@
 | l0-6-2 | My Family II | draft | — | — | Phase 6.1 新增 |
 | l0-7-1 | My Face | draft | — | — | Phase 6.1 新增 |
 | l0-7-2 | My Body | draft | — | — | Phase 6.1 新增 |
+| l1-2-1 | Letter Cc | draft | — | — | Phase 6.2 新增；音素须逐条人工核验 |
+| l1-2-2 | Letter Kk | draft | — | — | Phase 6.2 新增 |
+| l1-2-3 | Letter Ee | draft | — | — | Phase 6.2 新增 |
+| l1-2-4 | Letter Hh | draft | — | — | Phase 6.2 新增 |
+| l1-2-5 | Letter Rr | draft | — | — | Phase 6.2 新增 |
+| l1-2-6 | Letter Mm | draft | — | — | Phase 6.2 新增 |
+| l1-2-7 | Letter Dd | draft | — | — | Phase 6.2 新增 |
+| l1-2-8 | Group 2 Review | draft | — | — | Phase 6.2 新增（G03×2 + G09） |
+| l2-2-1 | Blend with e | draft | — | — | Phase 6.2 新增；CVC 目标词须逐词核验 |
 
 ## 资产（audio-scripts.json / image-manifest.json）
 

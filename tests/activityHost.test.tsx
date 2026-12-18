@@ -155,3 +155,50 @@ describe('ActivityHost（G08 声音拆分主流程）', () => {
     expect(input.answers.some((a: { result: string }) => a.result === 'incorrect')).toBe(true);
   });
 });
+
+describe('ActivityHost（G09 单词配对主流程）', () => {
+  const g09Act: ActivityDefinition = {
+    activityId: 'act-g09-01',
+    lessonId: 'l1-2-8',
+    gCode: 'G09',
+    type: 'word_match',
+    difficulty: 2,
+    knowledgePointIds: ['kp:word.word_kid'],
+    primarySkill: 'reading',
+    feedback: { correct: 'All matched!', retry: 'Try matching again.' },
+    hintSteps: ['replay_prompt', 'narrow_options'],
+    config: {
+      pairs: [
+        { image: 'img_C08_word_cat_v1', word: 'cat' },
+        { image: 'img_C14_word_kid_v1', word: 'kid' },
+      ],
+    },
+  };
+
+  it('全部配对完成 → 正确反馈层 + 证据独立', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    render(
+      <ActivityHost activity={g09Act} profileId="p1" accent="en-US" onComplete={vi.fn()} writeEvidence={writeEvidence} />,
+    );
+
+    // 图 → 词 逐一配对（图选项无文字，用词选项定位；图片按钮无文本，通过结构定位不可行，
+    // 直接点击两个单词按钮前的图片：按顺序 图1→词1、图2→词2）
+    const wordButtons = screen.getAllByText(/^(cat|kid)$/);
+    // 图片按钮无文本，按 className opt 中不含文字的按钮顺序点击（先点图再点词）
+    const optButtons = document.querySelectorAll('button.opt');
+    const imageButtons = Array.from(optButtons).filter((b) => b.querySelector('.o-lbl') === null);
+    expect(imageButtons).toHaveLength(2);
+
+    fireEvent.click(imageButtons[0]);
+    fireEvent.click(wordButtons[0]);
+    fireEvent.click(imageButtons[1]);
+    fireEvent.click(wordButtons[1]);
+
+    fireEvent.click(screen.getByText('全部配对完成 🌟'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    const input = writeEvidence.mock.calls[0][0];
+    expect(input.evaluation.result).toBe('correct');
+    expect(input.evaluation.independent).toBe(true);
+    expect(screen.getByText('All matched!')).toBeTruthy();
+  });
+});

@@ -535,6 +535,216 @@
       "updatedAt": "2026-12-18T00:00:00+08:00"
     },
     {
+      "id": "kp:letter.c.sound",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母音 /k/（c）",
+      "level": 1,
+      "prerequisites": ["kp:letter.n.sound"],
+      "checkpoint": true,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.c.name",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母名称 C",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.c.form",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母形状 Cc",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.k.sound",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母音 /k/（k）",
+      "level": 1,
+      "prerequisites": ["kp:letter.c.sound"],
+      "checkpoint": true,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.k.name",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母名称 K",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.k.form",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母形状 Kk",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.e.sound",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母音 /e/",
+      "level": 1,
+      "prerequisites": ["kp:letter.k.sound"],
+      "checkpoint": true,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.e.name",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母名称 E",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.e.form",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母形状 Ee",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.h.sound",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母音 /h/",
+      "level": 1,
+      "prerequisites": ["kp:letter.e.sound"],
+      "checkpoint": true,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.h.name",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母名称 H",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.h.form",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母形状 Hh",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.r.sound",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母音 /r/",
+      "level": 1,
+      "prerequisites": ["kp:letter.h.sound"],
+      "checkpoint": true,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.r.name",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母名称 R",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.r.form",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母形状 Rr",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.m.sound",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母音 /m/",
+      "level": 1,
+      "prerequisites": ["kp:letter.r.sound"],
+      "checkpoint": true,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.m.name",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母名称 M",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.m.form",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母形状 Mm",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.d.sound",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母音 /d/",
+      "level": 1,
+      "prerequisites": ["kp:letter.m.sound"],
+      "checkpoint": true,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.d.name",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母名称 D",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:letter.d.form",
+      "domain": "letter",
+      "skill": "phonics",
+      "title": "字母形状 Dd",
+      "level": 1,
+      "prerequisites": [],
+      "checkpoint": false,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
       "id": "kp:word.word_sun",
       "domain": "word",
       "skill": "listening",
@@ -601,6 +811,61 @@
       "updatedAt": "2026-12-18T00:00:00+08:00"
     },
     {
+      "id": "kp:word.word_kid",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 kid",
+      "level": 1,
+      "prerequisites": ["kp:letter.k.sound"],
+      "checkpoint": false,
+      "refId": "word_kid",
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hen",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hen",
+      "level": 1,
+      "prerequisites": ["kp:letter.h.sound", "kp:letter.e.sound"],
+      "checkpoint": false,
+      "refId": "word_hen",
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_map",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 map",
+      "level": 1,
+      "prerequisites": ["kp:letter.m.sound"],
+      "checkpoint": false,
+      "refId": "word_map",
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hat",
+      "level": 1,
+      "prerequisites": ["kp:letter.h.sound"],
+      "checkpoint": false,
+      "refId": "word_hat",
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_ten",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 ten",
+      "level": 2,
+      "prerequisites": ["kp:letter.t.sound", "kp:letter.e.sound", "kp:letter.n.sound"],
+      "checkpoint": false,
+      "refId": "word_ten",
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
       "id": "kp:phonics.cvc",
       "domain": "phonics",
       "skill": "phonics",
@@ -632,6 +897,16 @@
       "prerequisites": ["kp:letter.i.sound"],
       "checkpoint": false,
       "updatedAt": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.short_e",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "短元音 e /e/",
+      "level": 2,
+      "prerequisites": ["kp:letter.e.sound"],
+      "checkpoint": true,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
     },
     {
       "id": "kp:phonemic.blend",
