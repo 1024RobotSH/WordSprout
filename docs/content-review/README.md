@@ -32,7 +32,8 @@ draft ──内容编辑自查──▶ pending ──拼读审核+试听+图词
 
 - 课程 `contentReview.status`：`draft → reviewed`（reviewed 时须填写 reviewer / reviewedAt / version）
 - 只有 `approved` 的音频/图片才能被已审核课程引用（`validate:content` 引用闭合 + `validate:assets` 物理文件校验）
-- 双口音成对：同一 audioId 的 en-US 与 en-GB 须同时 approved 且版本一致，缺一即门禁失败（12.7）
+- 口音成对（首发口径，PRD V2.3.1 第 17 条）：同一 audioId 须保留 en-US 与 en-GB 两条记录行；
+  首发只需 en-US approved 即可进发布（en-GB 行保持 draft）；恢复双口音批次后须成对 approved 且版本一致
 - 修改内容后版本号递增，重新走审核，不覆盖历史记录
 
 ## Phase 4 内容现状（2026-12-18）

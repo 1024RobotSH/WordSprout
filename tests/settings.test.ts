@@ -31,6 +31,10 @@ describe('clampSettings', () => {
     expect(clampSettings({ accent: 'fr-FR' as AppSettings['accent'] }).accent).toBe('en-US');
   });
 
+  it('en-GB 在首发口径下回落 en-US（决策 2026-12-18：首发仅 en-US，旧档案自动迁移）', () => {
+    expect(clampSettings({ accent: 'en-GB' }).accent).toBe('en-US');
+  });
+
   it('非法 zhAssist 回落 initial', () => {
     expect(clampSettings({ zhAssist: 'sometimes' as AppSettings['zhAssist'] }).zhAssist).toBe('initial');
   });
@@ -46,8 +50,8 @@ describe('clampSettings', () => {
   });
 
   it('合法补丁正常生效', () => {
-    const result = clampSettings({ accent: 'en-GB', volume: 0.5, highContrast: true });
-    expect(result.accent).toBe('en-GB');
+    const result = clampSettings({ accent: 'en-US', volume: 0.5, highContrast: true });
+    expect(result.accent).toBe('en-US');
     expect(result.volume).toBe(0.5);
     expect(result.highContrast).toBe(true);
   });

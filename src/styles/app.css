@@ -1809,6 +1809,12 @@ button {
   background: var(--green-700);
   color: #fff;
 }
+.segmini button:disabled {
+  opacity: 0.45;
+  cursor: default;
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+}
 .range {
   width: 220px;
   accent-color: var(--green-500);

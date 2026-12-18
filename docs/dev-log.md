@@ -199,11 +199,14 @@ Phase 3 验收 4 条：活动由 JSON 配置驱动 / 答案反馈证据正确 / 
 
 ### 已知问题 / 阶段差异
 
-1. **内容生产阻塞项（PRD 13.1）**：真人录音与词图尚未启动——Phase 4 验收要求
-   "核心音素录音人工核验"：至少 6 个字母音须先行真人录制并逐条人工通过；
-   委托清单用 `npm run audio:inventory` 导出，生产计划见 docs/content-production/
-2. 全部 18 课为 draft 状态（AI 起草）；12.3 七步人工审核与 reviewed 流转在真人资产到位后执行
-3. 词图仍为 Emoji 占位（29 词）；Emoji 真机核验清单待 iPad 实测（docs/emoji-device-check.md）
+1. **首发音频口径（决策 2026-12-18，PRD V2.3.1 第 17 条）**：首发全部使用 TTS 占位音频
+   （本地预生成、draft wav）、仅 en-US 口音（en-GB 选项在设置中禁用，旧档案自动回落 en-US）；
+   真人录音（12.5）与验收 A24 顺延至后续批次。已知教学风险：TTS 音素会读成字母名
+   （/s/ → "ess"），L1 字母课与 L2 拼读课的音素教学须在真人录音到位后按 12.3 复验。
+   决策记录与跟进项见 docs/decisions/2026-12-18-audio-launch-mode.md；双口音门禁已调整为
+   "首发口音优先"模式（LAUNCH_ACCENTS，含单测）
+2. 词图生产尚未启动（12.6）；当前 Emoji 占位（29 词），清单见 docs/content-production/
+3. 全部 18 课为 draft 状态（AI 起草）；12.3 七步人工审核与 reviewed 流转待执行
 4. L0 首发范围为 4 单元 8 课（PRD 3.8 基线 8 单元 16 课）；其余 4 单元（My Classroom /
    Numbers / My Family / My Body）随 Phase 6 课程扩充补入
 5. G04 复习课证据落在 knowledgePointIds[0]（单条证据）；多知识点每题证据仍为 Phase 3 已知
@@ -214,8 +217,8 @@ Phase 3 验收 4 条：活动由 JSON 配置驱动 / 答案反馈证据正确 / 
 ### 真机验收（待执行）
 
 Phase 4 验收 4 条：课程先修关系正确（由 unlock 单测 + validate:content 先修无环保障）/
-题目不超已学拼读知识（lint:decodable 全绿）/ 核心音素人工核验（真人录音，用户侧）/
-13.2 可用性测试（通过方可进入 Phase 5）。
+题目不超已学拼读知识（lint:decodable 全绿）/ 核心音素人工核验（**顺延至真人录音批次**，
+PRD V2.3.1 第 17 条）/ 13.2 可用性测试（通过方可进入 Phase 5）。
 真机重点：iPad 逐课试学 L0→L1→L2 解锁链路与检查点、7 课字母课触控、CVC 拼词、
 Emoji 渲染核验清单、可用性测试物色。
 **状态：待目标 iPad 实测（代码已本地提交，等待上传指令后部署）。**

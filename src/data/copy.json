@@ -111,7 +111,7 @@
   "copy.modal.confirm": { "en": "Yes, continue", "zh": "确认，继续", "reviewed": true },
 
   "copy.settings.accent": { "en": "English accent", "zh": "英语口音", "reviewed": true },
-  "copy.settings.accentD": { "en": "American (default) or British · saved per profile", "zh": "美式 en-US（默认）/ 英式 en-GB 可选 · 按档案保存", "reviewed": true },
+  "copy.settings.accentD": { "en": "American en-US (default) · British en-GB audio arrives in a later batch · saved per profile", "zh": "美式 en-US（默认）· 英式 en-GB 音频将在后续批次上线 · 按档案保存", "reviewed": true },
   "copy.settings.volume": { "en": "Volume", "zh": "音量", "reviewed": true },
   "copy.settings.volumeD": { "en": "In-app volume 0–100%", "zh": "应用内音量 0–100%（系统静音开关优先）", "reviewed": true },
   "copy.settings.captions": { "en": "Captions", "zh": "中文字幕", "reviewed": true },

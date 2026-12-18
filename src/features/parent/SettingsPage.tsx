@@ -49,7 +49,7 @@ export function SettingsPage() {
             desc={label('copy.settings.accentD')}
             control={
               <SegMini<Accent>
-                options={ACCENT_OPTIONS.map((o) => ({ value: o.value, label: o.label }))}
+                options={ACCENT_OPTIONS.map((o) => ({ value: o.value, label: o.label, disabled: o.disabled }))}
                 value={settings.accent}
                 onChange={(accent) => patch({ accent })}
               />

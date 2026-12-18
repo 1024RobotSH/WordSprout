@@ -7,7 +7,8 @@ declare module '*contentValidation.mjs' {
   export function findDuplicateWords(words: Array<{ id: string; word: string }>): Array<{ file: string; path: string; message: string }>;
   export function checkPrerequisiteIntegrity(points: Array<{ id: string; prerequisites: string[] }>): Array<{ file: string; path: string; message: string }>;
   export function validateCopy(copyData: Record<string, { en?: string; zh?: string; reviewed: boolean }>): Array<{ file: string; path: string; message: string }>;
-  export function checkAudioPairing(audioRef: string, audioScripts: unknown[], path: string): Array<{ file: string; path: string; message: string }>;
+  export function checkAudioPairing(audioRef: string, audioScripts: unknown[], path: string, launchAccents?: string[]): Array<{ file: string; path: string; message: string }>;
+  export function validateAudioScripts(scripts: unknown[], launchAccents?: string[]): Array<{ file: string; path: string; message: string }>;
   export function runContentValidation(contentDir: string, schemaDir: string): { errors: Array<{ file: string; path: string; message: string }>; warnings: string[] };
 }
 

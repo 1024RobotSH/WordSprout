@@ -1,7 +1,8 @@
 /**
  * validate:assets —— 资产校验门禁（PRD 12.8）
  * - approved 状态的音频/图片必须存在物理文件且命名符合 12.5 / 12.6
- * - 音频清单中每个资源 ID 均须成对存在 en-US 与 en-GB 两条已审核记录（版本号同步）
+ * - 音频清单每个资源 ID 均须保留 en-US 与 en-GB 两条记录行；approved 行须覆盖全部首发口音
+ *   （LAUNCH_ACCENTS，决策 2026-12-18 / PRD V2.3.1 第 17 条）且版本号同步
  * - PWA 图标与自托管字体必须就位（10.8 / 10.11）
  * 未审核（draft/pending）内容允许缺失文件（分批生产期），但不得进入 production 构建（由 validate:content 把关引用）。
  *
@@ -27,7 +28,9 @@ for (const img of imageManifest.images) {
 }
 
 // 2. 音频脚本：approved 必须存在物理文件（public/audio/，命名 12.5：
-//    {类型}_{内容}_{口音}_{版本}.{扩展名}，双口音成对、版本同步）
+//    {类型}_{内容}_{口音}_{版本}.{扩展名}）；approved 行须覆盖全部首发口音、版本同步
+//    （首发口径 LAUNCH_ACCENTS，决策 2026-12-18；非首发口音行保持 draft 即可）
+const LAUNCH_ACCENTS = ['en-US'];
 const byId = new Map();
 for (const s of audioScripts.scripts) {
   if (!byId.has(s.audioId)) byId.set(s.audioId, []);
@@ -36,16 +39,16 @@ for (const s of audioScripts.scripts) {
 for (const [audioId, rows] of byId) {
   const approved = rows.filter((r) => r.status === 'approved');
   if (approved.length === 0) continue;
-  const accents = approved.map((r) => r.accent);
-  if (!accents.includes('en-US') || !accents.includes('en-GB')) {
-    errors.push(`audio-scripts.json → scripts[${audioId}]: 仅单口音 approved，双口音须成对（PRD 12.7）`);
+  const missing = LAUNCH_ACCENTS.filter((a) => !approved.some((r) => r.accent === a));
+  if (missing.length > 0) {
+    errors.push(`audio-scripts.json → scripts[${audioId}]: 首发口音 ${missing.join(' / ')} 未 approved（首发口径见 PRD V2.3.1 第 17 条）`);
   }
   const versions = new Set(approved.map((r) => r.version));
   if (versions.size > 1) {
-    errors.push(`audio-scripts.json → scripts[${audioId}]: 双口音版本不一致 ${[...versions].join(' / ')}（PRD 12.7 版本号同步）`);
+    errors.push(`audio-scripts.json → scripts[${audioId}]: approved 口音版本不一致 ${[...versions].join(' / ')}（PRD 12.7 版本号同步）`);
   }
   for (const s of approved) {
-    const version = versions.values().next().value;
+    const version = s.version;
     const fileName = `${s.type}_${audioId}_${s.accent}_v${version}.m4a`;
     const file = join(root, 'public', 'audio', fileName);
     if (!existsSync(file)) {

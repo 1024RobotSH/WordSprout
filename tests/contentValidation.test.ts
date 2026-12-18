@@ -10,6 +10,7 @@ import {
   GCODE_TYPE_MAP,
   isPluralVariant,
   normalizeWordKey,
+  validateAudioScripts,
   validateCopy,
 } from '../scripts/contentValidation.mjs';
 
@@ -91,6 +92,42 @@ describe('checkAudioPairing（PRD 12.7 双口音成对）', () => {
     const scripts = [
       { audioId: 'word_cat', accent: 'en-US', status: 'approved', version: 2 },
       { audioId: 'word_cat', accent: 'en-GB', status: 'approved', version: 1 },
+    ];
+    expect(checkAudioPairing('word_cat', scripts, 'x')).toHaveLength(1);
+  });
+});
+
+describe('checkAudioPairing / validateAudioScripts（首发口音模式，PRD V2.3.1 第 17 条）', () => {
+  it('首发仅 en-US：en-US approved + en-GB draft → 通过', () => {
+    const scripts = [
+      { audioId: 'word_cat', accent: 'en-US', status: 'approved', version: 1 },
+      { audioId: 'word_cat', accent: 'en-GB', status: 'draft', version: 1 },
+    ];
+    expect(checkAudioPairing('word_cat', scripts, 'x', ['en-US'])).toEqual([]);
+    expect(validateAudioScripts(scripts, ['en-US'])).toEqual([]);
+  });
+
+  it('首发仅 en-US：en-GB approved 而 en-US 未 approved → 报错', () => {
+    const scripts = [
+      { audioId: 'word_cat', accent: 'en-US', status: 'draft', version: 1 },
+      { audioId: 'word_cat', accent: 'en-GB', status: 'approved', version: 1 },
+    ];
+    expect(checkAudioPairing('word_cat', scripts, 'x', ['en-US'])).toHaveLength(1);
+    expect(validateAudioScripts(scripts, ['en-US'])).toHaveLength(1);
+  });
+
+  it('首发仅 en-US：en-GB 的版本不参与首发校验 → 通过', () => {
+    const scripts = [
+      { audioId: 'word_cat', accent: 'en-US', status: 'approved', version: 2 },
+      { audioId: 'word_cat', accent: 'en-GB', status: 'approved', version: 1 },
+    ];
+    expect(checkAudioPairing('word_cat', scripts, 'x', ['en-US'])).toEqual([]);
+  });
+
+  it('默认双口音口径保持原行为（en-GB 未 approved 仍报错）', () => {
+    const scripts = [
+      { audioId: 'word_cat', accent: 'en-US', status: 'approved', version: 1 },
+      { audioId: 'word_cat', accent: 'en-GB', status: 'draft', version: 1 },
     ];
     expect(checkAudioPairing('word_cat', scripts, 'x')).toHaveLength(1);
   });

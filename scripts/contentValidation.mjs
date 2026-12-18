@@ -10,7 +10,7 @@
  * - 知识点：ID 唯一、prerequisites 存在且无环（PRD 4.2 规则 1）
  * - 课程：gCode/type 映射符合 5.2.1；知识点引用存在；lesson/unit 互引闭合；
  *   课内 vocabulary 引用存在；已审核（reviewed）课程的音频/图片引用闭合且清单状态 approved；
- *   双口音成对：引用音频的 en-US 与 en-GB 两条脚本须同时 approved 且版本一致（PRD 12.7）
+ *   口音成对：引用音频须全部首发口音 approved 且版本一致（首发口径 LAUNCH_ACCENTS，PRD 12.7）
  * - 文案：copy.* 键名规范、en/zh 齐全、reviewed=true（PRD 12.7）
  */
 import Ajv from 'ajv';
@@ -18,6 +18,13 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 export const TOTAL_WORD_COUNT = 534; // PRD 3.2.1：全量词库唯一词数
+
+/**
+ * 首发口音模式（决策 2026-12-18，PRD V2.3.1 第 17 条）：首发仅 en-US，en-GB 推迟。
+ * 音频脚本保留双口音记录行（en-GB 可保持 draft），但已审核课程/词库的准入只要求首发口音 approved。
+ * 恢复双口音批次时改为 ['en-US', 'en-GB'] 并同步单测。
+ */
+export const LAUNCH_ACCENTS = Object.freeze(['en-US']);
 
 /* ---------- 5.2.1 映射表（与 src/data/activityTypes.ts 保持一致，脚本不依赖 TS 编译） ---------- */
 export const GCODE_TYPE_MAP = Object.freeze({
@@ -173,7 +180,7 @@ export function validateCurriculum(curriculum, deps) {
       // 已审核课程的资产引用闭合（PRD 12.8）
       if (reviewed) {
         for (const audioRef of [act.promptAudio].filter(Boolean)) {
-          errors.push(...checkAudioPairing(audioRef, audioScripts, `lessons[${lesson.lessonId}].activities[${act.activityId}].promptAudio`));
+          errors.push(...checkAudioPairing(audioRef, audioScripts, `lessons[${lesson.lessonId}].activities[${act.activityId}].promptAudio`, LAUNCH_ACCENTS));
         }
         for (const imgRef of [...(act.options ?? []), ...(act.promptImage ? [act.promptImage] : []), ...(act.answer ? [act.answer] : [])].filter((r) => r.startsWith('img_'))) {
           const img = imageManifest.find((m) => m.imageId === imgRef);
@@ -201,36 +208,47 @@ export function validateCurriculum(curriculum, deps) {
   return errors;
 }
 
-/** 双口音成对校验（PRD 12.7/12.8）：引用的 audioId 须解析出 en-US 与 en-GB 两条 approved 且版本一致 */
-export function checkAudioPairing(audioRef, audioScripts, path) {
+/**
+ * 口音成对校验（PRD 12.7/12.8；首发口径见 LAUNCH_ACCENTS）：
+ * 引用的 audioId 须解析出全部首发口音 approved 且版本一致；非首发口音行可保持 draft（记录保留）。
+ * @param {string} audioRef
+ * @param {Array} audioScripts
+ * @param {string} path 课程数据中的引用位置
+ * @param {string[]} [launchAccents] 首发口音列表（默认双口音，与旧单测行为一致）
+ */
+export function checkAudioPairing(audioRef, audioScripts, path, launchAccents = ['en-US', 'en-GB']) {
   const errors = [];
   const rows = audioScripts.filter((s) => s.audioId === audioRef);
-  const us = rows.find((r) => r.accent === 'en-US');
-  const gb = rows.find((r) => r.accent === 'en-GB');
-  if (!us || !gb) {
-    errors.push({ file: 'curriculum.json', path, message: `音频 ${audioRef} 缺少 ${!us ? 'en-US' : 'en-GB'} 脚本（双口音须成对）` });
-    return errors;
+  const versions = new Set();
+  for (const accent of launchAccents) {
+    const row = rows.find((r) => r.accent === accent);
+    if (!row) {
+      errors.push({ file: 'curriculum.json', path, message: `音频 ${audioRef} 缺少 ${accent} 脚本（口音须成对记录）` });
+      continue;
+    }
+    if (row.status !== 'approved') {
+      errors.push({ file: 'curriculum.json', path, message: `音频 ${audioRef} 首发口音 ${accent} 未 approved（当前: ${row.status}；首发口音须全部 approved）` });
+      continue;
+    }
+    versions.add(row.version);
   }
-  if (us.status !== 'approved' || gb.status !== 'approved') {
-    errors.push({ file: 'curriculum.json', path, message: `音频 ${audioRef} 双口音脚本未全部 approved（en-US: ${us.status}, en-GB: ${gb.status}）` });
-  }
-  if (us.version !== gb.version) {
-    errors.push({ file: 'curriculum.json', path, message: `音频 ${audioRef} 双口音版本不一致（en-US: v${us.version}, en-GB: v${gb.version}）` });
+  if (versions.size > 1) {
+    errors.push({ file: 'curriculum.json', path, message: `音频 ${audioRef} 口音版本不一致 ${[...versions].map((v) => `v${v}`).join(' / ')}（PRD 12.7 版本号同步）` });
   }
   return errors;
 }
 
 /* ---------- 词汇语义校验（唯一性之外） ---------- */
-export function validateVocabularySemantics(vocabData) {
+export function validateVocabularySemantics(vocabData, launchAccents = ['en-US', 'en-GB']) {
   const errors = [];
   if (vocabData.complete === true && vocabData.words.length !== TOTAL_WORD_COUNT) {
     errors.push({ file: 'vocabulary.json', path: 'words', message: `complete=true 但词数 ${vocabData.words.length} ≠ ${TOTAL_WORD_COUNT}（PRD 12.2 总数约束）` });
   }
   for (const w of vocabData.words) {
     if (w.reviewed === true) {
-      const hasBothAccents = (w.accents ?? []).includes('en-US') && (w.accents ?? []).includes('en-GB');
-      if (!hasBothAccents) {
-        errors.push({ file: 'vocabulary.json', path: `words[${w.id}]`, message: 'reviewed=true 但 accents 未同时包含 en-US 与 en-GB（PRD 12.2 准入约束）' });
+      const missing = launchAccents.filter((a) => !(w.accents ?? []).includes(a));
+      if (missing.length > 0) {
+        errors.push({ file: 'vocabulary.json', path: `words[${w.id}]`, message: `reviewed=true 但 accents 未包含首发口音 ${missing.join(' / ')}（PRD 12.2 准入约束）` });
       }
       if (!w.image || !w.audio || !w.category) {
         errors.push({ file: 'vocabulary.json', path: `words[${w.id}]`, message: 'reviewed=true 但 image/audio/category 不齐全' });
@@ -256,7 +274,7 @@ export function validateCopy(copyData) {
 }
 
 /* ---------- 音频脚本 / 图片清单语义校验 ---------- */
-export function validateAudioScripts(scripts) {
+export function validateAudioScripts(scripts, launchAccents = ['en-US', 'en-GB']) {
   const errors = [];
   const seen = new Set();
   for (const s of scripts) {
@@ -275,15 +293,19 @@ export function validateAudioScripts(scripts) {
     const accents = rows.map((r) => r.accent);
     for (const a of ['en-US', 'en-GB']) {
       if (!accents.includes(a)) {
-        errors.push({ file: 'audio-scripts.json', path: `scripts[${audioId}]`, message: `缺少 ${a} 口音脚本（双口音须成对，PRD 10.5）` });
+        errors.push({ file: 'audio-scripts.json', path: `scripts[${audioId}]`, message: `缺少 ${a} 口音脚本（口音须成对记录，PRD 10.5）` });
       }
     }
     const approved = rows.filter((r) => r.status === 'approved');
-    if (approved.length === 1) {
-      errors.push({ file: 'audio-scripts.json', path: `scripts[${audioId}]`, message: '仅单口音 approved，须成对审核（PRD 12.7）' });
+    if (approved.length > 0) {
+      const missing = launchAccents.filter((a) => !approved.some((r) => r.accent === a));
+      if (missing.length > 0) {
+        errors.push({ file: 'audio-scripts.json', path: `scripts[${audioId}]`, message: `首发口音 ${missing.join(' / ')} 未 approved（首发口音须全部 approved，PRD 12.7；首发口径见 LAUNCH_ACCENTS）` });
+      }
     }
-    if (approved.length === 2 && approved[0].version !== approved[1].version) {
-      errors.push({ file: 'audio-scripts.json', path: `scripts[${audioId}]`, message: '双口音 approved 版本不一致（PRD 12.7 版本号同步）' });
+    const approvedVersions = new Set(approved.map((r) => r.version));
+    if (approvedVersions.size > 1) {
+      errors.push({ file: 'audio-scripts.json', path: `scripts[${audioId}]`, message: 'approved 口音版本不一致（PRD 12.7 版本号同步）' });
     }
   }
   return errors;
@@ -332,10 +354,10 @@ export function runContentValidation(contentDir, schemaDir) {
 
   // 2. 语义校验（Schema 无法表达的约束）
   errors.push(...findDuplicateWords(vocabData.words));
-  errors.push(...validateVocabularySemantics(vocabData));
+  errors.push(...validateVocabularySemantics(vocabData, LAUNCH_ACCENTS));
   errors.push(...checkPrerequisiteIntegrity(kpData.points));
   errors.push(...validateCopy(copyData));
-  errors.push(...validateAudioScripts(audioData.scripts));
+  errors.push(...validateAudioScripts(audioData.scripts, LAUNCH_ACCENTS));
   errors.push(...validateImageManifest(imageData.images));
 
   const kpIds = new Set(kpData.points.map((p) => p.id));
