@@ -33,6 +33,7 @@ jobs:
       - run: npm run test
       - run: npm run validate:content
       - run: npm run validate:assets
+      - run: npm run lint:decodable
       # 生产构建（仅收录审核通过内容；产物输出 dist/）
       - run: npm run build
         env:

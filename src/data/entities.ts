@@ -150,6 +150,7 @@ export interface ActivityDefinition {
   primarySkill: Skill;
   promptAudio?: string;
   promptText?: string;
+  promptImage?: string;
   options?: string[];
   answer?: string;
   feedback: { correct: string; retry: string };

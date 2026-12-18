@@ -18,28 +18,38 @@ import { getLesson, getLessonWords } from '@/services/courseData';
 import { audioManager } from '@/services/audio/AudioManager';
 import { playSfx, setSfxEnabled } from '@/services/audio/Sfx';
 import { awardStar, totalStars } from '@/services/progress/rewards';
+import { completedActivityIds } from '@/services/progress/evidenceService';
 import { completeSession, ensureSession, isValidResume, saveResumePoint } from '@/services/session/sessionService';
+import { ActivityHost } from '@/features/activities/ActivityHost';
+import { ACTIVITY_TYPE_LABELS } from '@/data/activityTypes';
 import { useApp } from '@/services/storage/AppContext';
 import { db } from '@/services/storage/db';
 import type { AudioState } from '@/services/audio/AudioManager';
-import type { VocabularyItem } from '@/data/entities';
+import type { ActivityDefinition, VocabularyItem } from '@/data/entities';
 
 interface PlayerStep {
-  kind: 'word' | 'review';
+  kind: 'word' | 'activity' | 'review';
   word?: VocabularyItem;
+  activity?: ActivityDefinition;
   audioId: string | null;
   label: string;
 }
 
-/** Phase 2 步骤 = 课内词汇词卡 ×N + 复习步（活动在 Phase 3 接入后按 completionCriteria 判定完成） */
-function buildSteps(lessonWords: VocabularyItem[]): PlayerStep[] {
+/** 步骤 = 词卡（Learn）×N + 互动活动（Play）×M + 复习步（Review），顺序对应 6.1 课程结构 */
+function buildSteps(lessonWords: VocabularyItem[], activities: ActivityDefinition[]): PlayerStep[] {
   const wordSteps: PlayerStep[] = lessonWords.map((w) => ({
     kind: 'word',
     word: w,
     audioId: w.audio,
     label: w.word,
   }));
-  return [...wordSteps, { kind: 'review', audioId: null, label: 'review' }];
+  const activitySteps: PlayerStep[] = activities.map((a) => ({
+    kind: 'activity',
+    activity: a,
+    audioId: a.promptAudio ?? null,
+    label: ACTIVITY_TYPE_LABELS[a.gCode] ?? a.type,
+  }));
+  return [...wordSteps, ...activitySteps, { kind: 'review', audioId: null, label: 'review' }];
 }
 
 export function PlayerPage() {
@@ -50,7 +60,7 @@ export function PlayerPage() {
 
   const lesson = lessonId ? getLesson(lessonId) : undefined;
   const words = useMemo(() => (lesson ? getLessonWords(lesson) : []), [lesson]);
-  const steps = useMemo(() => buildSteps(words), [words]);
+  const steps = useMemo(() => buildSteps(words, lesson?.activities ?? []), [words, lesson]);
 
   const [stepIndex, setStepIndex] = useState(0);
   const [audioState, setAudioState] = useState<AudioState>('idle');
@@ -59,6 +69,8 @@ export function PlayerPage() {
   const [showResumeCard, setShowResumeCard] = useState(false);
   const [showReminder, setShowReminder] = useState(false);
   const [reminderShown, setReminderShown] = useState(false);
+  /** 已完成的活动（本次会话 + 历史记录，完成判定与断点恢复） */
+  const [completedActs, setCompletedActs] = useState<Set<string>>(new Set());
   const sessionStartRef = useRef<number>(Date.now());
   const bootRef = useRef(false);
 
@@ -70,7 +82,9 @@ export function PlayerPage() {
     let cancelled = false;
     void (async () => {
       const session = await ensureSession(profile.id, lessonId);
+      const doneActs = await completedActivityIds(profile.id, lessonId);
       if (cancelled) return;
+      setCompletedActs(doneActs);
       setSessionId(session.id);
       const valid = isValidResume(session) && session.resumePoint !== null;
       if (valid && session.resumePoint!.activityIndex < steps.length) {
@@ -166,6 +180,7 @@ export function PlayerPage() {
 
   const step = steps[Math.min(stepIndex, steps.length - 1)];
   const isReviewStep = step.kind === 'review';
+  const isActivityStep = step.kind === 'activity';
 
   const goNext = () => {
     if (stepIndex < steps.length - 1) {
@@ -182,9 +197,14 @@ export function PlayerPage() {
     }
   };
 
-  /** 完成课程：写完成状态 + 奖励（8.5.1：课 +2⭐，同日去重）→ 完成页 */
+  /** 完成课程：满足 completionCriteria（Phase 3 起为 minActivitiesCompleted）→ 奖励（8.5.1）→ 完成页 */
   const finish = async () => {
     if (!sessionId) return;
+    const required = lesson.completionCriteria.minActivitiesCompleted;
+    if (completedActs.size < required) {
+      show(t('copy.player.finishGate', { n: required }, settings?.zhAssist));
+      return;
+    }
     playSfx('complete');
     await completeSession(sessionId);
     const existing = await db.rewards.where('profileId').equals(profile.id).toArray();
@@ -219,6 +239,19 @@ export function PlayerPage() {
         }
       />
 
+      {isActivityStep && step.activity ? (
+        <ActivityHost
+          activity={step.activity}
+          profileId={profile.id}
+          accent={accent}
+          zhAssist={settings?.zhAssist ?? 'initial'}
+          progress={{ total: steps.length, current: stepIndex }}
+          onComplete={() => {
+            setCompletedActs((prev) => new Set([...prev, step.activity!.activityId]));
+            goNext();
+          }}
+        />
+      ) : (
       <div className="content">
         <div className="player-card">
           <div className="buddy" style={{ left: 26, top: 58 }}>
@@ -263,6 +296,28 @@ export function PlayerPage() {
                   </button>
                 ))}
               </div>
+              {lesson.activities.length > 0 && (
+                <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', justifyContent: 'center' }}>
+                  {lesson.activities.map((a, i) => {
+                    const done = completedActs.has(a.activityId);
+                    const name = ACTIVITY_TYPE_LABELS[a.gCode] ?? a.type;
+                    return done ? (
+                      <span key={a.activityId} className="chip" style={{ fontSize: 16, padding: '6px 14px' }}>
+                        {t('copy.player.reviewActivityDone', { i: i + 1, name }, settings?.zhAssist)}
+                      </span>
+                    ) : (
+                      <span key={a.activityId} className="tag" style={{ background: 'var(--locked-bg)', color: 'var(--locked-ink)', fontSize: 16 }}>
+                        {t('copy.player.reviewActivityTodo', { i: i + 1, name }, settings?.zhAssist)}
+                      </span>
+                    );
+                  })}
+                </div>
+              )}
+              {lesson.completionCriteria.minActivitiesCompleted > 0 && completedActs.size < lesson.completionCriteria.minActivitiesCompleted && (
+                <div className="evi" style={{ textAlign: 'center', marginTop: 6 }}>
+                  {t('copy.player.reviewGateNote', { n: lesson.completionCriteria.minActivitiesCompleted }, settings?.zhAssist)}
+                </div>
+              )}
             </>
           )}
 
@@ -327,23 +382,23 @@ export function PlayerPage() {
           )}
         </div>
       </div>
+      )}
 
       <div className="bottom-bar" style={{ display: 'flex', gap: 14, alignItems: 'center' }}>
-        {stepIndex > 0 ? (
+        {stepIndex > 0 && (
           <Button variant="ghost" size="sm" onClick={goPrev}>
             {t('copy.player.prev', undefined, settings?.zhAssist)}
           </Button>
-        ) : (
-          <span />
         )}
         <div style={{ flex: 1 }} />
-        {isReviewStep ? (
-          <Button onClick={() => void finish()}>{t('copy.player.finish', undefined, settings?.zhAssist)}</Button>
-        ) : (
-          <Button variant="blue" onClick={goNext}>
-            {t('copy.player.next', undefined, settings?.zhAssist)}
-          </Button>
-        )}
+        {!isActivityStep &&
+          (isReviewStep ? (
+            <Button onClick={() => void finish()}>{t('copy.player.finish', undefined, settings?.zhAssist)}</Button>
+          ) : (
+            <Button variant="blue" onClick={goNext}>
+              {t('copy.player.next', undefined, settings?.zhAssist)}
+            </Button>
+          ))}
       </div>
 
       {/* S26 后台返回恢复卡：保持暂停，不自动续播 */}

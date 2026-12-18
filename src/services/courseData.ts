@@ -43,6 +43,14 @@ export function getVocabularyById(id: string): VocabularyItem | undefined {
   return vocabulary.find((w) => w.id === id);
 }
 
+export function getVocabularyByWord(word: string): VocabularyItem | undefined {
+  return vocabulary.find((w) => w.word.toLowerCase() === word.toLowerCase());
+}
+
+export function getVocabularyByImage(imageId: string): VocabularyItem | undefined {
+  return vocabulary.find((w) => w.image === imageId);
+}
+
 export function getKnowledgePoint(id: string): KnowledgePoint | undefined {
   return knowledgePoints.find((k) => k.id === id);
 }

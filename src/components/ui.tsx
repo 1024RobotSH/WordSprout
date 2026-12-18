@@ -15,6 +15,7 @@ export function Button({
   block = false,
   disabled = false,
   className = '',
+  style,
   ariaLabel,
 }: {
   children: ReactNode;
@@ -24,6 +25,7 @@ export function Button({
   block?: boolean;
   disabled?: boolean;
   className?: string;
+  style?: CSSProperties;
   ariaLabel?: string;
 }) {
   const cls = [
@@ -36,7 +38,7 @@ export function Button({
     .filter(Boolean)
     .join(' ');
   return (
-    <button className={cls} onClick={onClick} disabled={disabled} aria-label={ariaLabel}>
+    <button className={cls} onClick={onClick} disabled={disabled} style={style} aria-label={ariaLabel}>
       {children}
     </button>
   );

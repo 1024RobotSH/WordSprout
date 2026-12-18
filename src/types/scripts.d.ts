@@ -10,3 +10,20 @@ declare module '*contentValidation.mjs' {
   export function checkAudioPairing(audioRef: string, audioScripts: unknown[], path: string): Array<{ file: string; path: string; message: string }>;
   export function runContentValidation(contentDir: string, schemaDir: string): { errors: Array<{ file: string; path: string; message: string }>; warnings: string[] };
 }
+
+declare module '*decodableValidation.mjs' {
+  export const DECODING_GCODES: ReadonlySet<string>;
+  export const NON_DECODABLE_TYPES: ReadonlySet<string>;
+  export function taughtPhonicsKps(lesson: { prerequisites?: string[]; learningObjectives?: string[] }): Set<string>;
+  export function lintDecodable(
+    curriculum: {
+      lessons?: Array<{
+        lessonId: string;
+        prerequisites?: string[];
+        learningObjectives?: string[];
+        activities?: Array<{ activityId: string; gCode: string; type: string; config?: Record<string, unknown> }>;
+      }>;
+    },
+    wordIdToVocab: Record<string, { id: string; word: string; vocabularyType: string; decodableAt: string }>,
+  ): Array<{ file: string; path: string; message: string }>;
+}

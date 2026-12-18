@@ -108,7 +108,7 @@ npm run preview    # 本地预览构建产物
 
 **验收**：Phase 2 验收 4 条 + 真机 T05、T06、T07
 
-### Phase 3 通用互动引擎 MVP —— 未开始
+### Phase 3 通用互动引擎 MVP —— ✅ 已完成（2026-12-18，待上传部署与真机验收）
 
 **原 PRD 范围**：
 - ActivityRenderer / ActivitySchema / ActivitySession / ActivityResult（10.3）
@@ -120,7 +120,12 @@ npm run preview    # 本地预览构建产物
 - SkillEvidence 证据写入：每题一条、三时刻落盘（首次即对 / 提示后答对 / 跳过退出）
 - `lint:decodable` 最小版（12.8；Phase 4 完整化）
 
-**验收**：JSON 配置驱动 / 答案反馈证据正确 / 点击替代 / 组件可复用
+**已交付**：evaluateAttempt（8 例单测）+ ActivityHost 会话状态机（hintStage 0/1/2、
+S11/S13/S47 反馈层、缩小选项）+ ActivityRenderer + 5 种活动组件（G01/G02/G03/G04/G07，
+点击为主路径）+ 证据事务写入 + 播放器接入（词卡→活动→复习，completionCriteria 生效）+
+lint:decodable 门禁（6 例单测，已入 CI）+ G01 组件测试 3 例（jsdom）
+
+**验收**：JSON 配置驱动 / 答案反馈证据正确 / 点击替代 / 组件可复用 —— 代码完成，真机待验
 
 ### Phase 4 首批高质量课程 —— 未开始 ⚠️ 内容生产是关键路径
 
