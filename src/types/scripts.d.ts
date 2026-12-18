@@ -33,4 +33,10 @@ declare module '*decodableValidation.mjs' {
     kpIds?: Iterable<string>,
     kpPrereqs?: Record<string, string[]>,
   ): Array<{ file: string; path: string; message: string }>;
+  export function decodableRatio(
+    text: string,
+    taughtKps: Iterable<string>,
+    wordIdToVocab: Record<string, { id: string; word: string; vocabularyType: string; decodableAt: string }>,
+    taughtSightWordIds?: Iterable<string>,
+  ): { total: number; decodable: number; ratio: number; nonDecodable: string[] };
 }

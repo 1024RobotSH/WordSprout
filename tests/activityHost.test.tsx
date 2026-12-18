@@ -1,12 +1,14 @@
 /**
  * 互动引擎宿主组件测试（PRD 13.3：每种活动至少 1 条主流程用例）
  * G01 听音寻图主流程：正确 → 证据(独立)；错误 → S13 再试；二次错误 → S47 缩小选项；跳过 → skipped。
+ * G08 声音拆分主流程：数满 → 独立证据；点超 → 不独立。
  * 证据写入以注入的 writeEvidence 替换（不依赖 IndexedDB）。
  * @vitest-environment jsdom
  */
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { ActivityHost } from '@/features/activities/ActivityHost';
+import { ToastProvider } from '@/components/Toast';
 import type { ActivityDefinition } from '@/data/entities';
 
 const act: ActivityDefinition = {
@@ -92,5 +94,64 @@ describe('ActivityHost（G01 主流程）', () => {
     expect(input.evaluation.result).toBe('skipped');
     expect(input.evaluation.independent).toBe(false);
     expect(onComplete).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe('ActivityHost（G08 声音拆分主流程）', () => {
+  const g08Act: ActivityDefinition = {
+    activityId: 'act-g08-01',
+    lessonId: 'l2-1-4',
+    gCode: 'G08',
+    type: 'sound_boxes',
+    difficulty: 2,
+    knowledgePointIds: ['kp:phonemic.segment'],
+    primarySkill: 'phonological',
+    promptAudio: 'word_sit',
+    feedback: { correct: 'You counted the sounds!', retry: 'Listen slowly and count again.' },
+    hintSteps: ['replay_prompt', 'narrow_options'],
+    config: { targetWord: 'sit', soundCount: 3, phonemeAudioIds: ['letter_s', 'letter_i', 'letter_t'] },
+  };
+
+  const renderG08 = (writeEvidence = vi.fn().mockResolvedValue({})) =>
+    render(
+      <ToastProvider>
+        <ActivityHost activity={g08Act} profileId="p1" accent="en-US" onComplete={vi.fn()} writeEvidence={writeEvidence} />
+      </ToastProvider>,
+    );
+
+  it('数满 3 个音后确认 → 正确反馈层 + 证据独立', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderG08(writeEvidence);
+
+    const tap = screen.getByText('👆 一个音');
+    fireEvent.click(tap);
+    fireEvent.click(tap);
+    fireEvent.click(tap);
+    fireEvent.click(screen.getByText('数好了 🌟'));
+
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    const input = writeEvidence.mock.calls[0][0];
+    expect(input.evaluation.result).toBe('correct');
+    expect(input.evaluation.independent).toBe(true);
+    expect(screen.getByText('You counted the sounds!')).toBeTruthy();
+  });
+
+  it('数少就确认 → 温和提示 + 记录明细；补满后再确认 → 证据不独立', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderG08(writeEvidence);
+
+    const tap = screen.getByText('👆 一个音');
+    fireEvent.click(tap);
+    fireEvent.click(tap);
+    fireEvent.click(screen.getByText('数好了 🌟')); // 只数了 2 个音就确认：recordMistake + 温和提示
+    expect(screen.getByText('再慢慢听，好像还有音哦')).toBeTruthy();
+
+    fireEvent.click(tap); // 补上第 3 个音
+    fireEvent.click(screen.getByText('数好了 🌟'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    const input = writeEvidence.mock.calls[0][0];
+    expect(input.evaluation.result).toBe('correct');
+    expect(input.evaluation.independent).toBe(false);
+    expect(input.answers.some((a: { result: string }) => a.result === 'incorrect')).toBe(true);
   });
 });

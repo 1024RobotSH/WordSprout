@@ -282,8 +282,11 @@ export interface ActivityTarget {
 }
 
 export function resolveTarget(activity: ActivityDefinition): ActivityTarget {
-  // G01：answer 为图片 ID → 由词图反查词汇
-  if (activity.type === 'listen_choose_image' && activity.answer) {
+  // G01 / G05（押韵）/ G06（首音-图片形态）：answer 为图片 ID → 由词图反查词汇
+  if (
+    (activity.type === 'listen_choose_image' || activity.type === 'rhyme_detective' || activity.type === 'first_sound') &&
+    activity.answer?.startsWith('img_')
+  ) {
     const vocab = getVocabularyByImage(activity.answer);
     return { word: vocab?.word ?? null, emoji: vocab?.emoji ?? null, audioId: vocab?.audio ?? null, imageId: activity.answer, promptImageId: null };
   }
@@ -298,8 +301,8 @@ export function resolveTarget(activity: ActivityDefinition): ActivityTarget {
       promptImageId: activity.promptImage ?? null,
     };
   }
-  // G07：targetWord
-  if (activity.type === 'word_builder') {
+  // G07 / G08：targetWord
+  if (activity.type === 'word_builder' || activity.type === 'sound_boxes') {
     const target = String(activity.config.targetWord ?? '');
     const vocab = getVocabularyByWord(target);
     return { word: target, emoji: vocab?.emoji ?? null, audioId: vocab?.audio ?? null, imageId: null, promptImageId: null };

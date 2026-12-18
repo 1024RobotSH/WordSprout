@@ -291,3 +291,58 @@ Phase 5 验收 4 条：不以单次正确率判定掌握（computeMastery 单测
 真机重点：完成 L0 课程后次日复习清单出现并完成 +1⭐；报告页等级随学习变化；
 口语标记四级与删除；备份导出导入；多档案切换；首次家长中心引导弹出。
 **状态：待目标 iPad 实测（代码已本地提交，等待上传指令后部署）。**
+
+---
+
+## Phase 6 扩充互动库与课程（6.1 批次，2026-12-18 交付，待上传）
+
+### 交付内容
+
+- **G05 押韵小侦探**（rhyme_detective）：听词 → 从词图中选押韵词；kP:phonemic.rhyme 自 Phase 1
+  建知识点以来首次有活动承载；resolveTarget 扩展图片答案反查
+- **G06 开头音侦探**（first_sound）：双形态自动切换 —— 听音素找开头音相同的词（图片选项）/
+  听单词找开头字母（字母选项）；kP:phonemic.onset
+- **G08 声音拆分**（sound_boxes，Elkonin 声音格点击版）：每听到一个音点一下（ref 计数防快速
+  点击状态闭包过期）；数少确认 → 温和提示 + 记录明细；数满后逐音素示范播放按钮
+  （phonemeAudioIds 配置）；kP:phonemic.segment
+- **L0 补全 8 单元 16 课（PRD 3.8 首发基线达成）**：My Classroom（book/pen/pencil/bag）/
+  Numbers（one-two-three-four）/ My Family（mum/dad/baby/sister）/ My Body（head/eye/ear/nose）
+  8 课 × 3 活动（G01/G02）；词库 29 → 45 词；音频脚本 70 → 102 行；图片清单 29 → 45 条；
+  占位音频 32 条新生成；L0 检查点 = 32 核心词（每单元 4 词，3.8 口径）
+- **L2 扩至 5 课**：l2-1-4 Segment Sounds（G08 拆分 sit + G06 首音 /s/ + G07 拼词 sip）、
+  l2-1-5 Rhyme Time（G05 tin/pin、nap/tap 两组押韵 + G07 拼词 sat）；
+  语音意识三段（blend/segment/onset/rhyme）证据闭环；新知识点 kp:phonemic.segment / onset
+- **lint:decodable 扩展（审计补充项）**：decodableRatio 故事可解码比例纯函数（3.7.1：
+  词次口径、可解码含已学规则词与已学 tricky word、story_word/词库外词计不可解码）；
+  5 例单测（全可解码/未学 tricky/story_word/词库外/词次与空文本）；供 Level 5 故事数据审核使用
+- 组件测试：G08 主流程 2 例（数满独立 / 数少确认后不独立）；修正 G08 点超路径在设计上不可达
+  （数满即禁用拍打按钮）的测试表述
+- 文案新增 10 键（g05/g06/g08 提示与反馈）
+
+### 测试结果（2026-12-18）
+
+| 门禁 | 结果 |
+|---|---|
+| typecheck / lint | ✅ 0 错误 0 警告 |
+| 单元+组件测试（152 例，14 文件） | ✅（+7：decodableRatio 5 / G08 组件 2） |
+| validate:content | ✅（45 词批次警告属预期，complete=false） |
+| validate:assets | ✅（102 条占位音频 draft 状态） |
+| lint:decodable | ✅ 28 课全部拼读合规（G08 目标词受 12.8 约束：sip 为 decodable，替换了 listening_only 的 tap——门禁按设计拦截） |
+| 生产构建 | ✅ 首屏 JS+CSS gzip 175 KB（预算 ≤250 KB） |
+
+### 已知问题 / 阶段差异
+
+1. G08 只支持"数音素个数 + 逐音示范"粒度；按音素顺序排列（拖拽/点击排序）留待后续批次
+2. L0 检查点扩至 32 词后，L1 解锁需要 26/32 核心词初步掌握——复习循环会更充分，
+   家长可手动开放（8.2.1 规则 4）作为兜底
+3. 新 L0 单元插入了既有进度中间（u0-2 教室在 u0-1 之后）：已完成的旧档案不受影响，
+   新解锁顺序按 PRD 3.8 编号执行
+4. 剩余批次：G10–G15/G23 与 G16–G22、L1 第二组起完整课程、L3–5 与原创故事（decodableRatio
+   工具已就绪）、story 音频生产（12.5 Phase 6 补录）
+
+### 真机验收（待执行）
+
+本批真机重点：iPad 试学 4 个新 L0 单元（地图单元顺序 0.1→0.8 完整呈现）、
+G08 声音拆分触控（拍打计数、数少提示、音素示范按钮）、G05/G06 语音意识活动、
+L2 新 2 课的解锁与复习调度。
+**状态：待目标 iPad 实测（代码已本地提交，等待上传指令后部署）。**

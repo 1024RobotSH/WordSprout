@@ -1,7 +1,7 @@
 /**
  * lint:decodable —— 拼读合规校验（PRD 12.8 / 验收 A15，纯函数，供 CLI 与单测共用）
  *
- * 规则（完整版，Phase 4）：
+ * 规则（完整版，Phase 4 + 6）：
  * 1. 拼读题（G03/G04/G07/G08/G20 等解码/拼写类）中出现的单词（G07/G20 targetWord），
  *    必须符合该课已学规则（prerequisites ∪ learningObjectives 中的拼读知识点）。
  * 2. 未学规则词（vocabularyType = story_word / taught_sight_word / listening_only 且
@@ -13,6 +13,8 @@
  *    G04 大小写配对为形状识别（视觉匹配），不受音素范围约束。
  * 5. 词汇级：所有 decodableAt 非空的词，其引用的知识点必须存在（kpIds 传入时校验）。
  * 6. 听力/识别类活动（G01/G02/G05/G09 等）不受解码约束（听辨不要求解码）。
+ * 7. 故事文本可解码比例（3.7.1，Phase 6 起）：decodableRatio 计算全篇可解码词次占比，
+ *    供 Level 5 故事数据审核使用（可解码含已学规则词与 taught_sight_word；story_word 计为不可解码）。
  */
 
 /** 涉及解码/拼写的活动 gCode（5.2.1：默认证据映射为 phonics / phonological 的产出型活动） */
@@ -139,4 +141,50 @@ export function lintDecodable(curriculum, wordIdToVocab, kpIds, kpPrereqs) {
   }
 
   return errors;
+}
+
+/* ---------- 故事可解码比例（PRD 3.7.1：可解码含已学规则词与已学 tricky words，占比 ≥80%） ---------- */
+
+/** 规范化词形：小写、去标点（保留内部撇号，如 "I'm"） */
+export function normalizeStoryToken(token) {
+  return String(token).trim().toLowerCase().replace(/^[^a-z']+|[^a-z']+$/g, '');
+}
+
+/** 单词是否可解码：decodableAt ∈ 已学规则，或为已学 taught_sight_word（tricky word） */
+export function isTokenDecodable(token, taughtKps, wordIdToVocab, taughtSightWordIds) {
+  const vocab = Object.values(wordIdToVocab).find((v) => v.word === token);
+  if (!vocab) return false; // 词库外词：不可解码（计入分母，保守口径）
+  if (vocab.vocabularyType === 'taught_sight_word') {
+    return taughtSightWordIds.has(vocab.id) || (vocab.decodableAt && isDecodableWithin(vocab.decodableAt, taughtKps));
+  }
+  return Boolean(vocab.decodableAt) && isDecodableWithin(vocab.decodableAt, taughtKps);
+}
+
+/**
+ * 故事文本可解码比例（3.7.1：可解码词次 / 全篇词次；目标 ≥ 80%）
+ * @param {string} text 故事全文
+ * @param {Set<string>|string[]} taughtKps 该故事所在阶段的已学拼读知识点
+ * @param {Record<string, object>} wordIdToVocab 词汇 id → 词汇条目
+ * @param {Set<string>|string[]} taughtSightWordIds 已学 tricky word 的词汇 id（如 word_the）
+ * @returns {{ total: number, decodable: number, ratio: number, nonDecodable: string[] }}
+ */
+export function decodableRatio(text, taughtKps, wordIdToVocab, taughtSightWordIds = []) {
+  const taught = taughtKps instanceof Set ? taughtKps : new Set(taughtKps);
+  const sight = taughtSightWordIds instanceof Set ? taughtSightWordIds : new Set(taughtSightWordIds);
+  const tokens = String(text)
+    .toLowerCase()
+    .split(/[^a-z']+/)
+    .map(normalizeStoryToken)
+    .filter(Boolean);
+  const nonDecodable = [];
+  let decodable = 0;
+  for (const token of tokens) {
+    if (isTokenDecodable(token, taught, wordIdToVocab, sight)) {
+      decodable++;
+    } else if (!nonDecodable.includes(token)) {
+      nonDecodable.push(token);
+    }
+  }
+  const total = tokens.length;
+  return { total, decodable, ratio: total === 0 ? 1 : decodable / total, nonDecodable };
 }

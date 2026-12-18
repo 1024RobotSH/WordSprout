@@ -2,7 +2,7 @@
  * lint:decodable 拼读合规校验（PRD 12.8 / 验收 A15）—— 纯函数单元测试
  */
 import { describe, expect, it } from 'vitest';
-import { lintDecodable, taughtPhonicsKps } from '../scripts/decodableValidation.mjs';
+import { decodableRatio, lintDecodable, taughtPhonicsKps } from '../scripts/decodableValidation.mjs';
 
 const vocab = (id: string, overrides: Record<string, unknown> = {}) => ({
   id,
@@ -174,6 +174,48 @@ describe('lintDecodable 完整版（A15：拼读课课内词汇受控）', () =>
     );
     expect(errors).toHaveLength(1);
     expect(errors[0].message).toContain('word_ghost');
+  });
+});
+
+describe('decodableRatio（PRD 3.7.1 故事可解码比例，Phase 6）', () => {
+  const WORD_ID_TO_VOCAB = {
+    word_sat: vocab('word_sat', { word: 'sat', vocabularyType: 'decodable', decodableAt: 'kp:phonics.cvc' }),
+    word_tin: vocab('word_tin', { word: 'tin', vocabularyType: 'decodable', decodableAt: 'kp:phonics.cvc' }),
+    word_the: vocab('word_the', { word: 'the', vocabularyType: 'taught_sight_word', decodableAt: 'kp:phonics.tricky.the' }),
+    word_puppy: vocab('word_puppy', { word: 'puppy', vocabularyType: 'story_word', decodableAt: '' }),
+  };
+  const TAUGHT = ['kp:phonics.cvc'];
+
+  it('全可解码文本（含已学 tricky word）→ 比例 1', () => {
+    const r = decodableRatio('sat the tin.', TAUGHT, WORD_ID_TO_VOCAB, ['word_the']);
+    expect(r.total).toBe(3);
+    expect(r.decodable).toBe(3);
+    expect(r.ratio).toBe(1);
+  });
+
+  it('未学的 tricky word 计入不可解码', () => {
+    const r = decodableRatio('sat the tin.', TAUGHT, WORD_ID_TO_VOCAB, []); // the 未学
+    expect(r.ratio).toBeCloseTo(2 / 3);
+    expect(r.nonDecodable).toContain('the');
+  });
+
+  it('story_word 计为不可解码（提供图+音支持）', () => {
+    const r = decodableRatio('sat the puppy.', TAUGHT, WORD_ID_TO_VOCAB, ['word_the']);
+    expect(r.ratio).toBeCloseTo(2 / 3);
+    expect(r.nonDecodable).toContain('puppy');
+  });
+
+  it('词库外单词计为不可解码（保守口径）', () => {
+    const r = decodableRatio('sat dinosaur tin.', TAUGHT, WORD_ID_TO_VOCAB, []);
+    expect(r.ratio).toBeCloseTo(2 / 3);
+    expect(r.nonDecodable).toContain('dinosaur');
+  });
+
+  it('重复词次按词次计数；空文本比例为 1（无词次）', () => {
+    const r = decodableRatio('sat sat sat puppy.', TAUGHT, WORD_ID_TO_VOCAB, []);
+    expect(r.total).toBe(4);
+    expect(r.ratio).toBe(0.75);
+    expect(decodableRatio('', TAUGHT, WORD_ID_TO_VOCAB, []).ratio).toBe(1);
   });
 });
 

@@ -9,6 +9,9 @@ import { LookChooseWord } from './activities/LookChooseWord';
 import { SoundToLetter } from './activities/SoundToLetter';
 import { UpperLowerMatch } from './activities/UpperLowerMatch';
 import { WordBuilder } from './activities/WordBuilder';
+import { RhymeDetective } from './activities/RhymeDetective';
+import { FirstSound } from './activities/FirstSound';
+import { SoundBoxes } from './activities/SoundBoxes';
 
 export interface ActivityComponentProps {
   activity: ActivityDefinition;
@@ -28,6 +31,12 @@ export function ActivityRenderer({ activity, api, target }: ActivityComponentPro
       return <UpperLowerMatch activity={activity} api={api} target={target} />;
     case 'word_builder':
       return <WordBuilder activity={activity} api={api} target={target} />;
+    case 'rhyme_detective':
+      return <RhymeDetective activity={activity} api={api} target={target} />;
+    case 'first_sound':
+      return <FirstSound activity={activity} api={api} target={target} />;
+    case 'sound_boxes':
+      return <SoundBoxes activity={activity} api={api} target={target} />;
     default:
       // 其余 G 编号按里程碑实现（Phase 6）；不可达时给出明确占位而非静默空白
       return (

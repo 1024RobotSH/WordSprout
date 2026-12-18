@@ -25,6 +25,16 @@
 | l2-1-1 | Blend with a | draft | — | — | Phase 4 新增；CVC 目标词须逐词核验 |
 | l2-1-2 | Blend with i | draft | — | — | Phase 4 新增 |
 | l2-1-3 | CVC Mix | draft | — | — | Phase 4 新增 |
+| l2-1-4 | Segment Sounds | draft | — | — | Phase 6.1 新增（G08/G06/G07） |
+| l2-1-5 | Rhyme Time | draft | — | — | Phase 6.1 新增（G05×2/G07） |
+| l0-2-1 | In My Bag | draft | — | — | Phase 6.1 新增 |
+| l0-2-2 | At My Desk | draft | — | — | Phase 6.1 新增 |
+| l0-4-1 | Numbers I | draft | — | — | Phase 6.1 新增 |
+| l0-4-2 | Numbers II | draft | — | — | Phase 6.1 新增 |
+| l0-6-1 | My Family I | draft | — | — | Phase 6.1 新增 |
+| l0-6-2 | My Family II | draft | — | — | Phase 6.1 新增 |
+| l0-7-1 | My Face | draft | — | — | Phase 6.1 新增 |
+| l0-7-2 | My Body | draft | — | — | Phase 6.1 新增 |
 
 ## 资产（audio-scripts.json / image-manifest.json）
 

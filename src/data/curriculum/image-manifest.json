@@ -30,6 +30,22 @@
     { "imageId": "img_C21_word_sit_v1", "categoryId": "C21", "wordId": "word_sit", "file": "img_C21_word_sit_v1.png", "size": 512, "status": "draft", "version": 1 },
     { "imageId": "img_C21_word_sip_v1", "categoryId": "C21", "wordId": "word_sip", "file": "img_C21_word_sip_v1.png", "size": 512, "status": "draft", "version": 1 },
     { "imageId": "img_C12_word_tin_v1", "categoryId": "C12", "wordId": "word_tin", "file": "img_C12_word_tin_v1.png", "size": 512, "status": "draft", "version": 1 },
-    { "imageId": "img_C21_word_nip_v1", "categoryId": "C21", "wordId": "word_nip", "file": "img_C21_word_nip_v1.png", "size": 512, "status": "draft", "version": 1 }
+    { "imageId": "img_C21_word_nip_v1", "categoryId": "C21", "wordId": "word_nip", "file": "img_C21_word_nip_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C02_word_book_v1", "categoryId": "C02", "wordId": "word_book", "file": "img_C02_word_book_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C02_word_pen_v1", "categoryId": "C02", "wordId": "word_pen", "file": "img_C02_word_pen_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C02_word_pencil_v1", "categoryId": "C02", "wordId": "word_pencil", "file": "img_C02_word_pencil_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C02_word_bag_v1", "categoryId": "C02", "wordId": "word_bag", "file": "img_C02_word_bag_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C06_word_one_v1", "categoryId": "C06", "wordId": "word_one", "file": "img_C06_word_one_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C06_word_two_v1", "categoryId": "C06", "wordId": "word_two", "file": "img_C06_word_two_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C06_word_three_v1", "categoryId": "C06", "wordId": "word_three", "file": "img_C06_word_three_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C06_word_four_v1", "categoryId": "C06", "wordId": "word_four", "file": "img_C06_word_four_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C14_word_mum_v1", "categoryId": "C14", "wordId": "word_mum", "file": "img_C14_word_mum_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C14_word_dad_v1", "categoryId": "C14", "wordId": "word_dad", "file": "img_C14_word_dad_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C14_word_baby_v1", "categoryId": "C14", "wordId": "word_baby", "file": "img_C14_word_baby_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C14_word_sister_v1", "categoryId": "C14", "wordId": "word_sister", "file": "img_C14_word_sister_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C15_word_head_v1", "categoryId": "C15", "wordId": "word_head", "file": "img_C15_word_head_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C15_word_eye_v1", "categoryId": "C15", "wordId": "word_eye", "file": "img_C15_word_eye_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C15_word_ear_v1", "categoryId": "C15", "wordId": "word_ear", "file": "img_C15_word_ear_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C15_word_nose_v1", "categoryId": "C15", "wordId": "word_nose", "file": "img_C15_word_nose_v1.png", "size": 512, "status": "draft", "version": 1 }
   ]
 }
