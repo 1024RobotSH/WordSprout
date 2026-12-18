@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/curriculum.schema.json",
   "id": "wordsprout-course",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "title": "芽语 WordSprout 课程",
   "releaseBatch": "phase6",
   "updatedAt": "2026-12-19T00:00:00+08:00",
@@ -67,11 +67,11 @@
       "title": "More Phonics",
       "titleZh": "扩展自然拼读",
       "emoji": "🌊",
-      "unitCount": 12,
-      "lessonCount": 16,
-      "plannedWordCount": 150,
-      "checkpointIds": [],
-      "description": "二合字母 / 辅音连缀 · 12 单元 16 课"
+      "unitCount": 1,
+      "lessonCount": 1,
+      "plannedWordCount": 2,
+      "checkpointIds": ["kp:phonics.digraph.sh"],
+      "description": "二合字母 sh · 1 单元 1 课（6.5 首批，全量 12 单元随内容生产分批）"
     },
     {
       "id": "L4",
@@ -259,6 +259,16 @@
         "kp:letter.j.sound", "kp:letter.q.sound", "kp:letter.v.sound", "kp:letter.w.sound",
         "kp:letter.x.sound", "kp:letter.y.sound", "kp:letter.z.sound"
       ],
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "u3-1",
+      "level": 3,
+      "title": "Digraph sh",
+      "titleZh": "二合字母 sh",
+      "order": 1,
+      "lessonIds": ["l3-1-1"],
+      "checkpointIds": ["kp:phonics.digraph.sh"],
       "updatedAt": "2026-12-19T00:00:00+08:00"
     }
   ],
@@ -1491,6 +1501,19 @@
           "feedback": { "correct": "Great listening!", "retry": "Listen one more time." },
           "hintSteps": ["replay_prompt", "narrow_options"],
           "config": {}
+        },
+        {
+          "activityId": "act-l1-1-1-trace",
+          "lessonId": "l1-1-1",
+          "gCode": "G23",
+          "type": "letter_trace",
+          "difficulty": 1,
+          "knowledgePointIds": ["kp:letter.s.form"],
+          "primarySkill": "phonics",
+          "promptAudio": "letter_s",
+          "feedback": { "correct": "Lovely tracing!", "retry": "Try tracing again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": { "letter": "S" }
         }
       ],
       "answerFeedback": {},
@@ -4178,6 +4201,78 @@
         "reviewer": null,
         "reviewedAt": null,
         "version": "0.4.0"
+      }
+    },
+    {
+      "lessonId": "l3-1-1",
+      "title": "The sh Sound",
+      "level": 3,
+      "unitId": "u3-1",
+      "order": 1,
+      "estimatedMinutes": 10,
+      "learningObjectives": ["kp:phonics.digraph.sh", "kp:word.word_ship", "kp:word.word_shop"],
+      "primarySkills": ["phonics"],
+      "secondarySkills": ["listening"],
+      "prerequisites": ["kp:phonics.cvc"],
+      "parentTip": "sh 是安静的 '嘘' 声；两个字母一起发一个音。",
+      "teachingScript": "① 做安静手势发 /ʃ/（嘘）；② sh 两字母一起发一个音，看 ship 与 shop；③ 活动：拼词（sh 是一个整体）、听句选图、听音寻图。",
+      "vocabulary": ["word_ship", "word_shop", "word_fish"],
+      "graphemes": ["sh", "i", "p", "o"],
+      "phonemes": ["/ʃ/", "/ɪ/", "/p/", "/ɒ/"],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l3-1-1-build",
+          "lessonId": "l3-1-1",
+          "gCode": "G07",
+          "type": "word_builder",
+          "difficulty": 3,
+          "knowledgePointIds": ["kp:phonics.digraph.sh"],
+          "primarySkill": "phonics",
+          "promptAudio": "word_ship",
+          "feedback": { "correct": "You built ship!", "retry": "Try building again." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": { "targetWord": "ship", "graphemes": ["sh", "i", "p"], "phonemes": ["/ʃ/", "/ɪ/", "/p/"], "distractors": ["s", "h"] }
+        },
+        {
+          "activityId": "act-l3-1-1-sentence",
+          "lessonId": "l3-1-1",
+          "gCode": "G11",
+          "type": "listen_choose_scene",
+          "difficulty": 3,
+          "knowledgePointIds": ["kp:word.word_ship"],
+          "primarySkill": "listening",
+          "promptAudio": "sentence_ship",
+          "options": ["img_C13_word_ship_v1", "img_C20_word_shop_v1", "img_C08_word_fish_v1"],
+          "answer": "img_C13_word_ship_v1",
+          "feedback": { "correct": "Great listening!", "retry": "Listen one more time." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        },
+        {
+          "activityId": "act-l3-1-1-word-fish",
+          "lessonId": "l3-1-1",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": ["kp:word.word_fish"],
+          "primarySkill": "listening",
+          "promptAudio": "word_fish",
+          "options": ["img_C08_word_fish_v1", "img_C13_word_ship_v1", "img_C20_word_shop_v1"],
+          "answer": "img_C08_word_fish_v1",
+          "feedback": { "correct": "Great listening!", "retry": "Listen one more time." },
+          "hintSteps": ["replay_prompt", "narrow_options"],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": { "minActivitiesCompleted": 2, "allowRetry": true },
+      "reviewPlan": "次日复习：拼读 ship（sh 为一个整体）、听句选图、听音寻图 fish。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.6.0"
       }
     }
   ]

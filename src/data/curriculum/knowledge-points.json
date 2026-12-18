@@ -1399,6 +1399,38 @@
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
     {
+      "id": "kp:phonics.digraph.sh",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 sh /ʃ/",
+      "level": 3,
+      "prerequisites": ["kp:phonics.cvc"],
+      "checkpoint": true,
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_ship",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 ship",
+      "level": 3,
+      "prerequisites": ["kp:phonics.digraph.sh"],
+      "checkpoint": false,
+      "refId": "word_ship",
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_shop",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 shop",
+      "level": 3,
+      "prerequisites": ["kp:phonics.digraph.sh"],
+      "checkpoint": false,
+      "refId": "word_shop",
+      "updatedAt": "2026-12-19T00:00:00+08:00"
+    },
+    {
       "id": "kp:phonics.cvc",
       "domain": "phonics",
       "skill": "phonics",

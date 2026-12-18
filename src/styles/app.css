@@ -1815,6 +1815,44 @@ button {
   text-decoration: line-through;
   text-decoration-thickness: 2px;
 }
+/* G20 气球拼词：漂浮气球字母（系统减少动效时由 prefers-reduced-motion 关闭动画） */
+.balloon {
+  width: 66px;
+  height: 76px;
+  border-radius: 50% 50% 50% 50% / 58% 58% 42% 42%;
+  background: radial-gradient(circle at 32% 26%, #FFE7EC 0 18%, var(--pink-100) 70%);
+  border: 3px solid var(--pink-300, #EBC1B6);
+  color: var(--ink-900);
+  font-size: 30px;
+  font-weight: 800;
+  font-family: Andika, sans-serif;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 6px;
+  animation: balloon-float 3.2s ease-in-out infinite;
+  cursor: pointer;
+}
+.balloon::after {
+  content: '';
+  position: relative;
+  top: 18px;
+  left: -18px;
+  width: 2px;
+  height: 14px;
+  background: var(--ink-400);
+}
+.balloon:active {
+  transform: scale(0.92);
+}
+.balloon:disabled {
+  opacity: 0.55;
+}
+@keyframes balloon-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
 /* 口语观察四级选择（S40，UI 稿 pill 风格） */
 .speak-lv {
   padding: 10px 16px;

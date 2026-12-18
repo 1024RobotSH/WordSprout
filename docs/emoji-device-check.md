@@ -80,6 +80,8 @@
 | 62 | fox | 🦊 | ☐ | ☐ | Phase 6.4 新增 |
 | 63 | yo-yo | 🪀 | ☐ | ☐ | Phase 6.4 新增（Emoji 12，iOS 13.2+） |
 | 64 | zebra | 🦓 | ☐ | ☐ | Phase 6.4 新增 |
+| 65 | ship | 🚢 | ☐ | ☐ | Phase 6.5 新增 |
+| 66 | shop | 🏪 | ☐ | ☐ | Phase 6.5 新增 |
 
 ## 风险与规避记录
 

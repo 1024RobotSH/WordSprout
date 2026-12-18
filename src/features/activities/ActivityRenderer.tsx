@@ -13,6 +13,13 @@ import { RhymeDetective } from './activities/RhymeDetective';
 import { FirstSound } from './activities/FirstSound';
 import { SoundBoxes } from './activities/SoundBoxes';
 import { WordMatch } from './activities/WordMatch';
+import { LookSpeak } from './activities/LookSpeak';
+import { WordHunt } from './activities/WordHunt';
+import { MatchClear } from './activities/MatchClear';
+import { SortIt } from './activities/SortIt';
+import { ShadowMatch } from './activities/ShadowMatch';
+import { BalloonSpell } from './activities/BalloonSpell';
+import { LetterTrace } from './activities/LetterTrace';
 
 export interface ActivityComponentProps {
   activity: ActivityDefinition;
@@ -40,6 +47,22 @@ export function ActivityRenderer({ activity, api, target }: ActivityComponentPro
       return <SoundBoxes activity={activity} api={api} target={target} />;
     case 'word_match':
       return <WordMatch activity={activity} api={api} target={target} />;
+    case 'listen_choose_scene':
+      return <ListenChooseImage activity={activity} api={api} target={target} />;
+    case 'look_speak':
+      return <LookSpeak activity={activity} api={api} target={target} />;
+    case 'word_hunt':
+      return <WordHunt activity={activity} api={api} target={target} />;
+    case 'match_clear':
+      return <MatchClear activity={activity} api={api} target={target} />;
+    case 'sort_it':
+      return <SortIt activity={activity} api={api} target={target} />;
+    case 'shadow_match':
+      return <ShadowMatch activity={activity} api={api} target={target} />;
+    case 'balloon_spell':
+      return <BalloonSpell activity={activity} api={api} target={target} />;
+    case 'letter_trace':
+      return <LetterTrace activity={activity} api={api} target={target} />;
     default:
       // 其余 G 编号按里程碑实现（Phase 6）；不可达时给出明确占位而非静默空白
       return (

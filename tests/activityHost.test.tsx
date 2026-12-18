@@ -202,3 +202,206 @@ describe('ActivityHost（G09 单词配对主流程）', () => {
     expect(screen.getByText('All matched!')).toBeTruthy();
   });
 });
+
+describe('ActivityHost（Phase 6.5 新类型主流程）', () => {
+  const renderAct = (activity: ActivityDefinition, writeEvidence = vi.fn().mockResolvedValue({})) =>
+    render(
+      <ToastProvider>
+        <ActivityHost activity={activity} profileId="p1" accent="en-US" onComplete={vi.fn()} writeEvidence={writeEvidence} />
+      </ToastProvider>,
+    );
+
+  const base = (overrides: Partial<ActivityDefinition>): ActivityDefinition => ({
+    activityId: 'act-new-01',
+    lessonId: 'l-test',
+    gCode: 'G01',
+    type: 'listen_choose_image',
+    difficulty: 1,
+    knowledgePointIds: ['kp:word.word_cat'],
+    primarySkill: 'listening',
+    feedback: { correct: 'Great!', retry: 'Try again.' },
+    hintSteps: ['replay_prompt', 'narrow_options'],
+    config: {},
+    ...overrides,
+  });
+
+  it('G11 听句选场景：点选正确图 → 独立证据', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        gCode: 'G11',
+        type: 'listen_choose_scene',
+        promptAudio: 'sentence_ship',
+        options: ['img_C13_word_ship_v1', 'img_C20_word_shop_v1', 'img_C08_word_fish_v1'],
+        answer: 'img_C13_word_ship_v1',
+      }),
+      writeEvidence,
+    );
+    fireEvent.click(screen.getByText('ship'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    expect(writeEvidence.mock.calls[0][0].evaluation.independent).toBe(true);
+  });
+
+  it('G12 单词寻宝：网格中点中目标 → 独立证据', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        gCode: 'G12',
+        type: 'word_hunt',
+        options: ['img_C08_word_cat_v1', 'img_C08_word_dog_v1', 'img_C08_word_fish_v1', 'img_C08_word_hen_v1'],
+        answer: 'img_C08_word_cat_v1',
+      }),
+      writeEvidence,
+    );
+    const opts = document.querySelectorAll('button.opt');
+    fireEvent.click(opts[0]); // options[0] = 答案
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    expect(writeEvidence.mock.calls[0][0].evaluation.result).toBe('correct');
+  });
+
+  it('G16 翻牌配对：按同一固定种子复刻洗牌，点开两对 → 独立证据', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        gCode: 'G16',
+        type: 'match_clear',
+        knowledgePointIds: ['kp:word.word_cat'],
+        config: { cards: ['img_C08_word_cat_v1', 'img_C08_word_dog_v1'] },
+      }),
+      writeEvidence,
+    );
+    // 复刻组件内 seed=7 的 Fisher-Yates，得到牌面顺序
+    const ids = ['img_C08_word_cat_v1', 'img_C08_word_dog_v1'];
+    const deck = [...ids, ...ids];
+    let seed = 7;
+    for (let i = deck.length - 1; i > 0; i--) {
+      seed = (seed * 1103515245 + 12345) % 2147483648;
+      const j = Math.floor((seed / 2147483648) * (i + 1));
+      [deck[i], deck[j]] = [deck[j], deck[i]];
+    }
+    const cards = document.querySelectorAll('button.opt');
+    expect(cards).toHaveLength(4);
+    const indexOf = new Map<string, number[]>();
+    deck.forEach((v, i) => indexOf.set(v, [...(indexOf.get(v) ?? []), i]));
+    for (const positions of indexOf.values()) {
+      fireEvent.click(cards[positions[0]]);
+      fireEvent.click(cards[positions[1]]);
+    }
+    fireEvent.click(screen.getByText('全部找到了 🌟'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    const input = writeEvidence.mock.calls[0][0];
+    expect(input.evaluation.result).toBe('correct');
+    expect(input.evaluation.independent).toBe(true);
+  });
+
+  it('G17 分类排序：全部送回正确的家 → 独立证据', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        gCode: 'G17',
+        type: 'sort_it',
+        knowledgePointIds: ['kp:word.word_cat'],
+        config: {
+          bins: [
+            { key: 'animal', label: '动物', imageIds: ['img_C08_word_cat_v1'] },
+            { key: 'food', label: '食物', imageIds: ['img_C10_word_apple_v1'] },
+          ],
+          mixed: ['img_C08_word_cat_v1', 'img_C10_word_apple_v1'],
+        },
+      }),
+      writeEvidence,
+    );
+    const imgs = document.querySelectorAll('button.opt');
+    fireEvent.click(imgs[0]);
+    fireEvent.click(screen.getByText(/动物/));
+    fireEvent.click(imgs[1]);
+    fireEvent.click(screen.getByText(/食物/));
+    fireEvent.click(screen.getByText('都送回家了 🌟'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    expect(writeEvidence.mock.calls[0][0].evaluation.independent).toBe(true);
+  });
+
+  it('G19 影子匹配：影子连图片 → 独立证据', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        gCode: 'G19',
+        type: 'shadow_match',
+        knowledgePointIds: ['kp:word.word_cat'],
+        config: {
+          pairs: [
+            { image: 'img_C08_word_cat_v1', word: 'cat' },
+            { image: 'img_C08_word_dog_v1', word: 'dog' },
+          ],
+        },
+      }),
+      writeEvidence,
+    );
+    const opts = document.querySelectorAll('button.opt');
+    expect(opts).toHaveLength(4); // 2 影子 + 2 图片
+    fireEvent.click(opts[0]);
+    fireEvent.click(opts[2]);
+    fireEvent.click(opts[1]);
+    fireEvent.click(opts[3]);
+    fireEvent.click(screen.getByText('全部配对完成 🌟'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    expect(writeEvidence.mock.calls[0][0].evaluation.independent).toBe(true);
+  });
+
+  it('G20 气球拼词：按序点气球拼出 sit → 独立证据', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        gCode: 'G20',
+        type: 'balloon_spell',
+        knowledgePointIds: ['kp:phonics.cvc'],
+        primarySkill: 'phonics',
+        config: { targetWord: 'sit', graphemes: ['s', 'i', 't'], distractors: ['p'] },
+      }),
+      writeEvidence,
+    );
+    fireEvent.click(screen.getByText('s'));
+    fireEvent.click(screen.getByText('i'));
+    fireEvent.click(screen.getByText('t'));
+    fireEvent.click(screen.getByText('拼好了 🌟'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    expect(writeEvidence.mock.calls[0][0].evaluation.independent).toBe(true);
+  });
+
+  it('G10 看图说话：跟读完成 → 口语练习证据（不参与自动掌握）', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        gCode: 'G10',
+        type: 'look_speak',
+        knowledgePointIds: ['kp:speak.greeting'],
+        primarySkill: 'speaking',
+        promptAudio: 'word_hello',
+        config: { targetWord: 'hello' },
+      }),
+      writeEvidence,
+    );
+    fireEvent.click(screen.getByText('我说完啦 🌟'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    const input = writeEvidence.mock.calls[0][0];
+    expect(input.evaluation.result).toBe('correct');
+    expect(input.activity.primarySkill).toBe('speaking');
+  });
+
+  it('G23 字母描画：描完确认 → 练习证据（不判对错）', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        gCode: 'G23',
+        type: 'letter_trace',
+        knowledgePointIds: ['kp:letter.s.form'],
+        primarySkill: 'phonics',
+        config: { letter: 'S' },
+      }),
+      writeEvidence,
+    );
+    fireEvent.click(screen.getByText('描好啦 🌟'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    expect(writeEvidence.mock.calls[0][0].evaluation.result).toBe('correct');
+  });
+});

@@ -64,6 +64,8 @@
     { "imageId": "img_C08_word_whale_v1", "categoryId": "C08", "wordId": "word_whale", "file": "img_C08_word_whale_v1.png", "size": 512, "status": "draft", "version": 1 },
     { "imageId": "img_C08_word_fox_v1", "categoryId": "C08", "wordId": "word_fox", "file": "img_C08_word_fox_v1.png", "size": 512, "status": "draft", "version": 1 },
     { "imageId": "img_C17_word_yo_yo_v1", "categoryId": "C17", "wordId": "word_yo_yo", "file": "img_C17_word_yo_yo_v1.png", "size": 512, "status": "draft", "version": 1 },
-    { "imageId": "img_C08_word_zebra_v1", "categoryId": "C08", "wordId": "word_zebra", "file": "img_C08_word_zebra_v1.png", "size": 512, "status": "draft", "version": 1 }
+    { "imageId": "img_C08_word_zebra_v1", "categoryId": "C08", "wordId": "word_zebra", "file": "img_C08_word_zebra_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C13_word_ship_v1", "categoryId": "C13", "wordId": "word_ship", "file": "img_C13_word_ship_v1.png", "size": 512, "status": "draft", "version": 1 },
+    { "imageId": "img_C20_word_shop_v1", "categoryId": "C20", "wordId": "word_shop", "file": "img_C20_word_shop_v1.png", "size": 512, "status": "draft", "version": 1 }
   ]
 }

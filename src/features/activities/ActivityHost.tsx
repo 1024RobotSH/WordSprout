@@ -282,9 +282,10 @@ export interface ActivityTarget {
 }
 
 export function resolveTarget(activity: ActivityDefinition): ActivityTarget {
-  // G01 / G05（押韵）/ G06（首音-图片形态）：answer 为图片 ID → 由词图反查词汇
+  // G01 / G05（押韵）/ G06（首音-图片形态）/ G11（听句选场景）/ G12（寻宝）：answer 为图片 ID → 由词图反查词汇
   if (
-    (activity.type === 'listen_choose_image' || activity.type === 'rhyme_detective' || activity.type === 'first_sound') &&
+    (activity.type === 'listen_choose_image' || activity.type === 'rhyme_detective' || activity.type === 'first_sound' ||
+      activity.type === 'listen_choose_scene' || activity.type === 'word_hunt') &&
     activity.answer?.startsWith('img_')
   ) {
     const vocab = getVocabularyByImage(activity.answer);
@@ -301,18 +302,35 @@ export function resolveTarget(activity: ActivityDefinition): ActivityTarget {
       promptImageId: activity.promptImage ?? null,
     };
   }
-  // G07 / G08：targetWord
-  if (activity.type === 'word_builder' || activity.type === 'sound_boxes') {
+  // G07 / G08 / G20：targetWord
+  if (activity.type === 'word_builder' || activity.type === 'sound_boxes' || activity.type === 'balloon_spell') {
     const target = String(activity.config.targetWord ?? '');
     const vocab = getVocabularyByWord(target);
     return { word: target, emoji: vocab?.emoji ?? null, audioId: vocab?.audio ?? null, imageId: null, promptImageId: null };
   }
-  // G09：配对组的第一对（正确反馈层展示用）
-  if (activity.type === 'word_match') {
+  // G10 看图说话：targetWord（或 promptImage 反查）
+  if (activity.type === 'look_speak') {
+    const target = String(activity.config.targetWord ?? '');
+    const vocab = getVocabularyByWord(target);
+    return { word: vocab?.word ?? (target || null), emoji: vocab?.emoji ?? null, audioId: vocab?.audio ?? activity.promptAudio ?? null, imageId: null, promptImageId: null };
+  }
+  // G09 / G19（影子）：配对组的第一对（正确反馈层展示用）
+  if (activity.type === 'word_match' || activity.type === 'shadow_match') {
     const first = (activity.config.pairs as { image?: string; word?: string }[] | undefined)?.[0];
     const word = first?.word ?? null;
     const vocab = word ? getVocabularyByWord(word) : undefined;
     return { word, emoji: vocab?.emoji ?? null, audioId: vocab?.audio ?? null, imageId: first?.image ?? null, promptImageId: null };
+  }
+  // G16 翻牌：首张卡图
+  if (activity.type === 'match_clear') {
+    const cards = (activity.config.cards as string[] | undefined) ?? [];
+    const vocab = cards.length > 0 ? getVocabularyByImage(cards[0]) : undefined;
+    return { word: vocab?.word ?? null, emoji: vocab?.emoji ?? null, audioId: vocab?.audio ?? null, imageId: cards[0] ?? null, promptImageId: null };
+  }
+  // G23 描画：字母本身
+  if (activity.type === 'letter_trace') {
+    const letter = String(activity.config.letter ?? '');
+    return { word: letter || null, emoji: null, audioId: activity.promptAudio ?? null, imageId: null, promptImageId: null };
   }
   return { word: null, emoji: null, audioId: activity.promptAudio ?? null, imageId: null, promptImageId: null };
 }

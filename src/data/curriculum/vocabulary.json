@@ -918,6 +918,38 @@
       "vocabularyType": "listening_only",
       "accents": [],
       "reviewed": false
+    },
+    {
+      "id": "word_ship",
+      "word": "ship",
+      "meaningZh": "船",
+      "category": "C13",
+      "image": "img_C13_word_ship_v1",
+      "audio": "word_ship",
+      "emoji": "🚢",
+      "tags": ["transport"],
+      "phonemes": ["/ʃ/", "/ɪ/", "/p/"],
+      "graphemes": ["sh", "i", "p"],
+      "decodableAt": "kp:phonics.digraph.sh",
+      "vocabularyType": "decodable",
+      "accents": [],
+      "reviewed": false
+    },
+    {
+      "id": "word_shop",
+      "word": "shop",
+      "meaningZh": "商店",
+      "category": "C20",
+      "image": "img_C20_word_shop_v1",
+      "audio": "word_shop",
+      "emoji": "🏪",
+      "tags": ["place"],
+      "phonemes": ["/ʃ/", "/ɒ/", "/p/"],
+      "graphemes": ["sh", "o", "p"],
+      "decodableAt": "kp:phonics.digraph.sh",
+      "vocabularyType": "decodable",
+      "accents": [],
+      "reviewed": false
     }
   ]
 }

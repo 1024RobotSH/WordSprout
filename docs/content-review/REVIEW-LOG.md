@@ -61,6 +61,7 @@
 | l1-4-6 | Letter Yy | draft | — | — | Phase 6.4 新增 |
 | l1-4-7 | Letter Zz | draft | — | — | Phase 6.4 新增 |
 | l1-4-8 | 26 Letters Review | draft | — | — | Phase 6.4 新增（跨组辨析 + 易混形状配对） |
+| l3-1-1 | The sh Sound | draft | — | — | Phase 6.5 新增；sh 字母块与句子音频须逐条核验 |
 
 ## 资产（audio-scripts.json / image-manifest.json）
 
