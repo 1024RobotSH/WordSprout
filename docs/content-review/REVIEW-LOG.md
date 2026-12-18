@@ -44,6 +44,15 @@
 | l1-2-7 | Letter Dd | draft | — | — | Phase 6.2 新增 |
 | l1-2-8 | Group 2 Review | draft | — | — | Phase 6.2 新增（G03×2 + G09） |
 | l2-2-1 | Blend with e | draft | — | — | Phase 6.2 新增；CVC 目标词须逐词核验 |
+| l1-3-1 | Letter Gg | draft | — | — | Phase 6.3 新增；音素须逐条人工核验 |
+| l1-3-2 | Letter Oo | draft | — | — | Phase 6.3 新增 |
+| l1-3-3 | Letter Uu | draft | — | — | Phase 6.3 新增 |
+| l1-3-4 | Letter Ll | draft | — | — | Phase 6.3 新增 |
+| l1-3-5 | Letter Ff | draft | — | — | Phase 6.3 新增 |
+| l1-3-6 | Letter Bb | draft | — | — | Phase 6.3 新增 |
+| l1-3-7 | Group 3 Review | draft | — | — | Phase 6.3 新增（G03×2 + G09） |
+| l2-3-1 | Blend with o | draft | — | — | Phase 6.3 新增；CVC 目标词须逐词核验 |
+| l2-3-2 | Blend with u | draft | — | — | Phase 6.3 新增；CVC 目标词须逐词核验 |
 
 ## 资产（audio-scripts.json / image-manifest.json）
 
