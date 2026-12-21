@@ -284,7 +284,7 @@ button {
   background: var(--orange-500);
 }
 
-/* 音频按钮（Phase 2 接入音频管理器；Phase 1 保留样式与状态类） */
+/* 音频按钮 */
 .audio-btn {
   display: inline-flex;
   align-items: center;
@@ -417,6 +417,40 @@ button {
   border: 2px solid var(--green-200);
   border-radius: 999px;
   padding: 7px 18px;
+}
+.onboard .onboard-setup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: min(380px, 100%);
+}
+.onboard .onboard-label {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--ink-700);
+}
+.onboard .onboard-name {
+  height: 54px;
+  font-size: 20px;
+  text-align: center;
+}
+.onboard .onboard-avatars {
+  justify-content: center;
+}
+@media (max-height: 820px) {
+  .onboard .center {
+    gap: 8px;
+    padding-top: calc(14px + env(safe-area-inset-top, 0px));
+    padding-bottom: 22px;
+  }
+  .onboard .halo {
+    width: 176px;
+    height: 176px;
+  }
+  .onboard .brand {
+    font-size: 40px;
+  }
 }
 .onboard .anim {
   animation: riseIn 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
@@ -832,7 +866,7 @@ button {
   margin-top: -24px;
 }
 
-/* ================= 课程播放器 S05（Phase 2 使用，样式先备） ================= */
+/* ================= 课程播放器 S05 ================= */
 .player-card {
   background: var(--grad-card);
   border-radius: var(--r-card);
@@ -923,7 +957,7 @@ button {
   transform: scale(1.25);
 }
 
-/* ================= 互动活动（Phase 3 使用，样式先备） ================= */
+/* ================= 互动活动 ================= */
 .act-head {
   display: flex;
   align-items: center;
@@ -1662,6 +1696,90 @@ button {
 }
 .word-card .pic-frame > span {
   font-size: 58px;
+}
+
+/* ================= 单词宝箱（紧凑卡片 + 分批加载） ================= */
+.word-box-tools {
+  box-shadow: none;
+}
+.word-box-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-weight: 800;
+  font-size: 16px;
+  margin: 10px 4px 4px;
+  color: var(--ink-500);
+}
+.word-box-head-count {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-400);
+}
+.word-box-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 8px;
+}
+.word-box-card {
+  min-width: 0;
+  padding: 8px 6px 7px;
+  border: 2px solid var(--line);
+  border-radius: 16px;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  text-align: center;
+}
+.word-box-card.locked {
+  border-style: dashed;
+  opacity: 0.55;
+}
+.word-box-card .pic-frame {
+  width: 60px;
+  height: 60px;
+  max-height: none;
+  aspect-ratio: auto;
+  border-radius: 14px;
+  border-width: 1px;
+}
+.word-box-card .pic-frame > span {
+  font-size: 38px;
+  filter: none;
+}
+.word-box-lock,
+.word-box-emoji {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  font-size: 38px;
+}
+.word-box-lock {
+  font-size: 28px;
+  opacity: 0.8;
+}
+.word-box-word {
+  max-width: 100%;
+  font-weight: 800;
+  font-size: 15px;
+  line-height: 1.25;
+  color: var(--ink-900);
+  word-break: break-word;
+}
+.word-box-meaning {
+  max-width: 100%;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink-500);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* ================= 家长门 S17 / 设置 S22 ================= */

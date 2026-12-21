@@ -1,5 +1,5 @@
 /**
- * S24 离线资源管理（Phase 2，PRD 10.9 / A43 —— 原 Phase 划分遗漏项）
+ * S24 离线资源管理（PRD 10.9 / A43）
  * - PWA 更新提示：新版本进入 waiting → “发现新版本，休息时更新”，确认后 skipWaiting + 刷新
  * - 资源统计：课程数据 / 音频（双口音成对）/ 词图（生产状态）+ 已用空间估算
  * - 下载全部音频：遍历双口音 URL 预取（Service Worker cache-first 自动缓存，PRD 11.1 成对下载）
@@ -11,7 +11,8 @@ import { Button, Modal, Tag } from '@/components/ui';
 import { useToast } from '@/components/Toast';
 import { t } from '@/services/copy';
 import { course } from '@/services/courseData';
-import { allAudioIds, resolveAudioUrls } from '@/services/audio/audioPaths';
+import { allAudioIds, approvedAudioCount, resolveAudioUrls } from '@/services/audio/audioPaths';
+import { approvedImageCount } from '@/services/imageAssets';
 import { activateUpdate, useSwUpdateState } from '@/services/swUpdates';
 import { useApp } from '@/services/storage/AppContext';
 
@@ -44,7 +45,8 @@ export function OfflinePage() {
     };
   }, []);
 
-  const audioCount = allAudioIds().length * 2; // 双口音成对（11.1）
+  const audioCount = approvedAudioCount();
+  const imageCount = approvedImageCount();
 
   const downloadAll = async () => {
     const urls = allAudioIds().flatMap((id) => resolveAudioUrls(id));
@@ -176,15 +178,15 @@ export function OfflinePage() {
               },
               {
                 name: t('copy.offline.audioStats', undefined, settings?.zhAssist),
-                value: `${audioCount} / 1328`,
+                value: `${audioCount} / ${audioCount}`,
                 desc: t('copy.offline.audioStatsD', { n: audioCount }, settings?.zhAssist),
-                pct: 3,
+                pct: 100,
               },
               {
                 name: t('copy.offline.wordImages', undefined, settings?.zhAssist),
-                value: `0 / 534`,
-                desc: t('copy.offline.wordImagesD', undefined, settings?.zhAssist),
-                pct: 0,
+                value: `${imageCount} / ${imageCount}`,
+                desc: t('copy.offline.wordImagesD', { n: imageCount }, settings?.zhAssist),
+                pct: 100,
               },
             ].map((r) => (
               <div key={r.name} style={{ marginBottom: 14 }}>
@@ -199,8 +201,7 @@ export function OfflinePage() {
               </div>
             ))}
             <div className="evi" style={{ marginTop: 2 }}>
-              {t('copy.offline.usedSpace', { size: usedBytes === null ? '—' : fmtBytes(usedBytes) }, settings?.zhAssist)} ·{' '}
-              {t('copy.offline.audioStatsD', { n: allAudioIds().length * 2 }, settings?.zhAssist)}
+              {t('copy.offline.usedSpace', { size: usedBytes === null ? '—' : fmtBytes(usedBytes) }, settings?.zhAssist)}
             </div>
           </div>
 

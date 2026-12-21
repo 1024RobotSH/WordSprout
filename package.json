@@ -26,6 +26,8 @@
     "scenes:generate": "node scripts/generate-scenes.mjs",
     "content:candidates": "node scripts/build-word-candidates.mjs",
     "content:batch": "node scripts/apply-content-batch.mjs",
+    "audit:content": "node scripts/audit-content.mjs",
+    "measure:assets": "node scripts/measure-assets.mjs",
     "check": "npm run typecheck && npm run lint && npm run test && npm run validate:content && npm run validate:assets && npm run lint:decodable"
   },
   "dependencies": {

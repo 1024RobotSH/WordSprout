@@ -312,6 +312,8 @@ export interface LearningSession {
   endedAt: string | null;
   completed: boolean;
   resumePoint: { activityIndex: number; step: string } | null;
+  /** 按本地自然日累计的有效学习毫秒数（YYYY-MM-DD → ms），用于今日时长统计 */
+  studyByDay?: Record<string, number>;
   updatedAt: string;
 }
 

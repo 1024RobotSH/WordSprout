@@ -73,7 +73,7 @@ export function RewardsPage() {
         rewards,
         completedLessons: new Set(sessions.filter((s) => s.completed).map((s) => s.lessonId)).size,
         masteredWords,
-        streakDays: maxStreak(sessions.map((s) => s.startedAt.slice(0, 10))),
+        streakDays: maxStreak(sessions.map((s) => localDayKey(new Date(s.startedAt)))),
         speakingLogs: rewards.filter((r) => r.reason === 'speaking_log').length,
         reviewCount: rewards.filter((r) => r.reason === 'review_complete').length,
       };

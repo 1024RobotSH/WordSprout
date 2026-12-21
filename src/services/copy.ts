@@ -1,8 +1,8 @@
 /**
  * 界面文案服务（PRD 12.7 copy.json）
  * 界面代码不得硬编码文案；中文辅助按设置 zhAssist 控制（off 时显示英文）。
- * 首发 Phase 1 将 initial 与 always 按相同行为处理（儿童端以中文辅助 + 英文学习词为主，
- * 与 UI 稿一致）；Phase 4 内容评审时细化分级规则。
+ * 中文辅助档位 initial 与 always 按相同行为处理（儿童端以中文辅助 + 英文学习词为主，
+ * 与 UI 稿一致）。
  */
 import copyData from '@/data/copy.json';
 import type { ZhAssist } from '@/data/entities';

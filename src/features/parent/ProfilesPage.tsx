@@ -4,7 +4,7 @@
  * - 新建/切换/删除均已在路由层经过家长验证（本页仅入口于家长中心）
  * - 删除须二次确认并说明不可恢复；数据按 profileId 隔离
  */
-import { useState } from 'react';
+import { Fragment, useState } from 'react';
 import { AppBar } from '@/components/AppBar';
 import { Button, Chip, Modal } from '@/components/ui';
 import { t } from '@/services/copy';
@@ -15,11 +15,14 @@ import type { ChildProfile } from '@/data/entities';
 const AVATARS = ['🐣', '🐰', '🦊', '🐻', '🐼', '🦁'];
 
 export function ProfilesPage() {
-  const { profile, settings, profiles, switchProfile, createProfile, deleteProfile } = useApp();
+  const { profile, settings, profiles, switchProfile, createProfile, updateProfile, deleteProfile } = useApp();
   const { show } = useToast();
   const [adding, setAdding] = useState(false);
   const [nickname, setNickname] = useState('');
   const [avatar, setAvatar] = useState(AVATARS[0]);
+  const [editingId, setEditingId] = useState<string | null>(null);
+  const [editNickname, setEditNickname] = useState('');
+  const [editAvatar, setEditAvatar] = useState(AVATARS[0]);
   const [confirmDelete, setConfirmDelete] = useState<ChildProfile | null>(null);
   const zh = settings?.zhAssist;
 
@@ -31,7 +34,22 @@ export function ProfilesPage() {
     }
     setAdding(false);
     setNickname('');
+    setEditingId(null);
     show(t('copy.profiles.created', undefined, zh));
+  };
+
+  const startEdit = (p: ChildProfile) => {
+    setEditingId(p.id);
+    setEditNickname(p.nickname);
+    setEditAvatar(AVATARS.includes(p.avatar) ? p.avatar : AVATARS[0]);
+    setAdding(false);
+  };
+
+  const doEdit = async () => {
+    if (!editingId) return;
+    await updateProfile(editingId, { nickname: editNickname, avatar: editAvatar });
+    setEditingId(null);
+    show(t('copy.profiles.updated', undefined, zh));
   };
 
   const doSwitch = async (id: string) => {
@@ -41,6 +59,7 @@ export function ProfilesPage() {
 
   const doDelete = async () => {
     if (!confirmDelete) return;
+    if (editingId === confirmDelete.id) setEditingId(null);
     await deleteProfile(confirmDelete.id);
     setConfirmDelete(null);
   };
@@ -56,27 +75,64 @@ export function ProfilesPage() {
             {t('copy.profiles.sub', undefined, zh)}
           </p>
           {profiles.map((p) => (
-            <div key={p.id} className="card" style={{ marginBottom: 12, padding: '14px 18px', display: 'flex', alignItems: 'center', gap: 14, textAlign: 'left', boxShadow: 'none' }}>
-              <div className="avatar" style={{ fontSize: 34 }}>{p.avatar}</div>
-              <div style={{ flex: 1 }}>
-                <div style={{ fontSize: 21, fontWeight: 800, color: 'var(--ink-900)' }}>{p.nickname}</div>
-              </div>
-              {p.id === profile.id ? (
-                <Chip color="green">{t('copy.profiles.current', undefined, zh)}</Chip>
-              ) : (
-                <Button variant="ghost" size="sm" onClick={() => void doSwitch(p.id)}>
-                  {t('copy.profiles.switchTo', undefined, zh)}
-                </Button>
-              )}
-              {p.id !== profile.id && (
+            <Fragment key={p.id}>
+              <div className="card" style={{ marginBottom: 12, padding: '14px 18px', display: 'flex', alignItems: 'center', gap: 14, textAlign: 'left', boxShadow: 'none' }}>
+                <div className="avatar" style={{ fontSize: 34 }}>{p.avatar}</div>
+                <div style={{ flex: 1 }}>
+                  <div style={{ fontSize: 21, fontWeight: 800, color: 'var(--ink-900)' }}>{p.nickname}</div>
+                </div>
+                {p.id === profile.id ? (
+                  <Chip color="green">{t('copy.profiles.current', undefined, zh)}</Chip>
+                ) : (
+                  <Button variant="ghost" size="sm" onClick={() => void doSwitch(p.id)}>
+                    {t('copy.profiles.switchTo', undefined, zh)}
+                  </Button>
+                )}
                 <button
-                  style={{ fontSize: 16, color: 'var(--danger)', fontWeight: 700, background: 'none', border: 'none' }}
-                  onClick={() => setConfirmDelete(p)}
+                  style={{ fontSize: 16, color: 'var(--green-700)', fontWeight: 700, background: 'none', border: 'none' }}
+                  onClick={() => startEdit(p)}
                 >
-                  {t('copy.profiles.delete', undefined, zh)}
+                  {t('copy.profiles.edit', undefined, zh)}
                 </button>
+                {p.id !== profile.id && (
+                  <button
+                    style={{ fontSize: 16, color: 'var(--danger)', fontWeight: 700, background: 'none', border: 'none' }}
+                    onClick={() => setConfirmDelete(p)}
+                  >
+                    {t('copy.profiles.delete', undefined, zh)}
+                  </button>
+                )}
+              </div>
+              {editingId === p.id && (
+                <div className="card" style={{ marginBottom: 12, padding: '14px 18px', textAlign: 'left', boxShadow: 'none' }}>
+                  <div style={{ fontSize: 18, fontWeight: 800, marginBottom: 10 }}>{t('copy.profiles.editTitle', undefined, zh)}</div>
+                  <input
+                    className="input"
+                    style={{ width: '100%', marginBottom: 10 }}
+                    placeholder={t('copy.profiles.nicknamePh', undefined, zh)}
+                    value={editNickname}
+                    maxLength={12}
+                    aria-label={t('copy.profiles.nickname', undefined, zh)}
+                    onChange={(e) => setEditNickname(e.target.value)}
+                  />
+                  <div style={{ display: 'flex', gap: 10, marginBottom: 12 }}>
+                    {AVATARS.map((a) => (
+                      <button key={a} className={`speak-lv ${editAvatar === a ? 'sel' : ''}`} style={{ fontSize: 26, padding: '6px 12px' }} onClick={() => setEditAvatar(a)} aria-label={a}>
+                        {a}
+                      </button>
+                    ))}
+                  </div>
+                  <div className="row" style={{ justifyContent: 'flex-end' }}>
+                    <Button variant="ghost" size="sm" onClick={() => setEditingId(null)}>
+                      {t('copy.modal.cancel', undefined, zh)}
+                    </Button>
+                    <Button size="sm" onClick={() => void doEdit()}>
+                      {t('copy.profiles.save', undefined, zh)}
+                    </Button>
+                  </div>
+                </div>
               )}
-            </div>
+            </Fragment>
           ))}
 
           {adding ? (

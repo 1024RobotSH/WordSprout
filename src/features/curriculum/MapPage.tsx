@@ -1,7 +1,7 @@
 /**
  * S03 课程地图（UI 稿：Level 行 ✓/当前/🔒 + 先修锁定弹窗 S25）
  * 三级浏览：Level（6 个）→ Unit → Lesson；解锁状态由 8.2.1 纯函数判定。
- * 复习入口不受锁定影响（Phase 5 复习中心上线前提示）。
+ * 复习入口不受锁定影响。
  */
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';

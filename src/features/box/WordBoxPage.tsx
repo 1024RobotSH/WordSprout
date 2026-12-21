@@ -4,10 +4,10 @@
  * - 已收集：证据中出现过 kp:word.<wordId>；未解锁显示锁定态
  * - 支持关键词检索（英文词 / 中文释义）
  */
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { AppBar } from '@/components/AppBar';
 import { TabBar } from '@/components/TabBar';
-import { PicFrame } from '@/components/ui';
+import { Button, PicFrame } from '@/components/ui';
 import vocabJson from '@/data/curriculum/vocabulary.json';
 import { useApp } from '@/services/storage/AppContext';
 import { db } from '@/services/storage/db';
@@ -23,19 +23,30 @@ interface WordRow {
 }
 
 const CATEGORY_LABELS: Record<string, string> = {
-  C01: '问候', C02: '文具', C03: '颜色', C06: '数字', C08: '动物', C09: '小鸟',
-  C10: '水果', C12: '食物', C13: '交通', C14: '家人', C15: '身体', C16: '服饰',
-  C17: '玩具', C18: '厨房', C19: '自然', C20: '场所', C21: '动作',
+  C01: '问候', C02: '文具', C03: '颜色', C04: '形状', C05: '天气', C06: '数字', C07: '时间',
+  C08: '动物', C09: '鸟与昆虫', C10: '水果', C11: '蔬菜', C12: '食物', C13: '交通', C14: '家人',
+  C15: '身体', C16: '服饰', C17: '玩具', C18: '家居', C19: '自然', C20: '场所', C21: '动作',
+  C22: '家具', C23: '情绪', C24: '描述词', C25: '方位与常用词', C26: '校园与常用词',
+  C27: '运动', C28: '节日',
 };
 
 const WORDS = (vocabJson as unknown as { words: WordRow[] }).words;
+
+/** 每次渲染的单词数量：分批加载，避免 500+ 卡片一次性进入 DOM */
+const PAGE_SIZE = 60;
 
 export function WordBoxPage() {
   const { profile, settings } = useApp();
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState('all');
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [collected, setCollected] = useState<Set<string>>(new Set());
   const [custom, setCustom] = useState<CustomWord[]>([]);
+  const scrollRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE);
+  }, [query, category]);
 
   useEffect(() => {
     if (!profile) return;
@@ -71,14 +82,16 @@ export function WordBoxPage() {
     if (!q) return true;
     return w.word.toLowerCase().includes(q) || w.meaningZh.includes(q);
   });
+  const visible = filtered.slice(0, visibleCount);
+  const remaining = filtered.length - visible.length;
   const collectedCount = WORDS.filter((w) => collected.has(`kp:word.${w.id}`)).length + custom.length;
 
   return (
     <div className="screen">
       <AppBar title="单词宝箱" />
       <div className="content">
-        <div className="scroll" style={{ paddingBottom: 24 }}>
-          <div className="card" style={{ padding: 14, marginBottom: 12 }}>
+        <div className="scroll" style={{ paddingBottom: 24 }} ref={scrollRef}>
+          <div className="card word-box-tools" style={{ padding: 12, marginBottom: 8 }}>
             <div style={{ fontWeight: 800, fontSize: 20, color: 'var(--ink-700)' }}>
               🎁 已收集 {collectedCount} / {WORDS.length + custom.length} 个词
             </div>
@@ -96,7 +109,10 @@ export function WordBoxPage() {
                   key={c.id}
                   className={`chip ${category === c.id ? 'orange' : ''}`}
                   style={{ border: 'none', cursor: 'pointer' }}
-                  onClick={() => setCategory(c.id)}
+                  onClick={() => {
+                    setCategory(c.id);
+                    scrollRef.current?.scrollTo({ top: 0 });
+                  }}
                 >
                   {c.label}
                 </button>
@@ -106,13 +122,13 @@ export function WordBoxPage() {
 
           {filteredCustom.length > 0 && (
             <>
-              <div style={{ fontWeight: 800, fontSize: 20, margin: '10px 4px' }}>⭐ 我的词</div>
-              <div className="opt-grid c3" style={{ gap: 10 }}>
+              <div className="word-box-head">⭐ 我的词</div>
+              <div className="word-box-grid">
                 {filteredCustom.map((w) => (
-                  <div key={w.id} className="card" style={{ padding: 12, textAlign: 'center', boxShadow: 'none' }}>
-                    <div style={{ fontSize: 40 }}>{w.emoji ?? '⭐'}</div>
-                    <div style={{ fontWeight: 800, fontSize: 20 }}>{w.word}</div>
-                    {w.meaningZh && <div className="evi">{w.meaningZh}</div>}
+                  <div key={w.id} className="card word-box-card">
+                    <div className="word-box-emoji">{w.emoji ?? '⭐'}</div>
+                    <div className="word-box-word">{w.word}</div>
+                    {w.meaningZh && <div className="word-box-meaning">{w.meaningZh}</div>}
                   </div>
                 ))}
               </div>
@@ -125,41 +141,41 @@ export function WordBoxPage() {
               没有找到相关单词
             </div>
           ) : (
-            [...new Set(filtered.map((w) => w.category))].map((cat) => (
-              <div key={cat}>
-                <div style={{ fontWeight: 800, fontSize: 18, margin: '14px 4px 6px', color: 'var(--ink-500)' }}>
-                  {CATEGORY_LABELS[cat] ?? cat}
+            <>
+              {[...new Set(visible.map((w) => w.category))].map((cat) => (
+                <div key={cat}>
+                  <div className="word-box-head">
+                    {CATEGORY_LABELS[cat] ?? cat}
+                    <span className="word-box-head-count">{filtered.filter((w) => w.category === cat).length} 词</span>
+                  </div>
+                  <div className="word-box-grid">
+                    {visible
+                      .filter((w) => w.category === cat)
+                      .map((w) => {
+                        const isCollected = collected.has(`kp:word.${w.id}`);
+                        return (
+                          <div key={w.id} className={`card word-box-card ${isCollected ? '' : 'locked'}`}>
+                            {isCollected ? (
+                              <PicFrame emoji={w.emoji ?? '🔤'} imageId={w.image} />
+                            ) : (
+                              <div className="word-box-lock" aria-hidden="true">🔒</div>
+                            )}
+                            <div className="word-box-word">{w.word}</div>
+                            <div className="word-box-meaning">{isCollected ? (zh ? w.meaningZh : '') : '待探索'}</div>
+                          </div>
+                        );
+                      })}
+                  </div>
                 </div>
-                <div className="opt-grid c3" style={{ gap: 10 }}>
-                  {filtered
-                    .filter((w) => w.category === cat)
-                    .map((w) => {
-                      const isCollected = collected.has(`kp:word.${w.id}`);
-                      return (
-                        <div
-                          key={w.id}
-                          className="card"
-                          style={{
-                            padding: 12,
-                            textAlign: 'center',
-                            boxShadow: 'none',
-                            opacity: isCollected ? 1 : 0.55,
-                            borderStyle: isCollected ? 'solid' : 'dashed',
-                          }}
-                        >
-                          {isCollected ? (
-                            <PicFrame emoji={w.emoji ?? '🔤'} imageId={w.image} className="picker" />
-                          ) : (
-                            <div style={{ fontSize: 40 }}>🔒</div>
-                          )}
-                          <div style={{ fontWeight: 800, fontSize: 20, marginTop: 4 }}>{w.word}</div>
-                          <div className="evi">{isCollected ? (zh ? w.meaningZh : '') : '待探索'}</div>
-                        </div>
-                      );
-                    })}
+              ))}
+              {remaining > 0 && (
+                <div style={{ display: 'flex', justifyContent: 'center', marginTop: 14 }}>
+                  <Button variant="ghost" size="sm" onClick={() => setVisibleCount((n) => n + PAGE_SIZE)}>
+                    加载更多（还有 {remaining} 个）
+                  </Button>
                 </div>
-              </div>
-            ))
+              )}
+            </>
           )}
         </div>
       </div>

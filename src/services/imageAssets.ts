@@ -16,6 +16,11 @@ const APPROVED_IMAGES = new Map(
     .map((i) => [i.imageId, i] as const),
 );
 
+/** 已审核图片张数（离线资源统计用） */
+export function approvedImageCount(): number {
+  return APPROVED_IMAGES.size;
+}
+
 export function resolveImageSrc(imageId: string | null | undefined): string | null {
   if (!imageId) return null;
   const row = APPROVED_IMAGES.get(imageId);

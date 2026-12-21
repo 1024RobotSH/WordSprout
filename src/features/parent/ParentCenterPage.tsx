@@ -1,8 +1,8 @@
 /**
  * S18 家长中心（10 个功能入口 + 重置学习进度）
- * - Phase 5 已上线：能力报告（S19/S20）、口语观察（S40）、多档案（S41）、
+ * - 功能入口：能力报告（S19/S20）、口语观察（S40）、多档案（S41）、
  *   新手引导（S42，首次自动弹出）、帮助（S44）、备份恢复（S23/S43）、学习设置（S22）、离线资源（S24）
- * - 自定义词（S50）后续阶段上线，点击给出真实提示
+ * - 自定义词（S50）、手动开放（S51）
  * - 重置学习进度：危险操作二次确认（S49 样式），确认后清空当前档案学习数据
  */
 import { useEffect, useState } from 'react';
@@ -12,6 +12,7 @@ import { t, type CopyKey } from '@/services/copy';
 import { useApp } from '@/services/storage/AppContext';
 import { useToast } from '@/components/Toast';
 import { db } from '@/services/storage/db';
+import { localDayKey } from '@/services/progress/rewards';
 import { GuidePage } from './GuidePage';
 
 interface EntryDef {
@@ -57,7 +58,7 @@ export function ParentCenterPage() {
         .and((s) => Date.parse(s.startedAt) >= weekAgo)
         .toArray();
       if (!cancelled) {
-        setWeekDays(new Set(sessions.map((s) => s.startedAt.slice(0, 10))).size);
+        setWeekDays(new Set(sessions.map((s) => localDayKey(new Date(s.startedAt)))).size);
       }
     })();
     return () => {

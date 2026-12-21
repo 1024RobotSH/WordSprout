@@ -5,10 +5,21 @@
 面向幼儿园大班（5–6 岁，英语零基础）儿童的**英语启蒙与自然拼读学习 PWA**。
 平板优先、本地优先：课程、互动、复习与能力成长组成完整学习闭环，不上传任何儿童数据。
 
-- **产品文档**：[docs/WordSprout-PRD-V2.0.md](docs/WordSprout-PRD-V2.0.md)（V2.3 基线）
+- **产品文档**：[docs/WordSprout-PRD-V2.0.md](docs/WordSprout-PRD-V2.0.md)（V2.3.3 基线）
 - **UI 设计稿**：[docs/WordSprout-UI-Kit.html](docs/WordSprout-UI-Kit.html)（V2.2，50 界面 + 设计令牌，浏览器打开可交互浏览）
 
-### 最近更新（2026-12-21 · Phase 8 全量内容达成）
+### 最近更新（2026-12-21 · 体验优化与稳定性修复）
+
+- **界面文案清理**：移除课程地图 Level 描述、离线资源页及通用提示中的 Phase / 批次 / 占位 / draft 等开发术语；离线资源统计改为按已审核资产动态计算（音频 1144 条、词图与场景图 564 张）
+- **单词宝箱优化**：28 个主题分类补齐中文标签（不再显示 C01–C28）；卡片紧凑化（高度约减半、响应式每行 5–8 个）；每批加载 60 词并支持“加载更多”；分类标题显示词数；筛选区随页面滚动，不再吸顶遮挡单词
+- **档案自定义**：首次引导页可填写小朋友昵称并选择头像；家长中心 → 儿童档案支持编辑已有档案昵称/头像（最多 3 个档案，数据隔离）
+- **首页与导航**：删除无功能的“当前档案”标签；右上角家长入口改为可点击的“家长”按钮（仍经家长验证门）；达到每日时长软上限时计划条标签切换为“休息提醒”
+- **学习时长统计修复**：新增 `src/services/plan/studyTime.ts`，播放器按本地自然日累计前台有效学习时长（`studyByDay`，切后台/离开/完成时结算），修复未完成会话无限累计导致的“今日 920 / 15 分钟”异常；旧数据仅统计已完成会话并合并重叠区间；同步修正家长中心与奖励页的本地日期统计
+- **完成课程修复**：会话未初始化时兜底创建会话，失败给出可见提示，完成按钮防重复点击
+- **P0 工具**：`npm run audit:content` 生成 `docs/pending-review.csv`（支持 `--vocab`/`--lessons` 标记已审）；`npm run measure:assets` 生成 `docs/asset-metrics.json`（public 体积约 29.48 MB，满足 ≤50 MB 预算）
+- **测试**：新增 `tests/studyTime.test.ts`，测试总数 196 例
+
+### Phase 8 更新摘要（2026-12-21 · 全量内容达成）
 
 - **PRD 全量规模达成**：35 单元 / 88 课 / **545 词** / 659 知识点；L3 12 单元、L4 12 课、L5 8 篇原创故事
 - **批次内容流水线**：`scripts/build-content-batches.mjs`（候选 CSV → 批次 JSON，自动补全释义/分类/Emoji）+ `scripts/apply-content-batch.mjs`（幂等导入、`--review` 审核标记）+ 5 个批次文件（`content-batches/`）
@@ -49,7 +60,7 @@
 | 路由 | React Router（HashRouter：GitHub Pages 无服务端重写，深链刷新不 404，PRD 10.12） |
 | 本地数据库 | IndexedDB（Dexie，`src/services/storage/db.ts`，`version(n).upgrade()` 管理迁移） |
 | 字体 | Nunito + Andika（SIL OFL），woff2 自托管于 `src/assets/fonts/`（由 UI 稿提取：`npm run extract:fonts`），不引用在线字体 |
-| 测试 | Vitest（纯函数单测 + 组件测试：掌握判定 / 复习调度 / 解锁 / 家长算术题 / 内容校验 / 今日计划 / 设置 / 音频状态机 / 活动宿主，共 189 例） |
+| 测试 | Vitest（纯函数单测 + 组件测试：掌握判定 / 复习调度 / 解锁 / 家长算术题 / 内容校验 / 今日计划 / 学习时长 / 设置 / 音频状态机 / 活动宿主，共 196 例） |
 | 内容校验 | Ajv + JSON Schema + 语义校验脚本（PRD 12.8 门禁） |
 | 部署 | GitHub Actions → GitHub Pages（OIDC，无 Secrets，PR 只检查不部署） |
 
@@ -89,6 +100,8 @@ npm run audio:generate -- --provider=piper --approve  # 转 m4a 并置为 approv
 - `npm run validate:content` —— 词库唯一性（word 标准化键 + 复数变体）、总数约束（complete=true 时 =534）、
   知识点先修无环、gCode/type 映射（5.2.1）、引用闭合、文案 reviewed、双口音成对
 - `npm run validate:assets` —— approved 资产物理文件存在 + 命名规范（12.5/12.6）+ 图标/字体就位
+- `npm run audit:content` —— 生成 `docs/pending-review.csv` 待审清单；支持 `-- --vocab id1,id2 --lessons l1,l2` 标记已审
+- `npm run measure:assets` —— 统计 public / dist 体积与 gzip，写入 `docs/asset-metrics.json`
 
 错误输出格式：`文件 → 路径: 原因`，任一失败即构建失败、不得发布。
 
@@ -98,7 +111,8 @@ npm run audio:generate -- --provider=piper --approve  # 转 m4a 并置为 approv
 ├── .github/workflows/deploy.yml   # 发布流水线
 ├── public/                        # manifest / sw.js / icons / images（词卡 PNG）/ audio（m4a 正式 + wav 占位）
 ├── scripts/                       # validate:content / validate:assets / lint:decodable / extract:fonts /
-│                                  # generate-images / generate-audio / generate-placeholder-audio / audio-inventory
+│                                  # generate-images / generate-audio / generate-placeholder-audio / audio-inventory /
+│                                  # build-content-batches / apply-content-batch / audit-content / measure-assets
 ├── src/
 │   ├── data/                      # 实体类型、活动类型映射、课程 JSON、Schema、文案清单、credits 素材许可
 │   ├── services/                  # storage(Dexie) / copy / imageAssets / progress / plan / gate / settings

@@ -82,11 +82,11 @@ export function ActivityRenderer({ activity, api, target }: ActivityComponentPro
     case 'role_play':
       return <RolePlay activity={activity} api={api} target={target} />;
     default:
-      // 其余 G 编号按里程碑实现（Phase 6）；不可达时给出明确占位而非静默空白
+      // 不可达时给出明确提示而非静默空白
       return (
         <div className="card empty-state">
           <b>🔧</b>
-          {activity.gCode} 活动将在后续阶段上线
+          这项活动准备中，敬请期待
         </div>
       );
   }

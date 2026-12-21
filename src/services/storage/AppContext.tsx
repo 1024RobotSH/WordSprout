@@ -33,6 +33,8 @@ export interface AppState {
   resetProfileData: () => Promise<void>;
   /** 新建档案（≤3 个；超出返回 null）并切换过去 */
   createProfile: (nickname: string, avatar: string) => Promise<ChildProfile | null>;
+  /** 修改档案昵称 / 头像 */
+  updateProfile: (profileId: string, patch: { nickname?: string; avatar?: string }) => Promise<ChildProfile | null>;
   switchProfile: (profileId: string) => Promise<void>;
   /** 删除档案（连带其全部数据；须调用方完成二次确认） */
   deleteProfile: (profileId: string) => Promise<void>;
@@ -195,6 +197,24 @@ export function AppProvider({ children }: { children: ReactNode }) {
     [refreshProfiles, switchProfile],
   );
 
+  const updateProfile = useCallback(
+    async (profileId: string, patch: { nickname?: string; avatar?: string }) => {
+      const target = await db.profiles.get(profileId);
+      if (!target) return null;
+      const updated: ChildProfile = {
+        ...target,
+        nickname: patch.nickname?.trim() || target.nickname,
+        avatar: patch.avatar?.trim() || target.avatar,
+        updatedAt: nowIso(),
+      };
+      await db.profiles.put(updated);
+      await refreshProfiles();
+      if (profileRef.current?.id === profileId) setProfile(updated);
+      return updated;
+    },
+    [refreshProfiles],
+  );
+
   const deleteProfile = useCallback(
     async (profileId: string) => {
       await db.transaction(
@@ -237,11 +257,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
       markOnboardingDone,
       resetProfileData,
       createProfile,
+      updateProfile,
       switchProfile,
       deleteProfile,
       reloadProfiles,
     }),
-    [ready, profile, settings, profiles, updateSettings, markOnboardingDone, resetProfileData, createProfile, switchProfile, deleteProfile, reloadProfiles],
+    [ready, profile, settings, profiles, updateSettings, markOnboardingDone, resetProfileData, createProfile, updateProfile, switchProfile, deleteProfile, reloadProfiles],
   );
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;

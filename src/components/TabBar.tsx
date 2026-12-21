@@ -1,6 +1,6 @@
 /**
  * 底部标签栏（UI 稿 .tabbar：🏠首页 / 🗺️地图 / 🔁复习 / 🎁宝箱 / 👨‍👩‍👧家长）
- * 复习中心 Phase 5 上线；宝箱在后续阶段上线：点击给出真实提示，不做假跳转（PRD 16.6）。
+ * 各标签页均直达对应页面；不可用时给出明确提示，不做假跳转。
  */
 import { useNavigate } from 'react-router-dom';
 import { useApp } from '@/services/storage/AppContext';

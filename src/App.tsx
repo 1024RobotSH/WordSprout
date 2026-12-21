@@ -1,7 +1,7 @@
 /**
  * 路由（HashRouter：GitHub Pages 无服务端重写，深链刷新不 404，PRD 10.12）
- * 主线：引导页 → 首页 → 课程地图 → 课程详情（播放器 Phase 2）
- * 家长线：长按 2 秒 → 家长验证门 → 家长中心 → 学习设置
+ * 主线：引导页 → 首页 → 课程地图 → 课程详情 → 课程播放器
+ * 家长线：家长入口 → 家长验证门 → 家长中心 → 学习设置
  */
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { ToastProvider } from '@/components/Toast';

@@ -1,0 +1,121 @@
+﻿type,id,name,category,detail,issue
+vocabulary,word_hello,hello,C01,你好,待人工审核释义/分类/Emoji
+vocabulary,word_bye,bye,C01,再见,待人工审核释义/分类/Emoji
+vocabulary,word_thank_you,thank you,C01,谢谢,待人工审核释义/分类/Emoji
+vocabulary,word_please,please,C01,请,待人工审核释义/分类/Emoji
+vocabulary,word_cat,cat,C08,猫,待人工审核释义/分类/Emoji
+vocabulary,word_dog,dog,C08,狗,待人工审核释义/分类/Emoji
+vocabulary,word_bird,bird,C09,鸟,待人工审核释义/分类/Emoji
+vocabulary,word_fish,fish,C08,鱼,待人工审核释义/分类/Emoji
+vocabulary,word_apple,apple,C10,苹果,待人工审核释义/分类/Emoji
+vocabulary,word_banana,banana,C10,香蕉,待人工审核释义/分类/Emoji
+vocabulary,word_red,red,C03,红色,待人工审核释义/分类/Emoji
+vocabulary,word_blue,blue,C03,蓝色,待人工审核释义/分类/Emoji
+vocabulary,word_yellow,yellow,C03,黄色,待人工审核释义/分类/Emoji
+vocabulary,word_green,green,C03,绿色,待人工审核释义/分类/Emoji
+vocabulary,word_milk,milk,C12,牛奶,待人工审核释义/分类/Emoji
+vocabulary,word_egg,egg,C12,鸡蛋,待人工审核释义/分类/Emoji
+vocabulary,word_sun,sun,C19,太阳,待人工审核释义/分类/Emoji
+vocabulary,word_ant,ant,C08,蚂蚁,待人工审核释义/分类/Emoji
+vocabulary,word_tap,tap,C18,水龙头,待人工审核释义/分类/Emoji
+vocabulary,word_ink,ink,C02,墨水,待人工审核释义/分类/Emoji
+vocabulary,word_pin,pin,C02,图钉,待人工审核释义/分类/Emoji
+vocabulary,word_nap,nap,C21,小睡,待人工审核释义/分类/Emoji
+vocabulary,word_sat,sat,C21,坐（sat）,待人工审核释义/分类/Emoji
+vocabulary,word_pat,pat,C21,轻拍,待人工审核释义/分类/Emoji
+vocabulary,word_pan,pan,C18,平底锅,待人工审核释义/分类/Emoji
+vocabulary,word_sit,sit,C21,坐下,待人工审核释义/分类/Emoji
+vocabulary,word_sip,sip,C21,小口喝,待人工审核释义/分类/Emoji
+vocabulary,word_tin,tin,C12,罐头,待人工审核释义/分类/Emoji
+vocabulary,word_nip,nip,C21,轻咬,待人工审核释义/分类/Emoji
+vocabulary,word_book,book,C02,书,待人工审核释义/分类/Emoji
+vocabulary,word_pen,pen,C02,钢笔,待人工审核释义/分类/Emoji
+vocabulary,word_pencil,pencil,C02,铅笔,待人工审核释义/分类/Emoji
+vocabulary,word_bag,bag,C02,书包,待人工审核释义/分类/Emoji
+vocabulary,word_one,one,C06,一,待人工审核释义/分类/Emoji
+vocabulary,word_two,two,C06,二,待人工审核释义/分类/Emoji
+vocabulary,word_three,three,C06,三,待人工审核释义/分类/Emoji
+vocabulary,word_four,four,C06,四,待人工审核释义/分类/Emoji
+vocabulary,word_mum,mum,C14,妈妈,待人工审核释义/分类/Emoji
+vocabulary,word_dad,dad,C14,爸爸,待人工审核释义/分类/Emoji
+vocabulary,word_baby,baby,C14,宝宝,待人工审核释义/分类/Emoji
+vocabulary,word_sister,sister,C14,姐妹,待人工审核释义/分类/Emoji
+vocabulary,word_head,head,C15,头,待人工审核释义/分类/Emoji
+vocabulary,word_eye,eye,C15,眼睛,待人工审核释义/分类/Emoji
+vocabulary,word_ear,ear,C15,耳朵,待人工审核释义/分类/Emoji
+vocabulary,word_nose,nose,C15,鼻子,待人工审核释义/分类/Emoji
+vocabulary,word_kid,kid,C14,小孩,待人工审核释义/分类/Emoji
+vocabulary,word_hen,hen,C08,母鸡,待人工审核释义/分类/Emoji
+vocabulary,word_map,map,C02,地图,待人工审核释义/分类/Emoji
+vocabulary,word_hat,hat,C16,帽子,待人工审核释义/分类/Emoji
+vocabulary,word_ten,ten,C06,十,待人工审核释义/分类/Emoji
+vocabulary,word_log,log,C19,木头,待人工审核释义/分类/Emoji
+vocabulary,word_leg,leg,C15,腿,待人工审核释义/分类/Emoji
+vocabulary,word_bus,bus,C13,公共汽车,待人工审核释义/分类/Emoji
+vocabulary,word_pot,pot,C18,锅,待人工审核释义/分类/Emoji
+vocabulary,word_cup,cup,C18,杯子,待人工审核释义/分类/Emoji
+vocabulary,word_nut,nut,C12,坚果,待人工审核释义/分类/Emoji
+vocabulary,word_juice,juice,C12,果汁,待人工审核释义/分类/Emoji
+vocabulary,word_queen,queen,C14,女王,待人工审核释义/分类/Emoji
+vocabulary,word_van,van,C13,面包车,待人工审核释义/分类/Emoji
+vocabulary,word_whale,whale,C08,鲸鱼,待人工审核释义/分类/Emoji
+vocabulary,word_fox,fox,C08,狐狸,待人工审核释义/分类/Emoji
+vocabulary,word_yo_yo,yo-yo,C17,溜溜球,待人工审核释义/分类/Emoji
+vocabulary,word_zebra,zebra,C08,斑马,待人工审核释义/分类/Emoji
+vocabulary,word_ship,ship,C13,船,待人工审核释义/分类/Emoji
+vocabulary,word_shop,shop,C20,商店,待人工审核释义/分类/Emoji
+lesson,l0-1-1,Hello!,L0,2 词 / 2 活动,课程内容待人工审核
+lesson,l0-1-2,Please & Thank You,L0,2 词 / 4 活动,课程内容待人工审核
+lesson,l0-3-1,Colors I,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l0-3-2,Colors II,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l0-5-1,Animals I,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l0-5-2,Animals II,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l0-8-1,Fruit,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l0-8-2,Food,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l0-2-1,In My Bag,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l0-2-2,At My Desk,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l0-4-1,Numbers I,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l0-4-2,Numbers II,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l0-6-1,My Family I,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l0-6-2,My Family II,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l0-7-1,My Face,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l0-7-2,My Body,L0,2 词 / 3 活动,课程内容待人工审核
+lesson,l1-1-1,Letter Ss,L1,1 词 / 4 活动,课程内容待人工审核
+lesson,l1-1-2,Letter Aa,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-1-3,Letter Tt,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-1-4,Letter Ii,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-1-5,Letter Pp,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-1-6,Letter Nn,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-1-7,Group 1 Review,L1,6 词 / 3 活动,课程内容待人工审核
+lesson,l1-2-1,Letter Cc,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-2-2,Letter Kk,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-2-3,Letter Ee,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-2-4,Letter Hh,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-2-5,Letter Rr,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-2-6,Letter Mm,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-2-7,Letter Dd,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-2-8,Group 2 Review,L1,3 词 / 3 活动,课程内容待人工审核
+lesson,l1-3-1,Letter Gg,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-3-2,Letter Oo,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-3-3,Letter Uu,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-3-4,Letter Ll,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-3-5,Letter Ff,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-3-6,Letter Bb,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-3-7,Group 3 Review,L1,3 词 / 4 活动,课程内容待人工审核
+lesson,l1-4-1,Letter Jj,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-4-2,Letter Qq,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-4-3,Letter Vv,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-4-4,Letter Ww,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-4-5,Letter Xx,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-4-6,Letter Yy,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-4-7,Letter Zz,L1,1 词 / 3 活动,课程内容待人工审核
+lesson,l1-4-8,26 Letters Review,L1,3 词 / 3 活动,课程内容待人工审核
+lesson,l2-1-1,Blend with a,L2,4 词 / 3 活动,课程内容待人工审核
+lesson,l2-1-2,Blend with i,L2,4 词 / 3 活动,课程内容待人工审核
+lesson,l2-1-3,CVC Mix,L2,4 词 / 4 活动,课程内容待人工审核
+lesson,l2-1-4,Segment Sounds,L2,3 词 / 3 活动,课程内容待人工审核
+lesson,l2-1-5,Rhyme Time,L2,4 词 / 3 活动,课程内容待人工审核
+lesson,l2-2-1,Blend with e,L2,4 词 / 3 活动,课程内容待人工审核
+lesson,l2-3-1,Blend with o,L2,3 词 / 3 活动,课程内容待人工审核
+lesson,l2-3-2,Blend with u,L2,4 词 / 4 活动,课程内容待人工审核
+lesson,l3-1-1,The sh Sound,L3,3 词 / 5 活动,课程内容待人工审核

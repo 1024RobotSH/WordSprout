@@ -1,7 +1,7 @@
 /**
- * S12 学习完成页（Phase 2）
+ * S12 学习完成页
  * 确定性奖励展示：完成课程 +2 ⭐（8.5.1；重试同日不重复计分）；
- * 不显示评分；亲子陪学卡；下一步建议在 Phase 5（复习中心）接入后展示。
+ * 不显示评分；亲子陪学卡。
  */
 import { useEffect, useState } from 'react';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';

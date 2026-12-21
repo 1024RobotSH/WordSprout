@@ -1,0 +1,63 @@
+{
+  "measuredAt": "2026-12-21T05:24:11.683Z",
+  "public": {
+    "audio": {
+      "files": 1144,
+      "bytes": 13030217,
+      "human": "12.43 MB"
+    },
+    "images": {
+      "files": 564,
+      "bytes": 17880213,
+      "human": "17.05 MB"
+    },
+    "fonts": {
+      "files": 0,
+      "bytes": 0,
+      "human": "0.0 KB"
+    },
+    "totalBytes": 30910430,
+    "totalHuman": "29.48 MB"
+  },
+  "dist": {
+    "files": 1727,
+    "totalBytes": 33248243,
+    "totalHuman": "31.71 MB",
+    "jsFiles": 1,
+    "jsBytes": 1371562,
+    "jsHuman": "1.31 MB",
+    "cssBytes": 40805,
+    "cssHuman": "39.8 KB",
+    "topAssets": [
+      {
+        "file": "assets/index-DqYamfyo.js",
+        "size": 1371562,
+        "gzip": 244005
+      },
+      {
+        "file": "assets/index-B8fB6QiJ.css",
+        "size": 40805,
+        "gzip": 8962
+      },
+      {
+        "file": "assets/nunito-var-BzFMHfZw.woff2",
+        "size": 39128,
+        "gzip": 39161
+      },
+      {
+        "file": "assets/andika-700-Dk95f5lc.woff2",
+        "size": 19472,
+        "gzip": 19500
+      },
+      {
+        "file": "assets/andika-400-BTFTIZb-.woff2",
+        "size": 19208,
+        "gzip": 19236
+      }
+    ]
+  },
+  "budget": {
+    "offlineTargetMB": 50,
+    "publicAssetsWithinTarget": true
+  }
+}

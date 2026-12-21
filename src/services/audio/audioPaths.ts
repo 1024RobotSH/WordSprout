@@ -39,6 +39,11 @@ export function allAudioIds(): string[] {
   return [...new Set(SCRIPTS.filter((s) => s.status !== 'deprecated').map((s) => s.audioId))];
 }
 
+/** 已审核音频条数（离线资源统计用） */
+export function approvedAudioCount(): number {
+  return SCRIPTS.filter((s) => s.status === 'approved').length;
+}
+
 /** 解析某 ID 的全部（双口音）URL 列表 */
 export function resolveAudioUrls(audioId: string): string[] {
   return (['en-US', 'en-GB'] as Accent[])

@@ -1,5 +1,5 @@
 /**
- * S02 儿童首页（UI 稿：大卡片、少文字、无广告；长按 2 秒进入家长中心）
+ * S02 儿童首页（UI 稿：大卡片、少文字、无广告；右上角家长入口进入家长验证门）
  * 数据全部来自本地 IndexedDB（真实状态，不做假数据）：
  * - 继续学习：最近一次未完成会话（活动级断点）；无会话时推荐第一个已解锁未完成课程
  * - 今日计划条：到期复习数 + 下一课推荐（buildDailyPlan）
@@ -10,7 +10,6 @@ import { useNavigate } from 'react-router-dom';
 import { SproutBuddy } from '@/components/SproutBuddy';
 import { TabBar } from '@/components/TabBar';
 import { useToast } from '@/components/Toast';
-import { useLongPress } from '@/hooks/useLongPress';
 import { t } from '@/services/copy';
 import { course, getLesson, getLessonWords, getUnit } from '@/services/courseData';
 import { buildDailyPlan, type DailyPlan } from '@/services/plan/dailyPlan';
@@ -18,6 +17,7 @@ import { useApp } from '@/services/storage/AppContext';
 import { db } from '@/services/storage/db';
 import { getDueReviewItems, type DueReviewItem } from '@/services/review/reviewService';
 import { localDayKey } from '@/services/progress/rewards';
+import { todayStudyMinutes } from '@/services/plan/studyTime';
 import type { CheckpointMastery } from '@/services/progress/checkpoint';
 import type { LearningSession } from '@/data/entities';
 
@@ -39,7 +39,6 @@ export function HomePage() {
   const { profile, settings, ready } = useApp();
   const [data, setData] = useState<HomeData | null>(null);
 
-  const holdToParent = useLongPress(() => navigate('/parent-gate'), 2000);
   const zh = (settings?.zhAssist ?? 'initial') !== 'off';
 
   useEffect(() => {
@@ -60,16 +59,11 @@ export function HomePage() {
       const collectedWords = new Set(
         evidence.filter((e) => e.knowledgePointId.startsWith('kp:word.')).map((e) => e.knowledgePointId),
       ).size;
-      const dayKey = localDayKey(new Date());
-      const todaySessions = sessions.filter((s) => s.startedAt.slice(0, 10) === dayKey.slice(0, 10));
-      const todayMinutes = Math.round(
-        todaySessions.reduce((sum, s) => {
-          const end = s.endedAt ? Date.parse(s.endedAt) : Date.now();
-          const start = Date.parse(s.startedAt);
-          return sum + Math.max(0, end - start) / 60000;
-        }, 0),
-      );
-      const completedToday = todaySessions.filter((s) => s.completed).length;
+      const now = new Date();
+      const dayKey = localDayKey(now);
+      const isToday = (iso: string) => localDayKey(new Date(iso)) === dayKey;
+      const todayMinutes = todayStudyMinutes(sessions, now);
+      const completedToday = sessions.filter((s) => s.completed && s.endedAt && isToday(s.endedAt)).length;
       // 今日计划完整版（7.6）：到期复习清单（7.5.1）+ 当日已完成的复习任务数
       const reviewItems = await getDueReviewItems(profile.id);
       const completedReviewToday = rewards.filter(
@@ -144,7 +138,6 @@ export function HomePage() {
           <div>
             <div className="hi">
               {t('copy.home.hello', { name: profile.nickname }, settings?.zhAssist)}
-              <span className="prof">{t('copy.home.profileTag', undefined, settings?.zhAssist)}</span>
             </div>
             <div className="hh">{t('copy.home.title', undefined, settings?.zhAssist)}</div>
           </div>
@@ -158,17 +151,20 @@ export function HomePage() {
             ⭐ {data.stars}
           </button>
           <button
-            className="audio-mini"
-            title={t('copy.home.parentHold', undefined, settings?.zhAssist)}
-            aria-label={t('copy.home.parentHold', undefined, settings?.zhAssist)}
-            {...holdToParent}
+            className="chip"
+            style={{ border: 'none', cursor: 'pointer' }}
+            title={t('copy.parent.title', undefined, settings?.zhAssist)}
+            aria-label={t('copy.parent.title', undefined, settings?.zhAssist)}
+            onClick={() => navigate('/parent-gate')}
           >
-            👨‍👩‍👧
+            👨‍👩‍👧 {t('copy.home.parentEntry', undefined, settings?.zhAssist)}
           </button>
         </div>
 
         <div className="home-plan">
-          <span className="hp-tag">{t('copy.home.planTag', undefined, settings?.zhAssist)}</span>
+          <span className="hp-tag">
+            {t(plan.reachedSoftLimit ? 'copy.home.restTag' : 'copy.home.planTag', undefined, settings?.zhAssist)}
+          </span>
           <span>{planText}</span>
           <span className="hp-time">
             {t('copy.home.todayMinutes', { m: plan.todayMinutes, limit: settings?.dailySoftLimitMinutes ?? 15 }, settings?.zhAssist)}

@@ -1,5 +1,5 @@
 /**
- * S05 课程播放器（Phase 2）
+ * S05 课程播放器
  * - 教学步骤：每个课内词汇一张词卡（图 + 词 + 播放/暂停/重播/慢速 0.75×）+ 复习步 + 完成
  * - 音频：AudioManager 状态机；Safari 自动播放限制 → blocked 内联提示；加载失败 → error + 重试
  * - 断点：进课/切步/切后台写入 resumePoint；课程版本变更回退首步（8.1.1）
@@ -19,7 +19,7 @@ import { audioManager } from '@/services/audio/AudioManager';
 import { playSfx, setSfxEnabled } from '@/services/audio/Sfx';
 import { awardStar, totalStars } from '@/services/progress/rewards';
 import { completedActivityIds } from '@/services/progress/evidenceService';
-import { completeSession, ensureSession, isValidResume, saveResumePoint } from '@/services/session/sessionService';
+import { addStudyTime, completeSession, ensureSession, isValidResume, saveResumePoint } from '@/services/session/sessionService';
 import { ActivityHost } from '@/features/activities/ActivityHost';
 import { ACTIVITY_TYPE_LABELS } from '@/data/activityTypes';
 import { useApp } from '@/services/storage/AppContext';
@@ -71,7 +71,12 @@ export function PlayerPage() {
   const [reminderShown, setReminderShown] = useState(false);
   /** 已完成的活动（本次会话 + 历史记录，完成判定与断点恢复） */
   const [completedActs, setCompletedActs] = useState<Set<string>>(new Set());
+  const [finishing, setFinishing] = useState(false);
   const sessionStartRef = useRef<number>(Date.now());
+  const sessionIdRef = useRef<string | null>(null);
+  sessionIdRef.current = sessionId;
+  /** 当前前台学习片段开始时间；切后台/离开/完成时结算写入 studyByDay */
+  const activeSinceRef = useRef<number | null>(null);
   const bootRef = useRef(false);
 
   const accent = settings?.accent ?? 'en-US';
@@ -81,22 +86,28 @@ export function PlayerPage() {
     if (!ready || !profile || !lessonId || !lesson) return;
     let cancelled = false;
     void (async () => {
-      const session = await ensureSession(profile.id, lessonId);
-      const doneActs = await completedActivityIds(profile.id, lessonId);
-      if (cancelled) return;
-      setCompletedActs(doneActs);
-      setSessionId(session.id);
-      const valid = isValidResume(session) && session.resumePoint !== null;
-      if (valid && session.resumePoint!.activityIndex < steps.length) {
-        setStepIndex(session.resumePoint!.activityIndex);
-      } else {
-        if (session.resumePoint !== null && !isValidResume(session)) {
-          show(t('copy.player.lessonUpdated', undefined, settings?.zhAssist));
+      try {
+        const session = await ensureSession(profile.id, lessonId);
+        const doneActs = await completedActivityIds(profile.id, lessonId);
+        if (cancelled) return;
+        setCompletedActs(doneActs);
+        setSessionId(session.id);
+        const valid = isValidResume(session) && session.resumePoint !== null;
+        if (valid && session.resumePoint!.activityIndex < steps.length) {
+          setStepIndex(session.resumePoint!.activityIndex);
+        } else {
+          if (session.resumePoint !== null && !isValidResume(session)) {
+            show(t('copy.player.lessonUpdated', undefined, settings?.zhAssist));
+          }
+          setStepIndex(0);
         }
-        setStepIndex(0);
+        sessionStartRef.current = Date.parse(session.startedAt);
+        activeSinceRef.current = Date.now();
+        bootRef.current = true;
+      } catch (err) {
+        console.error('[player] 会话初始化失败', err);
+        show(t('copy.player.sessionError', undefined, settings?.zhAssist));
       }
-      sessionStartRef.current = Date.parse(session.startedAt);
-      bootRef.current = true;
     })();
     return () => {
       cancelled = true;
@@ -127,22 +138,40 @@ export function PlayerPage() {
     [sessionId, steps],
   );
 
+  const flushStudyTime = useCallback(async () => {
+    const sid = sessionIdRef.current;
+    const since = activeSinceRef.current;
+    activeSinceRef.current = null;
+    if (!sid || since === null) return;
+    try {
+      await addStudyTime(sid, Date.now() - since);
+    } catch (err) {
+      console.warn('[player] 学习时长写入失败', err);
+    }
+  }, []);
+
   useEffect(() => {
     const onVisibility = () => {
       if (document.visibilityState === 'hidden') {
         audioManager.onBackground();
         persistStep(stepIndex);
+        void flushStudyTime();
       } else {
+        activeSinceRef.current = Date.now();
         if (audioManager.onForeground()) setShowResumeCard(true);
       }
     };
+    const onPageHide = () => {
+      persistStep(stepIndex);
+      void flushStudyTime();
+    };
     document.addEventListener('visibilitychange', onVisibility);
-    window.addEventListener('pagehide', () => persistStep(stepIndex));
+    window.addEventListener('pagehide', onPageHide);
     return () => {
       document.removeEventListener('visibilitychange', onVisibility);
-      window.removeEventListener('pagehide', () => persistStep(stepIndex));
+      window.removeEventListener('pagehide', onPageHide);
     };
-  }, [stepIndex, persistStep]);
+  }, [stepIndex, persistStep, flushStudyTime]);
 
   /* ---------- 学习计时与休息提醒（7.6 规则 4，每次会话一次） ---------- */
   useEffect(() => {
@@ -159,9 +188,10 @@ export function PlayerPage() {
   /* ---------- 离开课程清理 ---------- */
   useEffect(
     () => () => {
+      void flushStudyTime();
       audioManager.stop();
     },
-    [],
+    [flushStudyTime],
   );
 
   if (!ready || !profile || !lesson) {
@@ -197,36 +227,52 @@ export function PlayerPage() {
     }
   };
 
-  /** 完成课程：满足 completionCriteria（Phase 3 起为 minActivitiesCompleted）→ 奖励（8.5.1）→ 完成页 */
+  /** 完成课程：满足 completionCriteria（minActivitiesCompleted）→ 奖励（8.5.1）→ 完成页 */
   const finish = async () => {
-    if (!sessionId) return;
-    const required = lesson.completionCriteria.minActivitiesCompleted;
-    if (completedActs.size < required) {
-      show(t('copy.player.finishGate', { n: required }, settings?.zhAssist));
-      return;
+    if (finishing) return;
+    setFinishing(true);
+    try {
+      const required = lesson.completionCriteria?.minActivitiesCompleted ?? 0;
+      if (completedActs.size < required) {
+        show(t('copy.player.finishGate', { n: required }, settings?.zhAssist));
+        return;
+      }
+      // 会话可能尚未初始化完成（慢设备/IndexedDB 异常恢复）：点击时兜底创建，避免静默无响应
+      const activeSessionId = sessionId ?? (await ensureSession(profile.id, lesson.lessonId)).id;
+      if (!sessionId) {
+        setSessionId(activeSessionId);
+        sessionIdRef.current = activeSessionId;
+      }
+      await flushStudyTime();
+      playSfx('complete');
+      await completeSession(activeSessionId);
+      const existing = await db.rewards.where('profileId').equals(profile.id).toArray();
+      const before = totalStars(existing);
+      const record = awardStar({ profileId: profile.id, reason: 'lesson_complete', objectId: lesson.lessonId, existing });
+      if (record) {
+        await db.rewards.add(record);
+      }
+      // 单元完成 +5⭐（8.5.1：该单元全部 lesson 完成，仅首次发放）
+      const unit = course.units.find((u) => u.id === lesson.unitId);
+      const completedLessons = await db.sessions
+        .where('profileId')
+        .equals(profile.id)
+        .and((s) => s.completed === true)
+        .toArray();
+      if (unit && unit.lessonIds.every((id) => completedLessons.some((s) => s.lessonId === id))) {
+        const updated = await db.rewards.where('profileId').equals(profile.id).toArray();
+        const unitRecord = awardStar({ profileId: profile.id, reason: 'unit_complete', objectId: unit.id, existing: updated });
+        if (unitRecord) await db.rewards.add(unitRecord);
+      }
+      const after = totalStars(await db.rewards.where('profileId').equals(profile.id).toArray());
+      navigate(`/lesson/${lesson.lessonId}/complete`, { state: { awarded: after - before } });
+    } catch (err) {
+      console.error('[player] 完成课程失败', err);
+      activeSinceRef.current = Date.now();
+      show(t('copy.player.finishError', undefined, settings?.zhAssist));
+    } finally {
+      setFinishing(false);
     }
-    playSfx('complete');
-    await completeSession(sessionId);
-    const existing = await db.rewards.where('profileId').equals(profile.id).toArray();
-    const before = totalStars(existing);
-    const record = awardStar({ profileId: profile.id, reason: 'lesson_complete', objectId: lesson.lessonId, existing });
-    if (record) {
-      await db.rewards.add(record);
-    }
-    // 单元完成 +5⭐（8.5.1：该单元全部 lesson 完成，仅首次发放）
-    const unit = course.units.find((u) => u.id === lesson.unitId);
-    const completedLessons = await db.sessions
-      .where('profileId')
-      .equals(profile.id)
-      .and((s) => s.completed === true)
-      .toArray();
-    if (unit && unit.lessonIds.every((id) => completedLessons.some((s) => s.lessonId === id))) {
-      const updated = await db.rewards.where('profileId').equals(profile.id).toArray();
-      const unitRecord = awardStar({ profileId: profile.id, reason: 'unit_complete', objectId: unit.id, existing: updated });
-      if (unitRecord) await db.rewards.add(unitRecord);
-    }
-    const after = totalStars(await db.rewards.where('profileId').equals(profile.id).toArray());
-    navigate(`/lesson/${lesson.lessonId}/complete`, { state: { awarded: after - before } });
   };
 
   const playWord = () => {
@@ -406,7 +452,7 @@ export function PlayerPage() {
         <div style={{ flex: 1 }} />
         {!isActivityStep &&
           (isReviewStep ? (
-            <Button onClick={() => void finish()}>{t('copy.player.finish', undefined, settings?.zhAssist)}</Button>
+            <Button onClick={() => void finish()} disabled={finishing}>{t('copy.player.finish', undefined, settings?.zhAssist)}</Button>
           ) : (
             <Button variant="blue" onClick={goNext}>
               {t('copy.player.next', undefined, settings?.zhAssist)}

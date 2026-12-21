@@ -1,7 +1,7 @@
 /**
  * S04 课程详情（UI 稿：目标 / 预计时长 / 活动路径预览 / 断点 / 亲子陪学卡）
  * - 断点：最近一次未完成会话（活动级，PRD 8.1.1）
- * - 开始按钮：Phase 2 课程播放器上线前给出真实提示（PRD 16.6 不做假按钮）
+ * - 开始按钮：无可用课程时给出明确提示，不做假按钮
  */
 import { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
