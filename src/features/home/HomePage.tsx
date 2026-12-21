@@ -205,7 +205,12 @@ export function HomePage() {
             <div className="tic">{zh ? '学习地图' : 'Map'}</div>
             <div className="ttl">{t('copy.home.mapTitle', undefined, settings?.zhAssist)}</div>
             <div className="sub">
-              {t('copy.home.mapSub', { level: 0, done: data.completedLessonIds.size, total: course.lessons.length }, settings?.zhAssist)}
+              {(() => {
+                const level = targetLesson?.level ?? 0;
+                const levelLessons = course.lessons.filter((l) => l.level === level);
+                const done = levelLessons.filter((l) => data.completedLessonIds.has(l.lessonId)).length;
+                return t('copy.home.mapSub', { level, done, total: levelLessons.length }, settings?.zhAssist);
+              })()}
             </div>
             <div className="big-ic">🗺️</div>
           </button>

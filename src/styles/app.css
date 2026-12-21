@@ -1592,6 +1592,10 @@ button {
   overflow: hidden;
   margin: 0 auto;
 }
+.pic-frame:has(> img) {
+  background: transparent;
+  border-color: transparent;
+}
 .pic-frame > span {
   line-height: 1;
   font-size: 64px;

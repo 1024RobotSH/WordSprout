@@ -8,16 +8,17 @@
 - **产品文档**：[docs/WordSprout-PRD-V2.0.md](docs/WordSprout-PRD-V2.0.md)（V2.3 基线）
 - **UI 设计稿**：[docs/WordSprout-UI-Kit.html](docs/WordSprout-UI-Kit.html)（V2.2，50 界面 + 设计令牌，浏览器打开可交互浏览）
 
-### 最近更新（2026-12-21 · Phase 6.7 全量内容达成）
+### 最近更新（2026-12-21 · Phase 8 全量内容达成）
 
 - **PRD 全量规模达成**：35 单元 / 88 课 / **545 词** / 659 知识点；L3 12 单元、L4 12 课、L5 8 篇原创故事
 - **批次内容流水线**：`scripts/build-content-batches.mjs`（候选 CSV → 批次 JSON，自动补全释义/分类/Emoji）+ `scripts/apply-content-batch.mjs`（幂等导入、`--review` 审核标记）+ 5 个批次文件（`content-batches/`）
 - **资产全量生产**：已审核资产 **1708 条**（图片 564 张 = 545 词图 + 19 场景图；音频 1144 条 = 572 条内容 × en-US/en-GB），全部 Piper m4a / Twemoji PNG；`generate-audio.mjs` 支持异步并发（`AUDIO_CONCURRENCY`）
 - **L3–L5 补齐**：L3 新增 5 个二合字母拓展单元（15 个新词 + 5 个 checkpoint）；L4 每个 Magic E 单元补至 3 课并融入长元音组合词；L5 新增 4 篇原创故事（S06–S09 共 8 张场景图，G15 绘本 + G14/G22）
 - **说明**：新增 436 词均已审核；旧 65 词与旧 55 课仍待人工审核；`vocabulary.complete` 保持 `false`（545 ≥ 534）
-- 详见下方 Phase 6.6/6.7 记录与 `docs/dev-log.md`
+- **Phase 8 后优化**：图片清单预建 Map、首页地图卡按当前 Level 统计、复习兜底与完成页空状态文案/返回按钮修正、词图容器去双层背景、新增 `content:batch` 命令；新增 `tests/setup.ts` 消除 canvas 警告与 `contentIntegrity.test.ts` 内容一致性测试（共 189 例）
+- 详见下方 Phase 7/8 记录与 `docs/dev-log.md`
 
-### Phase 6.6 更新摘要（2026-12-21）
+### Phase 7 更新摘要（2026-12-21）
 
 - **补齐 6 个缺失题型**：G13 找不同、G14 故事排序、G15 绘本互动阅读、G18 单词寻宝进阶、G21 单词接龙、G22 情景角色扮演；**已接入现有课程**（L0-1-2 / L1-3-7 / L2-1-3 / L2-3-2 / L3-1-1）
 - **首批正式素材**：65 张词卡 PNG（Twemoji CC-BY 4.0，已审核上线，界面优先显示词图）；132 条单词/句子正式音频（Piper 本地合成 m4a，en-US + en-GB 双口音，已审核）；52 条字母音待真人录制
@@ -26,7 +27,7 @@
 - **规则与体验修复**：完成课程即解锁下一单元/Level、未上线 Level 显示「敬请期待」、活动切换状态重置、矮视口内容裁切与滚动兜底、家长中心与复习中心返回按钮
 - **P0 补齐**：52 条字母音由 Piper 音素输入（`[[IPA]]`）生成并审核为 m4a；新增 `scripts/generate-scenes.mjs`（Twemoji + SVG 拼装），已生成 3 张 sh 故事页场景图并接入 G15
 - **P1 功能上线**：单词宝箱/检索（`/box`，含未解锁态与我的词）、星星与徽章奖励页（`/rewards`，6 枚徽章持久化）、家长手动开放单元/Level（`/parent/unlock`）、家长自定义词（`/parent/custom-words`）；设置项：字幕/减少动画/奖励动画已生效，每日提醒/更长回应时间/重试文字标签已隐藏
-- 详见下方 Phase 6.6 章节
+- 详见下方 Phase 7 章节
 
 ## 目标设备与运行环境（首发基线）
 
@@ -48,7 +49,7 @@
 | 路由 | React Router（HashRouter：GitHub Pages 无服务端重写，深链刷新不 404，PRD 10.12） |
 | 本地数据库 | IndexedDB（Dexie，`src/services/storage/db.ts`，`version(n).upgrade()` 管理迁移） |
 | 字体 | Nunito + Andika（SIL OFL），woff2 自托管于 `src/assets/fonts/`（由 UI 稿提取：`npm run extract:fonts`），不引用在线字体 |
-| 测试 | Vitest（纯函数单测 + 组件测试：掌握判定 / 复习调度 / 解锁 / 家长算术题 / 内容校验 / 今日计划 / 设置 / 音频状态机 / 活动宿主，共 179 例） |
+| 测试 | Vitest（纯函数单测 + 组件测试：掌握判定 / 复习调度 / 解锁 / 家长算术题 / 内容校验 / 今日计划 / 设置 / 音频状态机 / 活动宿主，共 189 例） |
 | 内容校验 | Ajv + JSON Schema + 语义校验脚本（PRD 12.8 门禁） |
 | 部署 | GitHub Actions → GitHub Pages（OIDC，无 Secrets，PR 只检查不部署） |
 
@@ -253,7 +254,7 @@ lint:decodable 门禁（6 例单测，已入 CI）+ G01 组件测试 3 例（jsd
 - 词库 65 词、知识点 155 条、音频脚本 184 行；55 课全部 lint:decodable 合规；
   161 例测试（8 个新类型各有主流程用例）
 
-### Phase 6.6 题型补齐与素材管线 —— ✅ 代码与首批素材完成（2026-12-21，真机验收待执行）
+### Phase 7 题型补齐与素材管线 —— ✅ 代码与首批素材完成（2026-12-21，真机验收待执行）
 
 - **补齐 6 个缺失题型**（`ActivityRenderer` 注册 + 各 1 条主流程测试，共 21 例活动宿主测试）：
   - G13 找不同 `SpotDifference`：双面板 Emoji 场景，点右图差异项，找齐确认

@@ -101,7 +101,7 @@ export function ReviewPage() {
     return (
       <div className="screen">
         <div className="content center-col">
-          <p style={{ fontSize: 20, marginBottom: 20 }}>🔧 {t('copy.common.comingSoon', { name: item.knowledgePointId }, settings?.zhAssist)}</p>
+          <p style={{ fontSize: 20, marginBottom: 20 }}>🔧 {t('copy.review.fallback', undefined, settings?.zhAssist)}</p>
           <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
             <Button size="sm" onClick={() => void onItemComplete()}>{t('copy.review.nextItem', undefined, settings?.zhAssist)}</Button>
             <Button variant="ghost" size="sm" onClick={() => navigate('/home')}>

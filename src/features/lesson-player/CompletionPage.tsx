@@ -51,6 +51,11 @@ export function CompletionPage() {
           <div className="card empty-state">
             <b>🔍</b>
             没有找到这节课
+            <div style={{ marginTop: 16 }}>
+              <Button size="sm" onClick={() => navigate('/home')}>
+                返回首页
+              </Button>
+            </div>
           </div>
         </div>
       </div>

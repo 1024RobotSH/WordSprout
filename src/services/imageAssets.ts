@@ -10,11 +10,15 @@ interface ImageRow {
   status: 'draft' | 'pending' | 'approved' | 'deprecated';
 }
 
-const IMAGES = (imageManifestJson as unknown as { images: ImageRow[] }).images;
+const APPROVED_IMAGES = new Map(
+  (imageManifestJson as unknown as { images: ImageRow[] }).images
+    .filter((i) => i.status === 'approved')
+    .map((i) => [i.imageId, i] as const),
+);
 
 export function resolveImageSrc(imageId: string | null | undefined): string | null {
   if (!imageId) return null;
-  const row = IMAGES.find((i) => i.imageId === imageId && i.status === 'approved');
+  const row = APPROVED_IMAGES.get(imageId);
   if (!row) return null;
   return `${import.meta.env.BASE_URL}images/${row.file}`;
 }
