@@ -59,6 +59,14 @@ export function LessonDetailPage() {
   const heroEmoji = words[0]?.emoji ?? '📖';
   const heroImage = words[0]?.image;
   const resumeIndex = resume?.resumePoint?.activityIndex ?? -1;
+  const coveredWordIds = new Set(
+    lesson.learningObjectives
+      .filter((kp) => kp.startsWith('kp:word.'))
+      .map((kp) => kp.slice('kp:word.'.length)),
+  );
+  const extraWords = words
+    .filter((w) => !coveredWordIds.has(w.id))
+    .slice(0, Math.max(0, 3 - lesson.learningObjectives.length));
 
   const start = () => {
     navigate(`/lesson/${lesson.lessonId}/play`);
@@ -71,14 +79,12 @@ export function LessonDetailPage() {
         <div className="scroll">
           <div className="detail-hero">
             <PicFrame emoji={heroEmoji} imageId={heroImage} className="inline" />
-            <div>
-              <Chip color="blue">
-                Level {level} · Unit {unit.order}
-              </Chip>
-              <h2 style={{ marginTop: 12 }}>{lesson.title}</h2>
-              <div style={{ fontSize: 19, color: 'var(--ink-500)', fontWeight: 600, marginTop: 8 }}>
-                {t('copy.detail.minutes', { m: lesson.estimatedMinutes }, settings?.zhAssist)}
-              </div>
+            <Chip color="blue" className="dh-chip">
+              Level {level} · Unit {unit.order}
+            </Chip>
+            <h2>{lesson.title}</h2>
+            <div className="dh-meta">
+              {t('copy.detail.minutes', { m: lesson.estimatedMinutes }, settings?.zhAssist)}
             </div>
           </div>
 
@@ -92,10 +98,10 @@ export function LessonDetailPage() {
                 <div className="o-t">{getKnowledgePointTitle(kp)}</div>
               </div>
             ))}
-            {words.slice(0, 3 - lesson.learningObjectives.length).map((w) => (
+            {extraWords.map((w) => (
               <div className="obj" key={w.id}>
-                <div className="o-ic">{w.emoji ?? '🔤'}</div>
-                <div className="o-t">{w.word}</div>
+                <div className="o-ic">{objectiveEmoji(`kp:word.${w.id}`)}</div>
+                <div className="o-t">{getKnowledgePointTitle(`kp:word.${w.id}`)}</div>
               </div>
             ))}
           </div>

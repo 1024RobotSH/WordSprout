@@ -757,30 +757,44 @@ button {
 .map-hero {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
   background: linear-gradient(140deg, #eaf7ef 0%, #fff4d8 100%);
   border: 2px solid #d9ede0;
-  border-radius: 22px;
-  padding: 12px 20px;
-  margin-bottom: 16px;
+  border-radius: 18px;
+  padding: 8px 16px;
+  margin-bottom: 12px;
   box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+.map-hero > div {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
 }
 .map-hero b {
-  display: block;
-  font-size: 20px;
+  display: inline;
+  flex: 0 0 auto;
+  font-size: 19px;
   font-weight: 800;
   color: var(--ink-900);
   line-height: 1.3;
+  white-space: nowrap;
 }
 .map-hero span {
-  display: block;
-  font-size: 18px;
+  display: inline;
+  font-size: 16px;
   font-weight: 700;
   color: var(--ink-700);
-  margin-top: 2px;
+  margin-top: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .map-hero .mh-emo {
-  font-size: 40px;
+  font-size: 28px;
   line-height: 1;
   margin-left: auto;
   filter: drop-shadow(0 4px 5px rgba(23, 58, 43, 0.12));
@@ -789,23 +803,80 @@ button {
 /* ================= 课程详情 S04 ================= */
 .detail-hero {
   background: linear-gradient(140deg, var(--blue-100), var(--green-100));
-  border-radius: var(--r-card);
-  padding: 30px;
+  border-radius: 18px;
+  padding: 10px 16px;
   display: flex;
-  gap: 28px;
+  gap: 12px;
   align-items: center;
+  overflow: hidden;
 }
-.detail-hero .em {
-  font-size: 120px;
+.detail-hero .pic-frame.inline {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+}
+.detail-hero .pic-frame.inline > span {
+  font-size: 30px;
+}
+.detail-hero .dh-chip {
+  flex: 0 0 auto;
+  padding: 5px 11px;
+  font-size: 14px;
+  line-height: 1.2;
 }
 .detail-hero h2 {
-  font-size: 34px;
-  margin: 0 0 8px;
+  flex: 1;
+  min-width: 0;
+  font-size: 24px;
+  margin: 0;
   line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.detail-hero .dh-meta {
+  flex: 0 0 auto;
+  font-size: 16px;
+  color: var(--ink-500);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* 奖励页顶部统计：单行紧凑摘要 */
+.rewards-summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  text-align: left;
+}
+.rewards-summary .rs-star {
+  flex: 0 0 auto;
+  font-size: 30px;
+  line-height: 1;
+}
+.rewards-summary .rs-main {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  flex: 1;
+  min-width: 0;
+}
+.rewards-summary .rs-main b {
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--orange-700, #C77A1A);
+  white-space: nowrap;
+}
+.rewards-summary .evi {
+  margin: 0;
+  font-size: 15px;
+  white-space: nowrap;
 }
 .obj-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 16px;
   margin: 20px 0;
 }
@@ -2182,20 +2253,30 @@ button {
 .parent-sum {
   background: var(--grad-card);
   border-radius: var(--r-panel);
-  padding: 18px 22px;
+  padding: 10px 16px;
   box-shadow: var(--shadow-sm);
-  margin-bottom: 16px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 .parent-sum .ps-hi {
-  font-size: 21px;
+  font-size: 18px;
   font-weight: 800;
+  white-space: nowrap;
 }
 .parent-sum .ps-note {
-  font-size: 18px;
+  font-size: 15px;
   color: var(--ink-500);
   font-weight: 600;
-  margin-top: 4px;
-  line-height: 1.5;
+  margin-top: 0;
+  line-height: 1.4;
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .parent-grid {
   display: grid;

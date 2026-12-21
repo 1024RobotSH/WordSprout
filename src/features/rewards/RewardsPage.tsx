@@ -110,17 +110,19 @@ export function RewardsPage() {
       <AppBar title="星星与徽章" />
       <div className="content">
         <div className="scroll" style={{ paddingBottom: 24 }}>
-          <div className="card" style={{ textAlign: 'center', padding: 18 }}>
-            <div style={{ fontSize: 46 }}>⭐</div>
-            <div style={{ fontSize: 32, fontWeight: 900, color: 'var(--orange-700, #C77A1A)' }}>{stars} 颗星</div>
-            <div className="evi">
-              已获得 {stats ? BADGES.filter((b) => b.earned(stats)).length : 0} / {BADGES.length} 枚徽章
+          <div className="card rewards-summary">
+            <div className="rs-star">⭐</div>
+            <div className="rs-main">
+              <b>{stars} 颗星</b>
+              <span className="evi">
+                已获得 {stats ? BADGES.filter((b) => b.earned(stats)).length : 0} / {BADGES.length} 枚徽章
+              </span>
+              {stats && (
+                <span className="evi">
+                  完成课程 {stats.completedLessons} · 连续学习 {stats.streakDays} 天 · 掌握单词 {stats.masteredWords}
+                </span>
+              )}
             </div>
-            {stats && (
-              <div className="evi" style={{ marginTop: 6 }}>
-                完成课程 {stats.completedLessons} · 连续学习 {stats.streakDays} 天 · 掌握单词 {stats.masteredWords}
-              </div>
-            )}
           </div>
           <div className="opt-grid c2" style={{ gap: 12, marginTop: 14 }}>
             {BADGES.map((b) => {

@@ -118,7 +118,7 @@ export function MapPage() {
           {view.kind === 'levels' && (
             <>
               <div className="map-hero">
-                <SproutBuddy size={56} className="bob" />
+                <SproutBuddy size={42} className="bob" />
                 <div>
                   <b>{t('copy.map.heroTitle', undefined, settings?.zhAssist)}</b>
                   <span>
@@ -176,7 +176,7 @@ export function MapPage() {
           {view.kind === 'units' && (
             <>
               <div className="map-hero">
-                <span aria-hidden="true" style={{ fontSize: 40 }}>🌱</span>
+                <span aria-hidden="true" style={{ fontSize: 30 }}>🌱</span>
                 <div>
                   <b>{viewLevel ? localizedTitle(viewLevel, zh) : ''}</b>
                   <span>{zh === 'off' ? '' : (viewLevel?.description ?? '')}</span>

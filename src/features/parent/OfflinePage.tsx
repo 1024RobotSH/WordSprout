@@ -109,19 +109,20 @@ export function OfflinePage() {
             style={{
               display: 'flex',
               alignItems: 'center',
-              gap: 16,
-              marginBottom: 14,
+              gap: 12,
+              padding: '10px 16px',
+              marginBottom: 12,
               background: 'var(--green-050)',
               boxShadow: 'none',
               border: '2px solid #CDE7D9',
             }}
           >
-            <div style={{ fontSize: 40 }}>✅</div>
-            <div>
-              <div style={{ fontSize: 22, fontWeight: 800, color: 'var(--green-700)' }}>
+            <div style={{ fontSize: 28, lineHeight: 1 }}>✅</div>
+            <div style={{ display: 'flex', alignItems: 'baseline', gap: 10, flexWrap: 'wrap', minWidth: 0 }}>
+              <div style={{ fontSize: 20, fontWeight: 800, color: 'var(--green-700)' }}>
                 {t('copy.offline.okBanner', undefined, settings?.zhAssist)}
               </div>
-              <div className="evi" style={{ marginTop: 2 }}>
+              <div className="evi" style={{ marginTop: 0 }}>
                 {t('copy.offline.okBannerD', { version: course.version }, settings?.zhAssist)}
               </div>
             </div>

@@ -13,10 +13,13 @@ interface Curriculum {
     level: number;
     unitId: string;
     vocabulary: string[];
+    learningObjectives: string[];
     completionCriteria?: { minActivitiesCompleted: number; allowRetry: boolean };
     activities: {
       type: string;
       knowledgePointIds: string[];
+      options?: string[];
+      answer?: string;
       config?: {
         storyAudio?: string;
         story?: { emoji?: string; text?: string }[];
@@ -26,7 +29,7 @@ interface Curriculum {
     }[];
   }[];
 }
-interface Vocab { words: { id: string; word: string; reviewed: boolean; category: string; image: string; audio: string }[] }
+interface Vocab { words: { id: string; word: string; emoji: string; reviewed: boolean; category: string; image: string; audio: string }[] }
 interface Kps { points: { id: string }[] }
 
 const curriculum = read<Curriculum>('curriculum.json');
@@ -41,6 +44,43 @@ describe('全量内容一致性', () => {
     expect(curriculum.units.filter((u) => u.level === 3).length).toBe(12);
     expect(curriculum.lessons.filter((l) => l.level === 4).length).toBeGreaterThanOrEqual(12);
     expect(curriculum.lessons.filter((l) => l.level === 5).length).toBeGreaterThanOrEqual(8);
+  });
+
+  it('全部 545 个单词的 emoji 全局唯一', () => {
+    const byEmoji = new Map<string, string[]>();
+    for (const word of vocab.words) {
+      const ids = byEmoji.get(word.emoji) ?? [];
+      ids.push(word.id);
+      byEmoji.set(word.emoji, ids);
+    }
+    const dups = [...byEmoji.entries()].filter(([, ids]) => ids.length > 1);
+    expect(dups, `重复 emoji：${dups.map(([e, ids]) => `${e}=${ids.join('/')}`).join('; ')}`).toEqual([]);
+    expect(byEmoji.size).toBe(vocab.words.length);
+  });
+
+  it('课程词汇与学习目标无重复，且目标中的单词都属于本课词汇', () => {
+    for (const lesson of curriculum.lessons) {
+      expect(new Set(lesson.vocabulary).size, `${lesson.lessonId} 词汇重复`).toBe(lesson.vocabulary.length);
+      expect(new Set(lesson.learningObjectives).size, `${lesson.lessonId} 学习目标重复`).toBe(lesson.learningObjectives.length);
+      for (const kp of lesson.learningObjectives) {
+        if (kp.startsWith('kp:word.')) {
+          const wordId = kp.slice('kp:word.'.length);
+          expect(lesson.vocabulary, `${lesson.lessonId} 目标词 ${wordId} 不在本课词汇中`).toContain(wordId);
+        }
+      }
+    }
+  });
+
+  it('活动选项不重复且答案包含在选项中', () => {
+    for (const lesson of curriculum.lessons) {
+      for (const activity of lesson.activities) {
+        if (!activity.options) continue;
+        expect(new Set(activity.options).size, `${lesson.lessonId} 活动选项重复`).toBe(activity.options.length);
+        if (activity.answer !== undefined) {
+          expect(activity.options, `${lesson.lessonId} 答案不在选项中`).toContain(activity.answer);
+        }
+      }
+    }
   });
 
   it('全部词库词汇都进入课程活动，且完成课程要求完成本课全部活动', () => {
