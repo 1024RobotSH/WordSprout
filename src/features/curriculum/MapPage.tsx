@@ -10,6 +10,7 @@ import { Button, Modal } from '@/components/ui';
 import { SproutBuddy } from '@/components/SproutBuddy';
 import { TabBar } from '@/components/TabBar';
 import { t } from '@/services/copy';
+import { useToast } from '@/components/Toast';
 import { course, getLessonsOfUnit, getUnitsOfLevel } from '@/services/courseData';
 import {
   findNextLesson,
@@ -23,6 +24,7 @@ import { db } from '@/services/storage/db';
 import type { LearningSession } from '@/data/entities';
 
 type View = { kind: 'levels' } | { kind: 'units'; level: number } | { kind: 'lessons'; unitId: string };
+type LockTarget = { kind: 'level'; level: number } | { kind: 'unit'; unitId: string };
 
 const unitEmoji: Record<number, string> = {
   1: '👋', 2: '🪑', 3: '🎨', 4: '🔢', 5: '🐾', 6: '👨‍👩‍👧', 7: '🖐️', 8: '🍎',
@@ -30,11 +32,12 @@ const unitEmoji: Record<number, string> = {
 
 export function MapPage() {
   const navigate = useNavigate();
+  const { show } = useToast();
   const { profile, settings, ready } = useApp();
   const [completedLessonIds, setCompletedLessonIds] = useState<Set<string>>(new Set());
   const [masteryStates, setMasteryStates] = useState<CheckpointMastery[]>([]);
   const [view, setView] = useState<View>({ kind: 'levels' });
-  const [lockModalLevel, setLockModalLevel] = useState<number | null>(null);
+  const [lockTarget, setLockTarget] = useState<LockTarget | null>(null);
 
   useEffect(() => {
     if (!ready || !profile) return;
@@ -120,10 +123,18 @@ export function MapPage() {
                   <button
                     key={level.id}
                     className="level-row"
-                    onClick={() => (status === 'locked' ? setLockModalLevel(level.level) : setView({ kind: 'units', level: level.level }))}
+                    onClick={() => {
+                      if (status === 'locked') {
+                        setLockTarget({ kind: 'level', level: level.level });
+                      } else if (status === 'coming') {
+                        show(t('copy.common.comingSoon', { name: level.titleZh }, settings?.zhAssist));
+                      } else {
+                        setView({ kind: 'units', level: level.level });
+                      }
+                    }}
                   >
                     <div className={`level-node ${status}`}>
-                      {status === 'done' ? '✓' : status === 'locked' ? '🔒' : level.emoji}
+                      {status === 'done' ? '✓' : status === 'locked' ? '🔒' : status === 'coming' ? '⏳' : level.emoji}
                     </div>
                     <div className="level-info">
                       <div className="lt">{level.titleZh} · {level.title}</div>
@@ -142,7 +153,9 @@ export function MapPage() {
                         ? t('copy.map.done', undefined, settings?.zhAssist)
                         : status === 'current'
                           ? t('copy.map.continue', undefined, settings?.zhAssist)
-                          : t('copy.map.locked', undefined, settings?.zhAssist)}
+                          : status === 'coming'
+                            ? t('copy.map.coming', undefined, settings?.zhAssist)
+                            : t('copy.map.locked', undefined, settings?.zhAssist)}
                     </span>
                   </button>
                 );
@@ -166,7 +179,7 @@ export function MapPage() {
                   <button
                     key={unit.id}
                     className="level-row"
-                    onClick={() => (status === 'locked' ? setLockModalLevel(view.level) : setView({ kind: 'lessons', unitId: unit.id }))}
+                    onClick={() => (status === 'locked' ? setLockTarget({ kind: 'unit', unitId: unit.id }) : setView({ kind: 'lessons', unitId: unit.id }))}
                   >
                     <div className={`level-node ${status === 'done' ? 'done' : status === 'locked' ? 'lock' : status === 'current' ? 'now' : ''}`}>
                       {status === 'done' ? '✓' : status === 'locked' ? '🔒' : unitEmoji[unit.order] ?? '📚'}
@@ -220,13 +233,29 @@ export function MapPage() {
 
       <TabBar active="map" />
 
-      {lockModalLevel !== null && (
-        <Modal onClose={() => setLockModalLevel(null)} ariaLabel="先修锁定说明">
+      {lockTarget !== null && (() => {
+        const lockBody = (() => {
+          if (lockTarget.kind === 'level') {
+            return t(
+              'copy.lock.body',
+              { level: `Level ${lockTarget.level}`, prev: `Level ${lockTarget.level - 1}` },
+              settings?.zhAssist,
+            );
+          }
+          const unit = course.units.find((u) => u.id === lockTarget.unitId);
+          const levelUnits = unit ? getUnitsOfLevel(unit.level) : [];
+          const prevUnit = unit ? levelUnits.find((u) => u.order === unit.order - 1) : undefined;
+          return t(
+            'copy.lock.unitBody',
+            { unit: unit?.titleZh ?? '', prev: prevUnit?.titleZh ?? '' },
+            settings?.zhAssist,
+          );
+        })();
+        return (
+        <Modal onClose={() => setLockTarget(null)} ariaLabel="先修锁定说明">
           <div className="m-em" style={{ marginBottom: -4 }}>🌱</div>
           <h3 style={{ textAlign: 'left' }}>{t('copy.lock.title', undefined, settings?.zhAssist)}</h3>
-          <p style={{ marginBottom: 12, textAlign: 'left' }}>
-            {t('copy.lock.body', { level: `Level ${lockModalLevel}`, prev: `Level ${lockModalLevel - 1}`, pct: '80' }, settings?.zhAssist)}
-          </p>
+          <p style={{ marginBottom: 12, textAlign: 'left' }}>{lockBody}</p>
           <div
             style={{
               background: 'var(--green-050)',
@@ -245,15 +274,18 @@ export function MapPage() {
             {t('copy.lock.note2', undefined, settings?.zhAssist)}
           </div>
           <div className="row" style={{ justifyContent: 'flex-end' }}>
-            <Button variant="ghost" size="sm" onClick={() => setLockModalLevel(null)}>
+            <Button variant="ghost" size="sm" onClick={() => setLockTarget(null)}>
               {t('copy.lock.gotIt', undefined, settings?.zhAssist)}
             </Button>
-            <Button size="sm" onClick={() => { setLockModalLevel(null); navigate(`/lesson/${nextLesson?.lessonId ?? ''}`); }}>
-              {t('copy.lock.goCurrent', undefined, settings?.zhAssist)}
-            </Button>
+            {nextLesson && (
+              <Button size="sm" onClick={() => { setLockTarget(null); navigate(`/lesson/${nextLesson.lessonId}`); }}>
+                {t('copy.lock.goCurrent', undefined, settings?.zhAssist)}
+              </Button>
+            )}
           </div>
         </Modal>
-      )}
+        );
+      })()}
     </div>
   );
 }

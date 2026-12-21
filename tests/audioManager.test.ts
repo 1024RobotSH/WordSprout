@@ -51,7 +51,7 @@ describe('AudioManager 状态机', () => {
   it('播放：loading → playing，元素 src/音量/倍速已设置', async () => {
     await mgr.play('word_hello', 'en-US');
     expect(mgr.state).toBe('playing');
-    expect(instances[0].src).toContain('word_word_hello_en-US_v1.wav');
+    expect(instances[0].src).toContain('word_word_hello_en-US_v1.m4a');
     expect(instances[0].volume).toBe(0.8);
     expect(instances[0].playbackRate).toBe(1);
   });
@@ -84,7 +84,7 @@ describe('AudioManager 状态机', () => {
     await mgr.play('word_bye', 'en-US');
     expect(instances.length).toBe(2);
     expect(first.pauseCalls).toBeGreaterThanOrEqual(1);
-    expect(instances[1].src).toContain('word_word_bye_en-US_v1.wav');
+    expect(instances[1].src).toContain('word_word_bye_en-US_v1.m4a');
     expect(instances[1].currentTime).toBe(0);
   });
 

@@ -22,7 +22,7 @@ export function LookSpeak({ activity, api, target }: ActivityComponentProps) {
       <div className="prompt">{t('copy.activity.g10Prompt', undefined, zh)}</div>
       <div className="prompt-sub">{t('copy.activity.g10Sub', undefined, zh)}</div>
       <div style={{ display: 'flex', justifyContent: 'center', margin: '4px 0 8px' }}>
-        <PicFrame emoji={vocab?.emoji ?? target.emoji ?? '🖼️'} className="hero" />
+        <PicFrame emoji={vocab?.emoji ?? target.emoji ?? '🖼️'} imageId={vocab?.image ?? target.imageId} className="hero" />
       </div>
       {vocab && <div className="o-lbl letter" style={{ textAlign: 'center', fontSize: 30, marginBottom: 8 }}>{vocab.word}</div>}
       <div style={{ display: 'flex', gap: 14, justifyContent: 'center', marginBottom: 18, flexWrap: 'wrap' }}>

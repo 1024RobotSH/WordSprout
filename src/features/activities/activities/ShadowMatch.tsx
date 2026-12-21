@@ -82,7 +82,7 @@ export function ShadowMatch({ activity, api }: ActivityComponentProps) {
                 }}
                 onClick={() => tapImage(p.image)}
               >
-                <PicFrame emoji={vocab?.emoji ?? '🖼️'} className="picker" />
+                <PicFrame emoji={vocab?.emoji ?? '🖼️'} imageId={vocab?.image} className="picker" />
               </button>
             );
           })}

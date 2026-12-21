@@ -6,11 +6,13 @@ import { describe, expect, it } from 'vitest';
 import { allAudioIds, findAudioScript, resolveAudioSrc, resolveAudioUrls } from '@/services/audio/audioPaths';
 
 describe('findAudioScript / resolveAudioSrc', () => {
-  it('按 (audioId, accent) 解析为 12.5 命名路径（draft 占位 → wav）', () => {
+  it('按 (audioId, accent) 解析为 12.5 命名路径（approved 正式 → m4a，draft 占位 → wav）', () => {
     expect(findAudioScript('word_hello', 'en-US')?.text).toBe('hello');
     expect(findAudioScript('word_hello', 'en-GB')?.text).toBe('hello');
-    expect(resolveAudioSrc('word_hello', 'en-US')).toContain('/audio/word_word_hello_en-US_v1.wav');
-    expect(resolveAudioSrc('word_hello', 'en-GB')).toContain('/audio/word_word_hello_en-GB_v1.wav');
+    expect(resolveAudioSrc('word_hello', 'en-US')).toContain('/audio/word_word_hello_en-US_v1.m4a');
+    expect(resolveAudioSrc('word_hello', 'en-GB')).toContain('/audio/word_word_hello_en-GB_v1.m4a');
+    // 字母音（phoneme）仍为 draft 占位 wav，待真人录制后转 m4a
+    expect(resolveAudioSrc('letter_a', 'en-US')).toContain('/audio/phoneme_letter_a_en-US_v1.wav');
   });
 
   it('双口音互不混淆：en-US 不解析到 en-GB 文件', () => {

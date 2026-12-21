@@ -8,6 +8,7 @@ import { Button } from '@/components/ui';
 import { t } from '@/services/copy';
 import { useApp } from '@/services/storage/AppContext';
 import { useNavigate } from 'react-router-dom';
+import { ASSET_CREDITS } from '@/data/credits';
 
 const FAQS = [
   { q: 'copy.help.faq1Q', a: 'copy.help.faq1A' },
@@ -44,6 +45,20 @@ export function HelpPage() {
             <div style={{ fontSize: 30 }}>💡</div>
             <div style={{ fontSize: 19, fontWeight: 800, color: 'var(--ink-900)' }}>{t('copy.help.guideReplay', undefined, zh)}</div>
           </button>
+
+          <div className="card" style={{ marginTop: 14, padding: '14px 18px', textAlign: 'left', boxShadow: 'none' }}>
+            <div style={{ fontSize: 19, fontWeight: 800, color: 'var(--ink-900)', marginBottom: 6 }}>
+              📜 {t('copy.help.creditsTitle', undefined, zh)}
+            </div>
+            <div style={{ fontSize: 16, fontWeight: 600, color: 'var(--ink-500)', lineHeight: 1.6, marginBottom: 8 }}>
+              {t('copy.help.creditsIntro', undefined, zh)}
+            </div>
+            {ASSET_CREDITS.map((c) => (
+              <div key={c.name} style={{ fontSize: 15, fontWeight: 600, color: 'var(--ink-500)', lineHeight: 1.7 }}>
+                <b style={{ color: 'var(--ink-900)' }}>{c.name}</b> · {c.license} · {c.usage}
+              </div>
+            ))}
+          </div>
 
           <div className="card" style={{ marginTop: 14, padding: '14px 18px', textAlign: 'left', background: 'var(--green-050)', boxShadow: 'none' }}>
             <div style={{ fontSize: 19, fontWeight: 800, color: 'var(--green-700)', marginBottom: 6 }}>🌱 {t('copy.help.about', undefined, zh)}</div>

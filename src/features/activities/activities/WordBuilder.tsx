@@ -61,7 +61,7 @@ export function WordBuilder({ activity, api, target }: ActivityComponentProps) {
       <div className="prompt">{t('copy.activity.g07Prompt', { word: targetWord }, zh)}</div>
       <div className="prompt-sub">{t('copy.activity.g07Sub', undefined, zh)}</div>
       <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 8 }}>
-        <PicFrame emoji={vocab?.emoji ?? target.emoji ?? '🔤'} className="inline" />
+        <PicFrame emoji={vocab?.emoji ?? target.emoji ?? '🔤'} imageId={vocab?.image ?? target.imageId} className="inline" />
       </div>
       <div className="word-slots">
         {graphemes.map((_, i) => (

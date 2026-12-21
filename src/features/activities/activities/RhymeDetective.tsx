@@ -32,7 +32,7 @@ export function RhymeDetective({ activity, api }: ActivityComponentProps) {
               onClick={() => api.choose(imageId)}
               disabled={api.phase !== 'answering' && api.phase !== 'hint2'}
             >
-              <PicFrame emoji={vocab?.emoji ?? '🖼️'} className="picker" />
+              <PicFrame emoji={vocab?.emoji ?? '🖼️'} imageId={vocab?.image ?? imageId} className="picker" />
               <div className="o-lbl">{vocab?.word ?? ''}</div>
             </button>
           );

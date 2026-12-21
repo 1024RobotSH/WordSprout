@@ -63,7 +63,7 @@ export function SoundBoxes({ activity, api, target }: ActivityComponentProps) {
       <div className="prompt">{t('copy.activity.g08Prompt', { word: targetWord }, zh)}</div>
       <div className="prompt-sub">{t('copy.activity.g08Sub', undefined, zh)}</div>
       <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 6 }}>
-        <PicFrame emoji={vocab?.emoji ?? target.emoji ?? '🔤'} className="inline" />
+        <PicFrame emoji={vocab?.emoji ?? target.emoji ?? '🔤'} imageId={vocab?.image ?? target.imageId} className="inline" />
       </div>
       <div style={{ textAlign: 'center', marginBottom: 14 }}>
         <Button size="sm" onClick={api.playPrompt} disabled={api.phase !== 'answering' && api.phase !== 'retry' && api.phase !== 'hint2'}>

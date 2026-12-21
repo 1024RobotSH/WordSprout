@@ -57,6 +57,7 @@ export function LessonDetailPage() {
   }
 
   const heroEmoji = words[0]?.emoji ?? '📖';
+  const heroImage = words[0]?.image;
   const resumeIndex = resume?.resumePoint?.activityIndex ?? -1;
 
   const start = () => {
@@ -69,7 +70,7 @@ export function LessonDetailPage() {
       <div className="content">
         <div className="scroll">
           <div className="detail-hero">
-            <PicFrame emoji={heroEmoji} className="inline" />
+            <PicFrame emoji={heroEmoji} imageId={heroImage} className="inline" />
             <div>
               <Chip color="blue">
                 Level {level} · Unit {unit.order}

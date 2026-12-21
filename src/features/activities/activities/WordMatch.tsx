@@ -62,7 +62,7 @@ export function WordMatch({ activity, api }: ActivityComponentProps) {
                 style={{ padding: 10, borderWidth: 4 }}
                 onClick={() => tapImage(p.image)}
               >
-                <PicFrame emoji={vocab?.emoji ?? '🖼️'} className="picker" />
+                <PicFrame emoji={vocab?.emoji ?? '🖼️'} imageId={vocab?.image} className="picker" />
               </button>
             );
           })}

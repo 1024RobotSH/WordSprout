@@ -184,7 +184,7 @@ export function ActivityHost({
   };
 
   return (
-    <div className="content" style={{ display: 'flex', flexDirection: 'column' }}>
+    <div className="content activity-content" style={{ display: 'flex', flexDirection: 'column' }}>
       <div className="act-head">
         <div className="tag" style={{ background: 'var(--green-100)', color: 'var(--green-700)' }}>
           {t('copy.activity.practice', undefined, zhAssist)}

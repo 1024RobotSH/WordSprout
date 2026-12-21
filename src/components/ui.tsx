@@ -3,6 +3,7 @@
  * Button / Chip / Tag / Switch / SegMini / PillProgress / PicFrame / ParentTip / Modal
  */
 import type { CSSProperties, ReactNode } from 'react';
+import { resolveImageSrc } from '@/services/imageAssets';
 
 /* ---------- Button（主按钮高 ≥72px，胶囊圆角，按压位移） ---------- */
 type ButtonVariant = 'primary' | 'blue' | 'orange' | 'ghost' | 'danger' | 'danger-ghost';
@@ -114,12 +115,17 @@ export function PillProgress({ total, current }: { total: number; current: numbe
 }
 
 /* ---------- 词图插画框（原型 Emoji 占位，正式版 512×512 透明 PNG） ---------- */
-export function PicFrame({ emoji, className = '' }: { emoji: string; className?: string }) {
+export function PicFrame({ emoji, imageId, className = '' }: { emoji: string; imageId?: string | null; className?: string }) {
+  const src = resolveImageSrc(imageId);
   return (
     <div className={`pic-frame ${className}`.trim()}>
-      <span role="img" aria-hidden="true">
-        {emoji}
-      </span>
+      {src ? (
+        <img src={src} alt="" aria-hidden="true" />
+      ) : (
+        <span role="img" aria-hidden="true">
+          {emoji}
+        </span>
+      )}
     </div>
   );
 }

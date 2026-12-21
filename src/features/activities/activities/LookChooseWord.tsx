@@ -17,7 +17,7 @@ export function LookChooseWord({ activity, api }: ActivityComponentProps) {
     <>
       <div className="prompt">{t('copy.activity.g02Prompt', undefined, zh)}</div>
       <div style={{ display: 'flex', justifyContent: 'center', margin: '0 0 18px' }}>
-        <PicFrame emoji={promptVocab?.emoji ?? '🖼️'} className="hero" />
+        <PicFrame emoji={promptVocab?.emoji ?? '🖼️'} imageId={promptVocab?.image} className="hero" />
       </div>
       <div className={`opt-grid ${options.length === 3 ? 'c3' : 'c2'}`}>
         {options.map((word) => (

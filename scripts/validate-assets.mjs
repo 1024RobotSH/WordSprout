@@ -18,12 +18,15 @@ const errors = [];
 const imageManifest = JSON.parse(readFileSync(join(root, 'src/data/curriculum/image-manifest.json'), 'utf8'));
 const audioScripts = JSON.parse(readFileSync(join(root, 'src/data/curriculum/audio-scripts.json'), 'utf8'));
 
-// 1. 图片清单：approved 必须存在物理文件（public/images/）
+// 1. 图片清单：approved 必须存在物理文件（public/images/），且记录素材来源与许可证
 for (const img of imageManifest.images) {
   if (img.status !== 'approved') continue;
   const file = join(root, 'public', 'images', img.file);
   if (!existsSync(file)) {
     errors.push(`image-manifest.json → images[${img.imageId}]: approved 图片缺失物理文件 public/images/${img.file}`);
+  }
+  if (!img.source || !img.license) {
+    errors.push(`image-manifest.json → images[${img.imageId}]: approved 图片必须记录 source 与 license（素材合规）`);
   }
 }
 

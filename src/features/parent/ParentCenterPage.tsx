@@ -83,6 +83,9 @@ export function ParentCenterPage() {
   return (
     <div className="screen">
       <div className="p-head safe-top">
+        <button className="audio-mini" onClick={() => navigate('/home')} aria-label="返回">
+          ‹
+        </button>
         <h2>{t('copy.parent.title', undefined, settings?.zhAssist)}</h2>
         <div className="grow" />
         <Chip>

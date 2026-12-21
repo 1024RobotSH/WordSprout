@@ -405,3 +405,184 @@ describe('ActivityHost（Phase 6.5 新类型主流程）', () => {
     expect(writeEvidence.mock.calls[0][0].evaluation.result).toBe('correct');
   });
 });
+
+describe('ActivityHost（P0 补齐题型主流程）', () => {
+  const renderAct = (activity: ActivityDefinition, writeEvidence = vi.fn().mockResolvedValue({})) =>
+    render(
+      <ToastProvider>
+        <ActivityHost activity={activity} profileId="p1" accent="en-US" onComplete={vi.fn()} writeEvidence={writeEvidence} />
+      </ToastProvider>,
+    );
+
+  const base = (overrides: Partial<ActivityDefinition>): ActivityDefinition => ({
+    activityId: 'act-p0-01',
+    lessonId: 'l-test',
+    gCode: 'G13',
+    type: 'spot_difference',
+    difficulty: 2,
+    knowledgePointIds: ['kp:word.word_cat'],
+    primarySkill: 'listening',
+    feedback: { correct: 'Great!', retry: 'Try again.' },
+    hintSteps: ['replay_prompt', 'narrow_options'],
+    config: {},
+    ...overrides,
+  });
+
+  it('G13 找不同：点中右图不同项 → 独立证据', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        config: { left: ['🐱', '🐶', '🐟'], right: ['🐱', '🐰', '🐟'], diffs: [1] },
+      }),
+      writeEvidence,
+    );
+    const rightItems = document.querySelectorAll('button.g13-item');
+    fireEvent.click(rightItems[1]);
+    fireEvent.click(screen.getByText('全部找到了 🌟'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    expect(writeEvidence.mock.calls[0][0].evaluation.independent).toBe(true);
+  });
+
+  it('G14 故事排序：按正确顺序点完 → 独立证据', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        gCode: 'G14',
+        type: 'story_sequence',
+        primarySkill: 'reading',
+        config: {
+          tiles: [
+            { emoji: '🥚', label: 'egg', order: 1 },
+            { emoji: '🐣', label: 'chick', order: 2 },
+            { emoji: '🐔', label: 'hen', order: 3 },
+          ],
+        },
+      }),
+      writeEvidence,
+    );
+    for (const label of ['egg', 'chick', 'hen']) {
+      const btn = Array.from(document.querySelectorAll('button.opt')).find(
+        (b) => !(b as HTMLButtonElement).disabled && (b.textContent ?? '').includes(label),
+      );
+      if (btn) fireEvent.click(btn);
+    }
+    fireEvent.click(screen.getByText('排好啦 🌟'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    expect(writeEvidence.mock.calls[0][0].evaluation.independent).toBe(true);
+  });
+
+  it('G15 绘本阅读：翻页读完 → 独立证据', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        gCode: 'G15',
+        type: 'story_explorer',
+        primarySkill: 'reading',
+        config: { pages: [{ emoji: '📖', text: 'A cat sat.' }] },
+      }),
+      writeEvidence,
+    );
+    fireEvent.click(screen.getByText('我读完啦 🌟'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    expect(writeEvidence.mock.calls[0][0].evaluation.independent).toBe(true);
+  });
+
+  it('G18 单词寻宝进阶：找齐全部目标 → 独立证据', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        gCode: 'G18',
+        type: 'word_hunt_plus',
+        config: {
+          targets: ['img_C08_word_cat_v1', 'img_C08_word_dog_v1'],
+          options: ['img_C08_word_cat_v1', 'img_C08_word_dog_v1', 'img_C08_word_fish_v1'],
+        },
+      }),
+      writeEvidence,
+    );
+    const opts = document.querySelectorAll('button.opt');
+    fireEvent.click(opts[0]);
+    fireEvent.click(opts[1]);
+    fireEvent.click(screen.getByText('全部找到了 🌟'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    expect(writeEvidence.mock.calls[0][0].evaluation.independent).toBe(true);
+  });
+
+  it('G21 单词接龙：选出可接的词 → 独立证据', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        gCode: 'G21',
+        type: 'word_chain',
+        primarySkill: 'phonological',
+        config: { startWord: 'cat', validNext: ['ant'], distractors: ['dog'] },
+      }),
+      writeEvidence,
+    );
+    fireEvent.click(screen.getByText('ant'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    expect(writeEvidence.mock.calls[0][0].evaluation.independent).toBe(true);
+  });
+
+  it('G22 情景角色扮演：选出恰当表达 → 独立证据', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderAct(
+      base({
+        gCode: 'G22',
+        type: 'role_play',
+        primarySkill: 'speaking',
+        knowledgePointIds: ['kp:speak.greeting'],
+        options: ['Hello!', 'Goodbye!'],
+        answer: 'Hello!',
+        config: { sceneEmoji: '👋', sceneText: 'A friend says hi to you.' },
+      }),
+      writeEvidence,
+    );
+    fireEvent.click(screen.getByText('Hello!'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    expect(writeEvidence.mock.calls[0][0].evaluation.independent).toBe(true);
+  });
+});
+
+describe('ActivityHost（连续活动切换）', () => {
+  const act2: ActivityDefinition = {
+    activityId: 'act-test-02',
+    lessonId: 'l-test',
+    gCode: 'G02',
+    type: 'look_choose_word',
+    difficulty: 1,
+    knowledgePointIds: ['kp:word.word_bye'],
+    primarySkill: 'reading',
+    promptImage: 'img_C01_word_bye_v1',
+    options: ['bye', 'hello', 'please'],
+    answer: 'bye',
+    feedback: { correct: 'You found it!', retry: 'Try again.' },
+    hintSteps: ['replay_prompt', 'narrow_options'],
+    config: {},
+  };
+
+  it('切到下一题（key 变化）后正确反馈层不残留，答案记录从零开始', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    const onComplete = vi.fn();
+    const { rerender } = render(
+      <ActivityHost key={act.activityId} activity={act} profileId="p1" accent="en-US" onComplete={onComplete} writeEvidence={writeEvidence} />,
+    );
+
+    fireEvent.click(screen.getByText('hello'));
+    await waitFor(() => expect(screen.getByText('Great listening!')).toBeTruthy());
+
+    // 模拟播放器/复习中心切到下一题：宿主以新 key 重新挂载
+    rerender(
+      <ActivityHost key={act2.activityId} activity={act2} profileId="p1" accent="en-US" onComplete={onComplete} writeEvidence={writeEvidence} />,
+    );
+    expect(screen.queryByText('Great listening!')).toBeNull();
+    expect(screen.queryByText('You found it!')).toBeNull();
+
+    fireEvent.click(screen.getByText('bye'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(2));
+    const second = writeEvidence.mock.calls[1][0];
+    expect(second.activity.activityId).toBe('act-test-02');
+    expect(second.answers).toHaveLength(1);
+    expect(second.evaluation.independent).toBe(true);
+  });
+});

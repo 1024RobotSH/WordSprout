@@ -102,7 +102,12 @@ export function ReviewPage() {
       <div className="screen">
         <div className="content center-col">
           <p style={{ fontSize: 20, marginBottom: 20 }}>🔧 {t('copy.common.comingSoon', { name: item.knowledgePointId }, settings?.zhAssist)}</p>
-          <Button size="sm" onClick={() => void onItemComplete()}>{t('copy.review.nextItem', undefined, settings?.zhAssist)}</Button>
+          <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
+            <Button size="sm" onClick={() => void onItemComplete()}>{t('copy.review.nextItem', undefined, settings?.zhAssist)}</Button>
+            <Button variant="ghost" size="sm" onClick={() => navigate('/home')}>
+              {t('copy.review.backHome', undefined, settings?.zhAssist)}
+            </Button>
+          </div>
         </div>
       </div>
     );
@@ -111,12 +116,16 @@ export function ReviewPage() {
   return (
     <div className="screen">
       <div className="home-head safe-top" style={{ padding: '0 22px', marginBottom: 0 }}>
+        <button className="audio-mini" onClick={() => navigate('/home')} aria-label="返回">
+          ‹
+        </button>
         <div className="hi">
           🔁 {t('copy.review.title', undefined, settings?.zhAssist)}
           <span className="prof">{t('copy.review.item', { i: index + 1, n: items.length }, settings?.zhAssist)}</span>
         </div>
       </div>
       <ActivityHost
+        key={`${index}-${item.knowledgePointId}`}
         activity={item.activity}
         profileId={profile.id}
         accent={accent}

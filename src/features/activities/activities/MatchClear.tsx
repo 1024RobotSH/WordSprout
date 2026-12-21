@@ -79,7 +79,7 @@ export function MatchClear({ activity, api }: ActivityComponentProps) {
               }}
               onClick={() => tapCard(i)}
             >
-              <PicFrame emoji={shown ? vocab?.emoji ?? '❓' : '❓'} className="picker" />
+              <PicFrame emoji={shown ? vocab?.emoji ?? '❓' : '❓'} imageId={shown ? vocab?.image : undefined} className="picker" />
             </button>
           );
         })}

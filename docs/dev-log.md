@@ -535,3 +535,32 @@ L1 30 课完成后 21/26 字母音检查点 → L2 解锁。
 本批真机重点：G23 手指描画触控（iPad pointer events）、G20 气球点按与减少动效、G16 翻牌
 时序（800ms 翻回）、G17 分类、G10 跟读流程、L3 sh 拼词（sh 字母块）与听句选图。
 **状态：已推送部署（2026-12-19），待目标 iPad 实测。**
+
+---
+
+## Phase 6.6 题型补齐与素材管线（2026-12-21）
+
+- **补齐 6 个缺失题型**：G13 找不同、G14 故事排序、G15 绘本互动阅读（逐页 + 理解题）、
+  G18 单词寻宝进阶、G21 单词接龙、G22 情景角色扮演；`ActivityRenderer` 全部注册，
+  `tests/activityHost.test.tsx` 新增 6 条主流程用例（共 21 例）。
+- **词卡图片管线**：新增 `scripts/generate-images.mjs`（Twemoji CC-BY 4.0 → resvg 512 PNG）；
+  65 张词卡生成并审核为 `approved`，`PicFrame` 优先显示词图，缺失回退 Emoji；
+  新增 `src/services/imageAssets.ts`；清单 Schema 新增 source/license/attribution，`validate:assets` 校验合规字段。
+- **正式音频管线**：新增 `scripts/generate-audio.mjs`（piper / edge，草稿 wav 预览，`--approve` 转 m4a 并置 approved）；
+  使用 Piper 1.9.2（uv tool 安装）+ en_US-amy-medium / en_GB-alan-medium 生成 132 条单词/句子 m4a（双口音），
+  自动清理对应占位 wav；52 条字母音（26 字母 × 2 口音）保留 draft 待真人录制。
+- **规则与体验修复**：
+  - ActivityHost 按活动/步骤 key 重挂载，修复答对后下一题仍残留反馈弹窗；
+  - 解锁规则：前一单元/Level 全部课程完成即解锁；无课程内容的 Level 返回 coming（地图显示「敬请期待」，不可进入），
+    上一级无内容时不再把空检查点视为通过；
+  - 布局：`.content` 统一纵向滚动兜底，活动区矮视口自适应收紧，首页/家长门/播放器词卡/弹窗遮罩防裁切；
+  - 家长中心与复习中心补齐返回按钮；
+  - 新增「素材许可与署名」帮助卡片（`src/data/credits.ts`）。
+- **测试与门禁**：测试 179 例（15 文件）全绿；已审核资产 197 条（65 图 + 132 音频）；README 同步更新。
+
+### 待办（内容/资产生产阻塞）
+
+1. 52 条字母音需真人录制后转 m4a 置 approved；
+2. G13/G14/G15/G18/G21/G22 尚无课程数据引用，G11/G12/G13/G15/G18/G22 待场景图/故事插画替换；
+3. L3 全量、L4、L5 原创故事内容未生产；课程/词汇 reviewed 审核未执行；
+4. en-GB 音频已就绪但 App 内仍按 LAUNCH_ACCENTS=['en-US'] 禁用英式口音，待产品决策。

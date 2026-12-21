@@ -20,6 +20,12 @@ import { SortIt } from './activities/SortIt';
 import { ShadowMatch } from './activities/ShadowMatch';
 import { BalloonSpell } from './activities/BalloonSpell';
 import { LetterTrace } from './activities/LetterTrace';
+import { SpotDifference } from './activities/SpotDifference';
+import { StorySequence } from './activities/StorySequence';
+import { StoryExplorer } from './activities/StoryExplorer';
+import { WordHuntPlus } from './activities/WordHuntPlus';
+import { WordChain } from './activities/WordChain';
+import { RolePlay } from './activities/RolePlay';
 
 export interface ActivityComponentProps {
   activity: ActivityDefinition;
@@ -63,6 +69,18 @@ export function ActivityRenderer({ activity, api, target }: ActivityComponentPro
       return <BalloonSpell activity={activity} api={api} target={target} />;
     case 'letter_trace':
       return <LetterTrace activity={activity} api={api} target={target} />;
+    case 'spot_difference':
+      return <SpotDifference activity={activity} api={api} target={target} />;
+    case 'story_sequence':
+      return <StorySequence activity={activity} api={api} target={target} />;
+    case 'story_explorer':
+      return <StoryExplorer activity={activity} api={api} target={target} />;
+    case 'word_hunt_plus':
+      return <WordHuntPlus activity={activity} api={api} target={target} />;
+    case 'word_chain':
+      return <WordChain activity={activity} api={api} target={target} />;
+    case 'role_play':
+      return <RolePlay activity={activity} api={api} target={target} />;
     default:
       // 其余 G 编号按里程碑实现（Phase 6）；不可达时给出明确占位而非静默空白
       return (

@@ -67,6 +67,14 @@
           "version": {
             "type": "integer",
             "minimum": 1
+          },
+          "provider": {
+            "type": "string",
+            "description": "音频来源（piper / edge / human）"
+          },
+          "voice": {
+            "type": "string",
+            "description": "音色或模型名称"
           }
         }
       }

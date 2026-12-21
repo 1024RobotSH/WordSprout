@@ -8,6 +8,14 @@
 - **产品文档**：[docs/WordSprout-PRD-V2.0.md](docs/WordSprout-PRD-V2.0.md)（V2.3 基线）
 - **UI 设计稿**：[docs/WordSprout-UI-Kit.html](docs/WordSprout-UI-Kit.html)（V2.2，50 界面 + 设计令牌，浏览器打开可交互浏览）
 
+### 最近更新（2026-12-21 · Phase 6.6）
+
+- **补齐 6 个缺失题型**：G13 找不同、G14 故事排序、G15 绘本互动阅读、G18 单词寻宝进阶、G21 单词接龙、G22 情景角色扮演
+- **首批正式素材**：65 张词卡 PNG（Twemoji CC-BY 4.0，已审核上线，界面优先显示词图）；132 条单词/句子正式音频（Piper 本地合成 m4a，en-US + en-GB 双口音，已审核）；52 条字母音待真人录制
+- **素材生成管线**：`npm run images:generate` / `npm run audio:generate`，清单记录来源、许可与音色，`validate:assets` 校验合规字段
+- **规则与体验修复**：完成课程即解锁下一单元/Level、未上线 Level 显示「敬请期待」、活动切换状态重置、矮视口内容裁切与滚动兜底、家长中心与复习中心返回按钮
+- 详见下方 Phase 6.6 章节
+
 ## 目标设备与运行环境（首发基线）
 
 | 项目 | 规格 |
@@ -28,7 +36,7 @@
 | 路由 | React Router（HashRouter：GitHub Pages 无服务端重写，深链刷新不 404，PRD 10.12） |
 | 本地数据库 | IndexedDB（Dexie，`src/services/storage/db.ts`，`version(n).upgrade()` 管理迁移） |
 | 字体 | Nunito + Andika（SIL OFL），woff2 自托管于 `src/assets/fonts/`（由 UI 稿提取：`npm run extract:fonts`），不引用在线字体 |
-| 测试 | Vitest（纯函数单测：检查点判定 / 家长算术题 / 内容校验 / 今日计划 / 设置夹紧） |
+| 测试 | Vitest（纯函数单测 + 组件测试：掌握判定 / 复习调度 / 解锁 / 家长算术题 / 内容校验 / 今日计划 / 设置 / 音频状态机 / 活动宿主，共 179 例） |
 | 内容校验 | Ajv + JSON Schema + 语义校验脚本（PRD 12.8 门禁） |
 | 部署 | GitHub Actions → GitHub Pages（OIDC，无 Secrets，PR 只检查不部署） |
 
@@ -42,6 +50,27 @@ npm run build      # 生产构建（含 tsc -b；SW 缓存版本 = version+git S
 npm run preview    # 本地预览构建产物
 ```
 
+### 素材生成（词卡图片 / 正式音频）
+
+```bash
+# 词卡图片：Twemoji（CC-BY 4.0）→ 512×512 PNG（写入 public/images，清单记录来源与许可）
+npm run images:generate                  # 生成并置为 pending（待审核，不进入界面）
+npm run images:generate -- --approve --force   # 审核发布（approved，界面优先显示词图）
+
+# 正式音频：本地 Piper TTS 批量生成（需先安装 piper-tts 1.9+ 与双口音模型）
+uv tool install piper-tts --python 3.12
+# 环境变量（PowerShell 示例）：
+#   $env:PIPER_MODEL_US="C:\voices\en_US-amy-medium.onnx"
+#   $env:PIPER_MODEL_GB="C:\voices\en_GB-alan-medium.onnx"
+#   $env:FFMPEG_BIN="C:\ffmpeg\bin\ffmpeg.exe"（--approve 转 m4a 时需要）
+npm run audio:generate -- --provider=piper            # 生成草稿 wav 预览
+npm run audio:generate -- --provider=piper --approve  # 转 m4a 并置为 approved
+```
+
+> 说明：`phoneme`（26 个字母音 × 双口音 = 52 行）默认跳过，需真人录制后手动置为 `approved`；
+> 模型可从 HuggingFace `rhasspy/piper-voices` 下载（国内可换 `hf-mirror.com` 镜像）。
+> 旧的 `npm run audio:placeholder`（Windows SAPI 占位 wav）仅作开发兜底保留。
+
 ### 内容校验门禁（PRD 12.8，CI 同序执行）
 
 - `npm run validate:content` —— 词库唯一性（word 标准化键 + 复数变体）、总数约束（complete=true 时 =534）、
@@ -54,11 +83,12 @@ npm run preview    # 本地预览构建产物
 
 ```
 ├── .github/workflows/deploy.yml   # 发布流水线
-├── public/                        # manifest / sw.js / icons / images / audio
-├── scripts/                       # validate:content / validate:assets / extract:fonts
+├── public/                        # manifest / sw.js / icons / images（词卡 PNG）/ audio（m4a 正式 + wav 占位）
+├── scripts/                       # validate:content / validate:assets / lint:decodable / extract:fonts /
+│                                  # generate-images / generate-audio / generate-placeholder-audio / audio-inventory
 ├── src/
-│   ├── data/                      # 实体类型、活动类型映射、课程 JSON、Schema、文案清单
-│   ├── services/                  # storage(Dexie) / copy / progress / plan / gate / settings
+│   ├── data/                      # 实体类型、活动类型映射、课程 JSON、Schema、文案清单、credits 素材许可
+│   ├── services/                  # storage(Dexie) / copy / imageAssets / progress / plan / gate / settings
 │   ├── components/                # AppBar / TabBar / 小芽精灵 / 基础 UI / Toast
 │   ├── features/                  # home / curriculum / parent（页面）
 │   ├── hooks/                     # useLongPress 等
@@ -199,7 +229,7 @@ lint:decodable 门禁（6 例单测，已入 CI）+ G01 组件测试 3 例（jsd
   （检查点 = 26 字母音全量）；L2 三单元 8 课（短元音 a/i/e/o/u 齐备）
 - **门禁**：`decodableRatio` 故事可解码比例纯函数（3.7.1）+ 5 例单测
 
-**已交付（6.5 收尾批次，待上传）—— 代码可实现题型全部上线**：
+**已交付（6.5 收尾批次，已推送部署）—— 代码可实现题型全部上线**：
 - **G10 看图说话**（示范音频 + 慢速 + 跟读完成；口语掌握由家长 S40 标记，练习证据不参与自动判定）
 - **G11 听句选场景**（句子音频 + 词图选项承接，场景图生产后无缝替换）
 - **G12 单词寻宝**（3×3 词图网格寻宝）
@@ -208,15 +238,42 @@ lint:decodable 门禁（6 例单测，已入 CI）+ G01 组件测试 3 例（jsd
   + **G23 字母描画**（描边字引导 + 手指描画，l1-1-1 已接入）
 - **L3 首批切片**：u3-1 二合字母 sh（G07 拼词 ship——"sh" 为一个字母块 + G11 听句
   "I can see a ship." + G01 复习），打通 L3 二合字母教学管线；课程版本 0.6.0
-- 词库 65 词、知识点 166 条、音频脚本 184 行；55 课全部 lint:decodable 合规；
+- 词库 65 词、知识点 155 条、音频脚本 184 行；55 课全部 lint:decodable 合规；
   161 例测试（8 个新类型各有主流程用例）
 
-**生产阻塞项（内容/资产生产管线，12.5/12.6，人工生产后接入）**：
-- G13 找不同 / G14 故事排序 / G15 绘本阅读 / G18 寻宝进阶 / G22 角色扮演：
-  需主题场景图与故事分镜插画（12.6：scene-image 约 40 张、story 插画 8 篇）
+### Phase 6.6 题型补齐与素材管线 —— ✅ 代码与首批素材完成（2026-12-21，真机验收待执行）
+
+- **补齐 6 个缺失题型**（`ActivityRenderer` 注册 + 各 1 条主流程测试，共 21 例活动宿主测试）：
+  - G13 找不同 `SpotDifference`：双面板 Emoji 场景，点右图差异项，找齐确认
+  - G14 故事排序 `StorySequence`：按 order 依次点图块，固定种子洗牌可复现
+  - G15 绘本互动阅读 `StoryExplorer`：逐页翻读 + 结尾理解题
+  - G18 单词寻宝进阶 `WordHuntPlus`：网格中找齐全部目标词图
+  - G21 单词接龙 `WordChain`：首词 → 选可接的下一词
+  - G22 情景角色扮演 `RolePlay`：看情景选恰当表达
+  - v1 以 Emoji/词图承接，主题场景图与故事插画到位后仅替换渲染层，配置结构不变
+- **词卡图片管线**：新增 `scripts/generate-images.mjs`（Twemoji CC-BY 4.0 SVG → 奶油色卡片 → resvg 512×512 PNG）；
+  已生成并审核 **65 张词卡**（`public/images/`，约 2 MB），`PicFrame` 优先显示 `approved` 词图，缺失回退 Emoji；
+  新增 `src/services/imageAssets.ts` 并接入播放器、课程详情与全部活动组件
+- **正式音频管线**：新增 `scripts/generate-audio.mjs`（支持 piper / edge，草稿 wav 预览 + `--approve` 转 m4a）；
+  已用 Piper 1.9.2 本地生成并审核 **132 条**单词/句子音频（66 内容 × en-US/en-GB，`public/audio/*.m4a` 约 1.4 MB，
+  音色 `en_US-amy-medium` / `en_GB-alan-medium`，清单记录 `provider`/`voice`）；
+  自动清理 132 个旧占位 wav；**52 条字母音**（26 字母 × 2 口音）保留 draft 待真人录制
+- **合规**：图片/音频清单 Schema 新增 `source`/`license`/`attribution`/`provider`/`voice`；
+  `validate:assets` 强制 approved 图片记录来源与许可；家长中心「帮助与关于」新增「素材许可与署名」（`src/data/credits.ts`）
+- **规则与体验修复**：
+  - 活动宿主按题目 key 重挂载，修复答对后下一题仍显示上一题反馈弹窗
+  - 解锁规则改为完成前一单元/Level 全部课程即解锁；未上线 Level（L4/L5）显示「敬请期待」且不可进入
+  - 矮视口下活动区题面/图框/选项自适应收紧，`.content` 与首页、家长验证门、播放器词卡、弹窗遮罩统一纵向滚动兜底
+  - 家长中心与复习中心补充返回按钮；音频路径测试适配 approved m4a / draft wav
+- 当前测试 **179 例**（15 文件）；已审核资产 **197 条**（65 图 + 132 音频）
+
+**生产阻塞项（内容/资产生产，人工或后续批次接入）**：
+- G13/G14/G15/G18/G21/G22 组件已就绪，但尚无课程数据引用；G11/G12/G13/G15/G18/G22 需主题场景图
+  与故事分镜插画（12.6：scene-image 约 40 张、story 插画 8 篇）后替换占位渲染
 - L3 全量（ch/th/ng/ck/qu/连缀/元音组合，约 150 词）→ L4（Magic E/tricky words/短句，约 120 词）
   → L5 原创故事 8 篇（3.7.1：可解码 ≥80%、story_word ≤3/篇、逐句双口音音频）
-- story 音频生产（12.5 Phase 6 补录）；词图/真人音频按生产管线随批次替换
+- 52 条字母音（phoneme）需真人录制；课程/词汇内容审核 `reviewed` 尚未执行
+- en-GB 音频已生成，但 App 内仍按 `LAUNCH_ACCENTS=['en-US']` 禁用英式口音（待产品决策是否开启）
 
 **验收**：题型统一配置规范 / 难度随阶段递进 / 阅读符合已学拼读范围 / 每项能力均有多种证据
 

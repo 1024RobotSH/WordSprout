@@ -21,6 +21,8 @@
     "extract:fonts": "node scripts/extract-fonts.mjs",
     "audio:placeholder": "node scripts/generate-placeholder-audio.mjs",
     "audio:inventory": "node scripts/audio-inventory.mjs",
+    "audio:generate": "node scripts/generate-audio.mjs",
+    "images:generate": "node scripts/generate-images.mjs",
     "check": "npm run typecheck && npm run lint && npm run test && npm run validate:content && npm run validate:assets && npm run lint:decodable"
   },
   "dependencies": {
@@ -31,6 +33,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.30.0",
+    "@resvg/resvg-js": "^2.6.2",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^24.0.0",
     "@types/react": "^19.1.0",

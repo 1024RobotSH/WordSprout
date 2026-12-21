@@ -94,7 +94,7 @@ export function SortIt({ activity, api }: ActivityComponentProps) {
               style={{ padding: 6, borderWidth: 4 }}
               onClick={() => tapImage(imageId)}
             >
-              <PicFrame emoji={vocab?.emoji ?? '🖼️'} className="picker" />
+              <PicFrame emoji={vocab?.emoji ?? '🖼️'} imageId={vocab?.image ?? imageId} className="picker" />
             </button>
           );
         })}

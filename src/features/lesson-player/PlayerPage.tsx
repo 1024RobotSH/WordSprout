@@ -253,6 +253,7 @@ export function PlayerPage() {
 
       {isActivityStep && step.activity ? (
         <ActivityHost
+          key={step.activity.activityId}
           activity={step.activity}
           profileId={profile.id}
           accent={accent}
@@ -276,7 +277,7 @@ export function PlayerPage() {
           {!isReviewStep && step.word && (
             <>
               <div className="word-row">
-                <PicFrame emoji={step.word.emoji ?? '🔤'} className="inline" />
+                <PicFrame emoji={step.word.emoji ?? '🔤'} imageId={step.word.image} className="inline" />
                 <div className="word-txt">{step.word.word}</div>
                 <button className={`audio-btn ${audioState === 'playing' ? 'playing' : ''}`} onClick={playWord}>
                   🔊 <span>{audioState === 'playing' ? t('copy.player.pause', undefined, settings?.zhAssist) : t('copy.player.listen', undefined, settings?.zhAssist)}</span>
@@ -302,7 +303,7 @@ export function PlayerPage() {
                     style={{ minWidth: 170 }}
                     onClick={() => void audioManager.play(w.audio, accent)}
                   >
-                    <PicFrame emoji={w.emoji ?? '🔤'} className="sm" />
+                    <PicFrame emoji={w.emoji ?? '🔤'} imageId={w.image} className="sm" />
                     <div className="wc-w">🔊 {w.word}</div>
                     <div className="wc-z">{w.meaningZh}</div>
                   </button>
