@@ -1,0 +1,674 @@
+{
+  "batchId": "l3-units-batch",
+  "description": "L3 扩充到 12 单元：新增 sh/ch/th/ng/ck 拓展单元与 15 个可解码词",
+  "updatedAt": "2026-12-21T00:00:00+08:00",
+  "knowledgePoints": [
+    {
+      "id": "kp:phonics.digraph.sh_words",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 sh 拓展词",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh"
+      ],
+      "checkpoint": true
+    },
+    {
+      "id": "kp:phonics.digraph.ch_words",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 ch 拓展词",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": true
+    },
+    {
+      "id": "kp:phonics.digraph.th_words",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 th 拓展词",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": true
+    },
+    {
+      "id": "kp:phonics.digraph.ng_words",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 ng 拓展词",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng"
+      ],
+      "checkpoint": true
+    },
+    {
+      "id": "kp:phonics.digraph.ck_words",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 ck 拓展词",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck"
+      ],
+      "checkpoint": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u3-8",
+      "level": 3,
+      "title": "More sh Words",
+      "titleZh": "二合字母 sh 拓展",
+      "order": 8,
+      "lessonIds": [
+        "l3-8-1"
+      ],
+      "checkpointIds": [
+        "kp:phonics.digraph.sh_words"
+      ]
+    },
+    {
+      "id": "u3-9",
+      "level": 3,
+      "title": "More ch Words",
+      "titleZh": "二合字母 ch 拓展",
+      "order": 9,
+      "lessonIds": [
+        "l3-9-1"
+      ],
+      "checkpointIds": [
+        "kp:phonics.digraph.ch_words"
+      ]
+    },
+    {
+      "id": "u3-10",
+      "level": 3,
+      "title": "More th Words",
+      "titleZh": "二合字母 th 拓展",
+      "order": 10,
+      "lessonIds": [
+        "l3-10-1"
+      ],
+      "checkpointIds": [
+        "kp:phonics.digraph.th_words"
+      ]
+    },
+    {
+      "id": "u3-11",
+      "level": 3,
+      "title": "More ng Words",
+      "titleZh": "二合字母 ng 拓展",
+      "order": 11,
+      "lessonIds": [
+        "l3-11-1"
+      ],
+      "checkpointIds": [
+        "kp:phonics.digraph.ng_words"
+      ]
+    },
+    {
+      "id": "u3-12",
+      "level": 3,
+      "title": "More ck Words",
+      "titleZh": "二合字母 ck 拓展",
+      "order": 12,
+      "lessonIds": [
+        "l3-12-1"
+      ],
+      "checkpointIds": [
+        "kp:phonics.digraph.ck_words"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "l3-8-1",
+      "title": "More sh Words",
+      "level": 3,
+      "unitId": "u3-8",
+      "order": 1,
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "kp:phonics.digraph.sh_words",
+        "kp:word.word_dish",
+        "kp:word.word_wish",
+        "kp:word.word_wash"
+      ],
+      "primarySkills": [
+        "phonics"
+      ],
+      "secondarySkills": [
+        "reading",
+        "listening"
+      ],
+      "prerequisites": [
+        "kp:phonics.digraph.sh"
+      ],
+      "parentTip": "复习 sh /ʃ/，读一读 dish、wish、wash。",
+      "teachingScript": "① 复习 sh /ʃ/；② 拼读 dish / wish / wash；③ 活动：听音寻图与看图选词。",
+      "vocabulary": [
+        "word_dish",
+        "word_wish",
+        "word_wash"
+      ],
+      "graphemes": [
+        "sh"
+      ],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l3-8-1-listen-dish",
+          "lessonId": "l3-8-1",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_dish"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_dish",
+          "options": [
+            "img_C18_word_dish_v1",
+            "img_C23_word_wish_v1",
+            "img_C21_word_wash_v1"
+          ],
+          "answer": "img_C18_word_dish_v1",
+          "feedback": {
+            "correct": "Great listening!",
+            "retry": "Listen one more time."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l3-8-1-choose-wish",
+          "lessonId": "l3-8-1",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_wish"
+          ],
+          "primarySkill": "reading",
+          "promptImage": "img_C23_word_wish_v1",
+          "options": [
+            "dish",
+            "wish",
+            "wash"
+          ],
+          "answer": "wish",
+          "feedback": {
+            "correct": "Well done!",
+            "retry": "Let's try again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：sh 拼读 dish / wish / wash。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l3-9-1",
+      "title": "More ch Words",
+      "level": 3,
+      "unitId": "u3-9",
+      "order": 1,
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "kp:phonics.digraph.ch_words",
+        "kp:word.word_chop",
+        "kp:word.word_chin",
+        "kp:word.word_chess"
+      ],
+      "primarySkills": [
+        "phonics"
+      ],
+      "secondarySkills": [
+        "reading",
+        "listening"
+      ],
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "parentTip": "复习 ch /tʃ/，读一读 chop、chin、chess。",
+      "teachingScript": "① 复习 ch /tʃ/；② 拼读 chop / chin / chess；③ 活动：听音寻图与看图选词。",
+      "vocabulary": [
+        "word_chop",
+        "word_chin",
+        "word_chess"
+      ],
+      "graphemes": [
+        "ch"
+      ],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l3-9-1-listen-chop",
+          "lessonId": "l3-9-1",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_chop"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_chop",
+          "options": [
+            "img_C21_word_chop_v1",
+            "img_C15_word_chin_v1",
+            "img_C17_word_chess_v1"
+          ],
+          "answer": "img_C21_word_chop_v1",
+          "feedback": {
+            "correct": "Great listening!",
+            "retry": "Listen one more time."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l3-9-1-choose-chin",
+          "lessonId": "l3-9-1",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_chin"
+          ],
+          "primarySkill": "reading",
+          "promptImage": "img_C15_word_chin_v1",
+          "options": [
+            "chop",
+            "chin",
+            "chess"
+          ],
+          "answer": "chin",
+          "feedback": {
+            "correct": "Well done!",
+            "retry": "Let's try again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：ch 拼读 chop / chin / chess。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l3-10-1",
+      "title": "More th Words",
+      "level": 3,
+      "unitId": "u3-10",
+      "order": 1,
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "kp:phonics.digraph.th_words",
+        "kp:word.word_moth",
+        "kp:word.word_math",
+        "kp:word.word_with"
+      ],
+      "primarySkills": [
+        "phonics"
+      ],
+      "secondarySkills": [
+        "reading",
+        "listening"
+      ],
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "parentTip": "复习 th /θ/，读一读 moth、math、with。",
+      "teachingScript": "① 复习 th /θ/；② 拼读 moth / math / with；③ 活动：听音寻图与看图选词。",
+      "vocabulary": [
+        "word_moth",
+        "word_math",
+        "word_with"
+      ],
+      "graphemes": [
+        "th"
+      ],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l3-10-1-listen-moth",
+          "lessonId": "l3-10-1",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_moth"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_moth",
+          "options": [
+            "img_C09_word_moth_v1",
+            "img_C26_word_math_v1",
+            "img_C01_word_with_v1"
+          ],
+          "answer": "img_C09_word_moth_v1",
+          "feedback": {
+            "correct": "Great listening!",
+            "retry": "Listen one more time."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l3-10-1-choose-math",
+          "lessonId": "l3-10-1",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_math"
+          ],
+          "primarySkill": "reading",
+          "promptImage": "img_C26_word_math_v1",
+          "options": [
+            "moth",
+            "math",
+            "with"
+          ],
+          "answer": "math",
+          "feedback": {
+            "correct": "Well done!",
+            "retry": "Let's try again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：th 拼读 moth / math / with。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l3-11-1",
+      "title": "More ng Words",
+      "level": 3,
+      "unitId": "u3-11",
+      "order": 1,
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "kp:phonics.digraph.ng_words",
+        "kp:word.word_wing",
+        "kp:word.word_bang",
+        "kp:word.word_spring"
+      ],
+      "primarySkills": [
+        "phonics"
+      ],
+      "secondarySkills": [
+        "reading",
+        "listening"
+      ],
+      "prerequisites": [
+        "kp:phonics.digraph.ng"
+      ],
+      "parentTip": "复习 ng /ŋ/，读一读 wing、bang、spring。",
+      "teachingScript": "① 复习 ng /ŋ/；② 拼读 wing / bang / spring；③ 活动：听音寻图与看图选词。",
+      "vocabulary": [
+        "word_wing",
+        "word_bang",
+        "word_spring"
+      ],
+      "graphemes": [
+        "ng"
+      ],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l3-11-1-listen-wing",
+          "lessonId": "l3-11-1",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_wing"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_wing",
+          "options": [
+            "img_C09_word_wing_v1",
+            "img_C21_word_bang_v1",
+            "img_C07_word_spring_v1"
+          ],
+          "answer": "img_C09_word_wing_v1",
+          "feedback": {
+            "correct": "Great listening!",
+            "retry": "Listen one more time."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l3-11-1-choose-bang",
+          "lessonId": "l3-11-1",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_bang"
+          ],
+          "primarySkill": "reading",
+          "promptImage": "img_C21_word_bang_v1",
+          "options": [
+            "wing",
+            "bang",
+            "spring"
+          ],
+          "answer": "bang",
+          "feedback": {
+            "correct": "Well done!",
+            "retry": "Let's try again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：ng 拼读 wing / bang / spring。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l3-12-1",
+      "title": "More ck Words",
+      "level": 3,
+      "unitId": "u3-12",
+      "order": 1,
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "kp:phonics.digraph.ck_words",
+        "kp:word.word_lock",
+        "kp:word.word_kick",
+        "kp:word.word_pack"
+      ],
+      "primarySkills": [
+        "phonics"
+      ],
+      "secondarySkills": [
+        "reading",
+        "listening"
+      ],
+      "prerequisites": [
+        "kp:phonics.digraph.ck"
+      ],
+      "parentTip": "复习 ck /k/，读一读 lock、kick、pack。",
+      "teachingScript": "① 复习 ck /k/；② 拼读 lock / kick / pack；③ 活动：听音寻图与看图选词。",
+      "vocabulary": [
+        "word_lock",
+        "word_kick",
+        "word_pack"
+      ],
+      "graphemes": [
+        "ck"
+      ],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l3-12-1-listen-lock",
+          "lessonId": "l3-12-1",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_lock"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_lock",
+          "options": [
+            "img_C22_word_lock_v1",
+            "img_C21_word_kick_v1",
+            "img_C21_word_pack_v1"
+          ],
+          "answer": "img_C22_word_lock_v1",
+          "feedback": {
+            "correct": "Great listening!",
+            "retry": "Listen one more time."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l3-12-1-choose-kick",
+          "lessonId": "l3-12-1",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_kick"
+          ],
+          "primarySkill": "reading",
+          "promptImage": "img_C21_word_kick_v1",
+          "options": [
+            "lock",
+            "kick",
+            "pack"
+          ],
+          "answer": "kick",
+          "feedback": {
+            "correct": "Well done!",
+            "retry": "Let's try again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：ck 拼读 lock / kick / pack。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    }
+  ],
+  "levelUpdates": [
+    {
+      "level": 3,
+      "unitCount": 12,
+      "lessonCount": 14,
+      "plannedWordCount": 42,
+      "checkpointIds": [
+        "kp:phonics.digraph.sh",
+        "kp:phonics.digraph.ch",
+        "kp:phonics.digraph.th",
+        "kp:phonics.digraph.ng",
+        "kp:phonics.digraph.ck",
+        "kp:phonics.digraph.qu",
+        "kp:phonics.blend",
+        "kp:phonics.digraph.sh_words",
+        "kp:phonics.digraph.ch_words",
+        "kp:phonics.digraph.th_words",
+        "kp:phonics.digraph.ng_words",
+        "kp:phonics.digraph.ck_words"
+      ],
+      "description": "二合字母 sh·ch·th·ng·ck·qu、辅音连缀与拓展练习 · 12 单元 14 课（2026-12-21 批次）"
+    }
+  ]
+}

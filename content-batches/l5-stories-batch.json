@@ -1,0 +1,682 @@
+{
+  "batchId": "l5-stories-batch",
+  "description": "L5 扩充到 8 篇原创短故事：4 单元各新增 1 课与 2 个 story_word",
+  "updatedAt": "2026-12-21T00:00:00+08:00",
+  "knowledgePoints": [
+    {
+      "id": "kp:story.s5",
+      "domain": "story",
+      "skill": "reading",
+      "title": "绘本阅读：小种子（little / again）",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s4",
+        "kp:phonics.digraph.sh",
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": true
+    },
+    {
+      "id": "kp:story.s6",
+      "domain": "story",
+      "skill": "reading",
+      "title": "绘本阅读：回家吧，小猫（said / come）",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s5",
+        "kp:phonics.magic_e_a",
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": true
+    },
+    {
+      "id": "kp:story.s7",
+      "domain": "story",
+      "skill": "reading",
+      "title": "绘本阅读：骨头在哪里？（where / were）",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s6",
+        "kp:phonics.magic_e_i",
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": true
+    },
+    {
+      "id": "kp:story.s8",
+      "domain": "story",
+      "skill": "reading",
+      "title": "绘本阅读：雪地里的一次相遇（once / some）",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s7",
+        "kp:phonics.magic_e_u",
+        "kp:phonics.digraph.ng"
+      ],
+      "checkpoint": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u5-1",
+      "checkpointIds": [
+        "kp:story.s5"
+      ]
+    },
+    {
+      "id": "u5-2",
+      "checkpointIds": [
+        "kp:story.s6"
+      ]
+    },
+    {
+      "id": "u5-3",
+      "checkpointIds": [
+        "kp:story.s7"
+      ]
+    },
+    {
+      "id": "u5-4",
+      "checkpointIds": [
+        "kp:story.s8"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "l5-1-2",
+      "title": "The Little Seed",
+      "level": 5,
+      "unitId": "u5-1",
+      "order": 2,
+      "estimatedMinutes": 15,
+      "learningObjectives": [
+        "kp:story.s5",
+        "kp:word.word_little",
+        "kp:word.word_again"
+      ],
+      "primarySkills": [
+        "reading"
+      ],
+      "secondarySkills": [
+        "listening",
+        "speaking"
+      ],
+      "prerequisites": [
+        "kp:story.s4",
+        "kp:phonics.digraph.sh",
+        "kp:phonics.magic_e_o"
+      ],
+      "parentTip": "读故事，认读 little、again，看种子怎样长大。",
+      "teachingScript": "① 看图说说种子需要什么；② 逐页共读，认读 little、again；③ 回答理解题；④ 活动：绘本阅读、故事排序。",
+      "vocabulary": [
+        "word_little",
+        "word_again"
+      ],
+      "graphemes": [
+        "ee",
+        "a_e",
+        "sh",
+        "ng"
+      ],
+      "phonemes": [
+        "/iː/",
+        "/eɪ/",
+        "/ʃ/",
+        "/ŋ/"
+      ],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l5-1-2-read",
+          "lessonId": "l5-1-2",
+          "gCode": "G15",
+          "type": "story_explorer",
+          "difficulty": 3,
+          "knowledgePointIds": [
+            "kp:story.s5",
+            "kp:word.word_little",
+            "kp:word.word_again"
+          ],
+          "primarySkill": "reading",
+          "feedback": {
+            "correct": "Great reading!",
+            "retry": "Read the story again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "pages": [
+              {
+                "emoji": "🌰",
+                "text": "A little seed rests in the mud.",
+                "imageId": "img_S06_story_s5_p1_v1"
+              },
+              {
+                "emoji": "🌧️",
+                "text": "The sun shines and the rain falls.",
+                "imageId": "img_S06_story_s5_p2_v1"
+              },
+              {
+                "emoji": "🌱",
+                "text": "A green shoot pushes up. It grows and grows."
+              },
+              {
+                "emoji": "🌸",
+                "text": "Little leaves open again and again. What a pretty flower!"
+              }
+            ],
+            "question": {
+              "prompt": "What grows from the seed?",
+              "options": [
+                "flower",
+                "boat",
+                "kite"
+              ],
+              "answer": "flower"
+            }
+          }
+        },
+        {
+          "activityId": "act-l5-1-2-sequence",
+          "lessonId": "l5-1-2",
+          "gCode": "G14",
+          "type": "story_sequence",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:story.s5",
+            "kp:word.word_little",
+            "kp:word.word_again"
+          ],
+          "primarySkill": "reading",
+          "feedback": {
+            "correct": "Great story order!",
+            "retry": "Think about the story order."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "tiles": [
+              {
+                "emoji": "🌰",
+                "label": "seed",
+                "order": 1
+              },
+              {
+                "emoji": "🌧️",
+                "label": "rain",
+                "order": 2
+              },
+              {
+                "emoji": "🌸",
+                "label": "flower",
+                "order": 3
+              }
+            ]
+          }
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：重读故事，认读 little / again，按顺序复述种子生长。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l5-2-2",
+      "title": "Come Home, Cat",
+      "level": 5,
+      "unitId": "u5-2",
+      "order": 2,
+      "estimatedMinutes": 15,
+      "learningObjectives": [
+        "kp:story.s6",
+        "kp:word.word_said",
+        "kp:word.word_come"
+      ],
+      "primarySkills": [
+        "reading"
+      ],
+      "secondarySkills": [
+        "listening",
+        "speaking"
+      ],
+      "prerequisites": [
+        "kp:story.s5",
+        "kp:phonics.magic_e_a",
+        "kp:phonics.magic_e_o"
+      ],
+      "parentTip": "读故事，认读 said、come，练习说 Come home!。",
+      "teachingScript": "① 看图说说小猫在哪里；② 逐页共读，认读 said、come；③ 回答理解题；④ 活动：绘本阅读、情景角色扮演。",
+      "vocabulary": [
+        "word_said",
+        "word_come"
+      ],
+      "graphemes": [
+        "a_e",
+        "o_e",
+        "ai",
+        "ee"
+      ],
+      "phonemes": [
+        "/eɪ/",
+        "/əʊ/"
+      ],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l5-2-2-read",
+          "lessonId": "l5-2-2",
+          "gCode": "G15",
+          "type": "story_explorer",
+          "difficulty": 3,
+          "knowledgePointIds": [
+            "kp:story.s6",
+            "kp:word.word_said",
+            "kp:word.word_come"
+          ],
+          "primarySkill": "reading",
+          "feedback": {
+            "correct": "Great reading!",
+            "retry": "Read the story again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "pages": [
+              {
+                "emoji": "🐱",
+                "text": "A little cat sits by the gate.",
+                "imageId": "img_S07_story_s6_p1_v1"
+              },
+              {
+                "emoji": "👩",
+                "text": "The cat is sad. 'Come home,' said Mum.",
+                "imageId": "img_S07_story_s6_p2_v1"
+              },
+              {
+                "emoji": "🐱",
+                "text": "The cat runs to Mum. 'Here I am!' said the cat."
+              },
+              {
+                "emoji": "😊",
+                "text": "Mum and the cat smile. They play in the sun."
+              }
+            ],
+            "question": {
+              "prompt": "Who said 'Come home'?",
+              "options": [
+                "Mum",
+                "cat",
+                "king"
+              ],
+              "answer": "Mum"
+            }
+          }
+        },
+        {
+          "activityId": "act-l5-2-2-roleplay",
+          "lessonId": "l5-2-2",
+          "gCode": "G22",
+          "type": "role_play",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:story.s6",
+            "kp:word.word_said",
+            "kp:word.word_come"
+          ],
+          "primarySkill": "speaking",
+          "options": [
+            "Come home!",
+            "Bye!",
+            "Splash!"
+          ],
+          "answer": "Come home!",
+          "feedback": {
+            "correct": "Great job!",
+            "retry": "Think about the scene."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "sceneEmoji": "🐱",
+            "sceneText": "The cat is by the gate. What does Mum say?"
+          }
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：重读故事，认读 said / come，练习说 Come home!。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l5-3-2",
+      "title": "Where Is the Bone?",
+      "level": 5,
+      "unitId": "u5-3",
+      "order": 2,
+      "estimatedMinutes": 15,
+      "learningObjectives": [
+        "kp:story.s7",
+        "kp:word.word_where",
+        "kp:word.word_were"
+      ],
+      "primarySkills": [
+        "reading"
+      ],
+      "secondarySkills": [
+        "listening",
+        "speaking"
+      ],
+      "prerequisites": [
+        "kp:story.s6",
+        "kp:phonics.magic_e_i",
+        "kp:phonics.magic_e_o"
+      ],
+      "parentTip": "读故事，认读 where、were，帮小狗找骨头。",
+      "teachingScript": "① 看图预测骨头在哪里；② 逐页共读，认读 where、were；③ 回答理解题；④ 活动：绘本阅读、故事排序。",
+      "vocabulary": [
+        "word_where",
+        "word_were"
+      ],
+      "graphemes": [
+        "i_e",
+        "o_e",
+        "ar",
+        "or"
+      ],
+      "phonemes": [
+        "/aɪ/",
+        "/əʊ/"
+      ],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l5-3-2-read",
+          "lessonId": "l5-3-2",
+          "gCode": "G15",
+          "type": "story_explorer",
+          "difficulty": 3,
+          "knowledgePointIds": [
+            "kp:story.s7",
+            "kp:word.word_where",
+            "kp:word.word_were"
+          ],
+          "primarySkill": "reading",
+          "feedback": {
+            "correct": "Great reading!",
+            "retry": "Read the story again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "pages": [
+              {
+                "emoji": "🐶",
+                "text": "A dog looks for his bone. Where is it?",
+                "imageId": "img_S08_story_s7_p1_v1"
+              },
+              {
+                "emoji": "🛏️",
+                "text": "He looks under the bed. He looks by the door.",
+                "imageId": "img_S08_story_s7_p2_v1"
+              },
+              {
+                "emoji": "🧒",
+                "text": "The kids were in the garden. They had a bone."
+              },
+              {
+                "emoji": "🦴",
+                "text": "The dog runs to the kids. 'Here is my bone!'"
+              }
+            ],
+            "question": {
+              "prompt": "Where is the bone?",
+              "options": [
+                "garden",
+                "bed",
+                "box"
+              ],
+              "answer": "garden"
+            }
+          }
+        },
+        {
+          "activityId": "act-l5-3-2-sequence",
+          "lessonId": "l5-3-2",
+          "gCode": "G14",
+          "type": "story_sequence",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:story.s7",
+            "kp:word.word_where",
+            "kp:word.word_were"
+          ],
+          "primarySkill": "reading",
+          "feedback": {
+            "correct": "Great story order!",
+            "retry": "Think about the story order."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "tiles": [
+              {
+                "emoji": "🐶",
+                "label": "dog",
+                "order": 1
+              },
+              {
+                "emoji": "🛏️",
+                "label": "bed",
+                "order": 2
+              },
+              {
+                "emoji": "🦴",
+                "label": "bone",
+                "order": 3
+              }
+            ]
+          }
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：重读故事，认读 where / were，按顺序复述找骨头。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l5-4-2",
+      "title": "Once in the Snow",
+      "level": 5,
+      "unitId": "u5-4",
+      "order": 2,
+      "estimatedMinutes": 15,
+      "learningObjectives": [
+        "kp:story.s8",
+        "kp:word.word_once",
+        "kp:word.word_some"
+      ],
+      "primarySkills": [
+        "reading"
+      ],
+      "secondarySkills": [
+        "listening",
+        "speaking"
+      ],
+      "prerequisites": [
+        "kp:story.s7",
+        "kp:phonics.magic_e_u",
+        "kp:phonics.digraph.ng"
+      ],
+      "parentTip": "读故事，认读 once、some，学会说 Thank you!。",
+      "teachingScript": "① 看图说说雪地里的小鸟；② 逐页共读，认读 once、some；③ 回答理解题；④ 活动：绘本阅读、情景角色扮演。",
+      "vocabulary": [
+        "word_once",
+        "word_some"
+      ],
+      "graphemes": [
+        "u_e",
+        "ng",
+        "ee"
+      ],
+      "phonemes": [
+        "/juː/",
+        "/ŋ/",
+        "/iː/"
+      ],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l5-4-2-read",
+          "lessonId": "l5-4-2",
+          "gCode": "G15",
+          "type": "story_explorer",
+          "difficulty": 3,
+          "knowledgePointIds": [
+            "kp:story.s8",
+            "kp:word.word_once",
+            "kp:word.word_some"
+          ],
+          "primarySkill": "reading",
+          "feedback": {
+            "correct": "Great reading!",
+            "retry": "Read the story again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "pages": [
+              {
+                "emoji": "🐦",
+                "text": "Once, a little bird sat in the snow.",
+                "imageId": "img_S09_story_s8_p1_v1"
+              },
+              {
+                "emoji": "🧒",
+                "text": "A kid gives her some seeds.",
+                "imageId": "img_S09_story_s8_p2_v1"
+              },
+              {
+                "emoji": "🌰",
+                "text": "'Thank you!' said the bird. She eats the seeds."
+              },
+              {
+                "emoji": "🎵",
+                "text": "The bird sings. Once again, she is happy!"
+              }
+            ],
+            "question": {
+              "prompt": "What does the kid give the bird?",
+              "options": [
+                "seeds",
+                "cake",
+                "milk"
+              ],
+              "answer": "seeds"
+            }
+          }
+        },
+        {
+          "activityId": "act-l5-4-2-roleplay",
+          "lessonId": "l5-4-2",
+          "gCode": "G22",
+          "type": "role_play",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:story.s8",
+            "kp:word.word_once",
+            "kp:word.word_some"
+          ],
+          "primarySkill": "speaking",
+          "options": [
+            "Thank you!",
+            "Go away!",
+            "Splash!"
+          ],
+          "answer": "Thank you!",
+          "feedback": {
+            "correct": "Great job!",
+            "retry": "Think about the scene."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "sceneEmoji": "🐦",
+            "sceneText": "The kid gives the bird some seeds. What does the bird say?"
+          }
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：重读故事，认读 once / some，练习说 Thank you!。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    }
+  ],
+  "levelUpdates": [
+    {
+      "level": 5,
+      "unitCount": 4,
+      "lessonCount": 8,
+      "plannedWordCount": 16,
+      "checkpointIds": [
+        "kp:story.s1",
+        "kp:story.s2",
+        "kp:story.s3",
+        "kp:story.s4",
+        "kp:story.s5",
+        "kp:story.s6",
+        "kp:story.s7",
+        "kp:story.s8"
+      ],
+      "description": "原创可解码短故事 · 4 单元 8 课（2026-12-21 批次）"
+    }
+  ]
+}

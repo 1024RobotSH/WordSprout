@@ -23,6 +23,10 @@ import { GuidePage } from '@/features/parent/GuidePage';
 import { HelpPage } from '@/features/parent/HelpPage';
 import { BackupPage } from '@/features/parent/BackupPage';
 import { ReviewPage } from '@/features/review/ReviewPage';
+import { WordBoxPage } from '@/features/box/WordBoxPage';
+import { RewardsPage } from '@/features/rewards/RewardsPage';
+import { ParentUnlockPage } from '@/features/parent/ParentUnlockPage';
+import { ParentCustomWordsPage } from '@/features/parent/ParentCustomWordsPage';
 
 function RootRedirect() {
   const { ready, settings } = useApp();
@@ -44,6 +48,8 @@ export default function App() {
             <Route path="/lesson/:lessonId/play" element={<PlayerPage />} />
             <Route path="/lesson/:lessonId/complete" element={<CompletionPage />} />
             <Route path="/review" element={<ReviewPage />} />
+            <Route path="/box" element={<WordBoxPage />} />
+            <Route path="/rewards" element={<RewardsPage />} />
             <Route path="/parent-gate" element={<ParentGatePage />} />
             <Route path="/parent" element={<ParentCenterPage />} />
             <Route path="/parent/settings" element={<SettingsPage />} />
@@ -54,6 +60,8 @@ export default function App() {
             <Route path="/parent/guide" element={<GuidePage />} />
             <Route path="/parent/help" element={<HelpPage />} />
             <Route path="/parent/backup" element={<BackupPage />} />
+            <Route path="/parent/unlock" element={<ParentUnlockPage />} />
+            <Route path="/parent/custom-words" element={<ParentCustomWordsPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </HashRouter>

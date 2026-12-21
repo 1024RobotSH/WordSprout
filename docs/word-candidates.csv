@@ -1,0 +1,550 @@
+﻿word,meaningZh,category,categoryName,vocabularyType,level,phonicsRule,decodableAt,emoji,twemojiAvailable,source,status,notes
+hello,你好,C01,问候与礼貌,listening_only,,,,👋,yes,current vocabulary.json,existing,pending review
+bye,再见,C01,问候与礼貌,listening_only,,,,👋,yes,current vocabulary.json,existing,pending review
+thank you,谢谢,C01,问候与礼貌,listening_only,,,,🙏,yes,current vocabulary.json,existing,pending review
+please,请,C01,问候与礼貌,listening_only,,,,🥺,yes,current vocabulary.json,existing,pending review
+cat,猫,C08,动物,listening_only,,,,🐱,yes,current vocabulary.json,existing,pending review
+dog,狗,C08,动物,listening_only,,,,🐶,yes,current vocabulary.json,existing,pending review
+bird,鸟,C09,鸟类与虫,listening_only,,,,🐦,yes,current vocabulary.json,existing,pending review
+fish,鱼,C08,动物,listening_only,,,,🐟,yes,current vocabulary.json,existing,pending review
+apple,苹果,C10,水果,listening_only,,,,🍎,yes,current vocabulary.json,existing,pending review
+banana,香蕉,C10,水果,listening_only,,,,🍌,yes,current vocabulary.json,existing,pending review
+red,红色,C03,颜色,listening_only,,,,🔴,yes,current vocabulary.json,existing,pending review
+blue,蓝色,C03,颜色,listening_only,,,,🔵,yes,current vocabulary.json,existing,pending review
+yellow,黄色,C03,颜色,listening_only,,,,🟡,yes,current vocabulary.json,existing,pending review
+green,绿色,C03,颜色,listening_only,,,,🟢,yes,current vocabulary.json,existing,pending review
+milk,牛奶,C12,食物与饮品,listening_only,,,,🥛,yes,current vocabulary.json,existing,pending review
+egg,鸡蛋,C12,食物与饮品,listening_only,,,,🥚,yes,current vocabulary.json,existing,pending review
+sun,太阳,C19,自然,listening_only,,,,☀️,yes,current vocabulary.json,existing,pending review
+ant,蚂蚁,C08,动物,listening_only,,,,🐜,yes,current vocabulary.json,existing,pending review
+tap,水龙头,C18,厨房与餐具,listening_only,,,,🚰,yes,current vocabulary.json,existing,pending review
+ink,墨水,C02,文具与教室,listening_only,,,,🖋️,yes,current vocabulary.json,existing,pending review
+pin,图钉,C02,文具与教室,listening_only,,,,📌,yes,current vocabulary.json,existing,pending review
+nap,小睡,C21,动作,listening_only,,,,😴,yes,current vocabulary.json,existing,pending review
+sat,坐（sat）,C21,动作,decodable,,kp:phonics.cvc,kp:phonics.cvc,🪑,yes,current vocabulary.json,existing,pending review
+pat,轻拍,C21,动作,decodable,,kp:phonics.cvc,kp:phonics.cvc,🫳,yes,current vocabulary.json,existing,pending review
+pan,平底锅,C18,厨房与餐具,decodable,,kp:phonics.cvc,kp:phonics.cvc,🍳,yes,current vocabulary.json,existing,pending review
+sit,坐下,C21,动作,decodable,,kp:phonics.cvc,kp:phonics.cvc,🪑,yes,current vocabulary.json,existing,pending review
+sip,小口喝,C21,动作,decodable,,kp:phonics.cvc,kp:phonics.cvc,🥤,yes,current vocabulary.json,existing,pending review
+tin,罐头,C12,食物与饮品,decodable,,kp:phonics.cvc,kp:phonics.cvc,🥫,yes,current vocabulary.json,existing,pending review
+nip,轻咬,C21,动作,decodable,,kp:phonics.cvc,kp:phonics.cvc,🤏,yes,current vocabulary.json,existing,pending review
+book,书,C02,文具与教室,listening_only,,,,📕,yes,current vocabulary.json,existing,pending review
+pen,钢笔,C02,文具与教室,listening_only,,,,🖊️,yes,current vocabulary.json,existing,pending review
+pencil,铅笔,C02,文具与教室,listening_only,,,,✏️,yes,current vocabulary.json,existing,pending review
+bag,书包,C02,文具与教室,listening_only,,,,🎒,yes,current vocabulary.json,existing,pending review
+one,一,C06,数字,listening_only,,,,1️⃣,yes,current vocabulary.json,existing,pending review
+two,二,C06,数字,listening_only,,,,2️⃣,yes,current vocabulary.json,existing,pending review
+three,三,C06,数字,listening_only,,,,3️⃣,yes,current vocabulary.json,existing,pending review
+four,四,C06,数字,listening_only,,,,4️⃣,yes,current vocabulary.json,existing,pending review
+mum,妈妈,C14,家人与人物,listening_only,,,,👩,yes,current vocabulary.json,existing,pending review
+dad,爸爸,C14,家人与人物,listening_only,,,,👨,yes,current vocabulary.json,existing,pending review
+baby,宝宝,C14,家人与人物,listening_only,,,,👶,yes,current vocabulary.json,existing,pending review
+sister,姐妹,C14,家人与人物,listening_only,,,,👧,yes,current vocabulary.json,existing,pending review
+head,头,C15,身体,listening_only,,,,👤,yes,current vocabulary.json,existing,pending review
+eye,眼睛,C15,身体,listening_only,,,,👁️,yes,current vocabulary.json,existing,pending review
+ear,耳朵,C15,身体,listening_only,,,,👂,yes,current vocabulary.json,existing,pending review
+nose,鼻子,C15,身体,listening_only,,,,👃,yes,current vocabulary.json,existing,pending review
+kid,小孩,C14,家人与人物,listening_only,,,,🧒,yes,current vocabulary.json,existing,pending review
+hen,母鸡,C08,动物,listening_only,,,,🐔,yes,current vocabulary.json,existing,pending review
+map,地图,C02,文具与教室,listening_only,,,,🗺️,yes,current vocabulary.json,existing,pending review
+hat,帽子,C16,服饰,listening_only,,,,🎩,yes,current vocabulary.json,existing,pending review
+ten,十,C06,数字,decodable,,kp:phonics.cvc,kp:phonics.cvc,🔟,yes,current vocabulary.json,existing,pending review
+log,木头,C19,自然,listening_only,,,,🪵,yes,current vocabulary.json,existing,pending review
+leg,腿,C15,身体,listening_only,,,,🦵,yes,current vocabulary.json,existing,pending review
+bus,公共汽车,C13,交通工具,listening_only,,,,🚌,yes,current vocabulary.json,existing,pending review
+pot,锅,C18,厨房与餐具,decodable,,kp:phonics.cvc,kp:phonics.cvc,🍲,yes,current vocabulary.json,existing,pending review
+cup,杯子,C18,厨房与餐具,decodable,,kp:phonics.cvc,kp:phonics.cvc,☕,yes,current vocabulary.json,existing,pending review
+nut,坚果,C12,食物与饮品,decodable,,kp:phonics.cvc,kp:phonics.cvc,🥜,yes,current vocabulary.json,existing,pending review
+juice,果汁,C12,食物与饮品,listening_only,,,,🧃,yes,current vocabulary.json,existing,pending review
+queen,女王,C14,家人与人物,listening_only,,,,👑,yes,current vocabulary.json,existing,pending review
+van,面包车,C13,交通工具,listening_only,,,,🚐,yes,current vocabulary.json,existing,pending review
+whale,鲸鱼,C08,动物,listening_only,,,,🐳,yes,current vocabulary.json,existing,pending review
+fox,狐狸,C08,动物,listening_only,,,,🦊,yes,current vocabulary.json,existing,pending review
+yo-yo,溜溜球,C17,玩具与游戏,listening_only,,,,🪀,yes,current vocabulary.json,existing,pending review
+zebra,斑马,C08,动物,listening_only,,,,🦓,yes,current vocabulary.json,existing,pending review
+ship,船,C13,交通工具,decodable,,kp:phonics.digraph.sh,kp:phonics.digraph.sh,🚢,yes,current vocabulary.json,existing,pending review
+shop,商店,C20,场所,decodable,,kp:phonics.digraph.sh,kp:phonics.digraph.sh,🏪,yes,current vocabulary.json,existing,pending review
+chick,小鸡,C09,鸟类与虫,decodable,,kp:phonics.digraph.ch,kp:phonics.digraph.ch,🐤,yes,current vocabulary.json,existing,reviewed
+cheese,奶酪,C12,食物与饮品,decodable,,kp:phonics.digraph.ch,kp:phonics.digraph.ch,🧀,yes,current vocabulary.json,existing,reviewed
+chair,椅子,C18,厨房与餐具,decodable,,kp:phonics.digraph.ch,kp:phonics.digraph.ch,🪑,yes,current vocabulary.json,existing,reviewed
+thumb,大拇指,C15,身体,decodable,,kp:phonics.digraph.th,kp:phonics.digraph.th,👍,yes,current vocabulary.json,existing,reviewed
+tooth,牙齿,C15,身体,decodable,,kp:phonics.digraph.th,kp:phonics.digraph.th,🦷,yes,current vocabulary.json,existing,reviewed
+bath,浴缸；洗澡,C18,厨房与餐具,decodable,,kp:phonics.digraph.th,kp:phonics.digraph.th,🛁,yes,current vocabulary.json,existing,reviewed
+ring,戒指,C16,服饰,decodable,,kp:phonics.digraph.ng,kp:phonics.digraph.ng,💍,yes,current vocabulary.json,existing,reviewed
+king,国王,C14,家人与人物,decodable,,kp:phonics.digraph.ng,kp:phonics.digraph.ng,🤴,yes,current vocabulary.json,existing,reviewed
+song,歌曲,C25,方位,decodable,,kp:phonics.digraph.ng,kp:phonics.digraph.ng,🎵,yes,current vocabulary.json,existing,reviewed
+duck,鸭子,C08,动物,decodable,,kp:phonics.digraph.ck,kp:phonics.digraph.ck,🦆,yes,current vocabulary.json,existing,reviewed
+sock,袜子,C16,服饰,decodable,,kp:phonics.digraph.ck,kp:phonics.digraph.ck,🧦,yes,current vocabulary.json,existing,reviewed
+clock,时钟,C18,厨房与餐具,decodable,,kp:phonics.digraph.ck,kp:phonics.digraph.ck,⏰,yes,current vocabulary.json,existing,reviewed
+quick,快的,C22,家居,decodable,,kp:phonics.digraph.qu,kp:phonics.digraph.qu,⚡,yes,current vocabulary.json,existing,reviewed
+quilt,被子,C18,厨房与餐具,decodable,,kp:phonics.digraph.qu,kp:phonics.digraph.qu,🛏️,yes,current vocabulary.json,existing,reviewed
+quiz,小测验,C02,文具与教室,decodable,,kp:phonics.digraph.qu,kp:phonics.digraph.qu,📝,yes,current vocabulary.json,existing,reviewed
+stop,停止,C21,动作,decodable,,kp:phonics.blend,kp:phonics.blend,🛑,yes,current vocabulary.json,existing,reviewed
+frog,青蛙,C08,动物,decodable,,kp:phonics.blend,kp:phonics.blend,🐸,yes,current vocabulary.json,existing,reviewed
+crab,螃蟹,C08,动物,decodable,,kp:phonics.blend,kp:phonics.blend,🦀,yes,current vocabulary.json,existing,reviewed
+cake,蛋糕,C12,食物与饮品,decodable,,kp:phonics.magic_e_a,kp:phonics.magic_e_a,🍰,yes,current vocabulary.json,existing,reviewed
+name,名字,C01,问候与礼貌,decodable,,kp:phonics.magic_e_a,kp:phonics.magic_e_a,🏷️,yes,current vocabulary.json,existing,reviewed
+gate,大门,C18,厨房与餐具,decodable,,kp:phonics.magic_e_a,kp:phonics.magic_e_a,🚪,yes,current vocabulary.json,existing,reviewed
+bike,自行车,C13,交通工具,decodable,,kp:phonics.magic_e_i,kp:phonics.magic_e_i,🚲,yes,current vocabulary.json,existing,reviewed
+kite,风筝,C17,玩具与游戏,decodable,,kp:phonics.magic_e_i,kp:phonics.magic_e_i,🪁,yes,current vocabulary.json,existing,reviewed
+five,五,C06,数字,decodable,,kp:phonics.magic_e_i,kp:phonics.magic_e_i,5️⃣,yes,current vocabulary.json,existing,reviewed
+home,家,C18,厨房与餐具,decodable,,kp:phonics.magic_e_o,kp:phonics.magic_e_o,🏠,yes,current vocabulary.json,existing,reviewed
+rose,玫瑰,C19,自然,decodable,,kp:phonics.magic_e_o,kp:phonics.magic_e_o,🌹,yes,current vocabulary.json,existing,reviewed
+bone,骨头,C15,身体,decodable,,kp:phonics.magic_e_o,kp:phonics.magic_e_o,🦴,yes,current vocabulary.json,existing,reviewed
+cube,立方体,C05,天气,decodable,,kp:phonics.magic_e_u,kp:phonics.magic_e_u,🧊,yes,current vocabulary.json,existing,reviewed
+cute,可爱的,C22,家居,decodable,,kp:phonics.magic_e_u,kp:phonics.magic_e_u,🥰,yes,current vocabulary.json,existing,reviewed
+tube,管子,C18,厨房与餐具,decodable,,kp:phonics.magic_e_u,kp:phonics.magic_e_u,🧴,yes,current vocabulary.json,existing,reviewed
+pond,池塘,C19,自然,story_word,,,,🪷,yes,current vocabulary.json,existing,reviewed
+splash,水花；溅起,C21,动作,story_word,,,,💦,yes,current vocabulary.json,existing,reviewed
+bake,烘烤,C21,动作,story_word,,,,🥧,yes,current vocabulary.json,existing,reviewed
+yummy,好吃的,C22,家居,story_word,,,,😋,yes,current vocabulary.json,existing,reviewed
+park,公园,C20,场所,story_word,,,,🏞️,yes,current vocabulary.json,existing,reviewed
+smile,微笑,C27,运动,story_word,,,,😊,yes,current vocabulary.json,existing,reviewed
+tired,疲倦的,C27,运动,story_word,,,,😴,yes,current vocabulary.json,existing,reviewed
+garden,花园,C19,自然,story_word,,,,🌷,yes,current vocabulary.json,existing,reviewed
+hi,嗨,C01,问候与礼貌,listening_only,0,,,👋,yes,thematic curated (PRD C01–C28),candidate,待审核
+good morning,早上好,C01,问候与礼貌,listening_only,0,,,🌅,yes,thematic curated (PRD C01–C28),candidate,待审核
+good night,晚安,C01,问候与礼貌,listening_only,0,,,🌙,yes,thematic curated (PRD C01–C28),candidate,待审核
+sorry,对不起,C01,问候与礼貌,listening_only,0,,,🙇,yes,thematic curated (PRD C01–C28),candidate,待审核
+welcome,欢迎,C01,问候与礼貌,listening_only,0,,,🤗,yes,thematic curated (PRD C01–C28),candidate,待审核
+goodbye,再见,C01,问候与礼貌,listening_only,0,,,👋,yes,thematic curated (PRD C01–C28),candidate,待审核
+excuse me,打扰一下,C01,问候与礼貌,listening_only,0,,,🙋,yes,thematic curated (PRD C01–C28),candidate,待审核
+yes,是的,C01,问候与礼貌,listening_only,0,,,✅,yes,thematic curated (PRD C01–C28),candidate,待审核
+no,不是,C01,问候与礼貌,listening_only,0,,,❌,yes,thematic curated (PRD C01–C28),candidate,待审核
+ruler,尺子,C02,文具与教室,listening_only,0,,,📏,yes,thematic curated (PRD C01–C28),candidate,待审核
+eraser,橡皮,C02,文具与教室,listening_only,0,,,🧽,yes,thematic curated (PRD C01–C28),candidate,待审核
+crayon,蜡笔,C02,文具与教室,listening_only,0,,,🖍️,yes,thematic curated (PRD C01–C28),candidate,待审核
+glue,胶水,C02,文具与教室,listening_only,0,,,🧴,yes,thematic curated (PRD C01–C28),candidate,待审核
+scissors,剪刀,C02,文具与教室,listening_only,0,,,✂️,yes,thematic curated (PRD C01–C28),candidate,待审核
+notebook,笔记本,C02,文具与教室,listening_only,0,,,📒,yes,thematic curated (PRD C01–C28),candidate,待审核
+school bag,书包,C02,文具与教室,listening_only,0,,,🎒,yes,thematic curated (PRD C01–C28),candidate,待审核
+desk,书桌,C02,文具与教室,listening_only,0,,,🪑,yes,thematic curated (PRD C01–C28),candidate,待审核
+blackboard,黑板,C02,文具与教室,listening_only,0,,,⬛,yes,thematic curated (PRD C01–C28),candidate,待审核
+orange,橙色,C03,颜色,listening_only,0,,,🟠,yes,thematic curated (PRD C01–C28),candidate,待审核
+purple,紫色,C03,颜色,listening_only,0,,,🟣,yes,thematic curated (PRD C01–C28),candidate,待审核
+pink,粉色,C03,颜色,listening_only,0,,,🌸,yes,thematic curated (PRD C01–C28),candidate,待审核
+brown,棕色,C03,颜色,listening_only,0,,,🟤,yes,thematic curated (PRD C01–C28),candidate,待审核
+black,黑色,C03,颜色,listening_only,0,,,⚫,yes,thematic curated (PRD C01–C28),candidate,待审核
+white,白色,C03,颜色,listening_only,0,,,⚪,yes,thematic curated (PRD C01–C28),candidate,待审核
+gray,灰色,C03,颜色,listening_only,0,,,🩶,yes,thematic curated (PRD C01–C28),candidate,待审核
+circle,圆形,C04,形状,listening_only,0,,,⭕,yes,thematic curated (PRD C01–C28),candidate,待审核
+square,正方形,C04,形状,listening_only,0,,,🟦,yes,thematic curated (PRD C01–C28),candidate,待审核
+triangle,三角形,C04,形状,listening_only,0,,,🔺,yes,thematic curated (PRD C01–C28),candidate,待审核
+star,星形,C04,形状,listening_only,0,,,⭐,yes,thematic curated (PRD C01–C28),candidate,待审核
+heart,心形,C04,形状,listening_only,0,,,❤️,yes,thematic curated (PRD C01–C28),candidate,待审核
+rectangle,长方形,C04,形状,listening_only,0,,,▬,yes,thematic curated (PRD C01–C28),candidate,待审核
+diamond,菱形,C04,形状,listening_only,0,,,🔷,yes,thematic curated (PRD C01–C28),candidate,待审核
+sunny,晴天,C05,天气,listening_only,0,,,☀️,yes,thematic curated (PRD C01–C28),candidate,待审核
+rainy,下雨,C05,天气,listening_only,0,,,🌧️,yes,thematic curated (PRD C01–C28),candidate,待审核
+windy,刮风,C05,天气,listening_only,0,,,🌬️,yes,thematic curated (PRD C01–C28),candidate,待审核
+cloudy,多云,C05,天气,listening_only,0,,,☁️,yes,thematic curated (PRD C01–C28),candidate,待审核
+snowy,下雪,C05,天气,listening_only,0,,,❄️,yes,thematic curated (PRD C01–C28),candidate,待审核
+hot,热,C05,天气,listening_only,0,,,🥵,yes,thematic curated (PRD C01–C28),candidate,待审核
+cold,冷,C05,天气,listening_only,0,,,🥶,yes,thematic curated (PRD C01–C28),candidate,待审核
+rainbow,彩虹,C05,天气,listening_only,0,,,🌈,yes,thematic curated (PRD C01–C28),candidate,待审核
+six,六,C06,数字,listening_only,0,,,6️⃣,yes,thematic curated (PRD C01–C28),candidate,待审核
+seven,七,C06,数字,listening_only,0,,,7️⃣,yes,thematic curated (PRD C01–C28),candidate,待审核
+eight,八,C06,数字,listening_only,0,,,8️⃣,yes,thematic curated (PRD C01–C28),candidate,待审核
+nine,九,C06,数字,listening_only,0,,,9️⃣,yes,thematic curated (PRD C01–C28),candidate,待审核
+zero,零,C06,数字,listening_only,0,,,0️⃣,yes,thematic curated (PRD C01–C28),candidate,待审核
+hundred,一百,C06,数字,listening_only,0,,,💯,yes,thematic curated (PRD C01–C28),candidate,待审核
+morning,早上,C07,时间,listening_only,0,,,🌅,yes,thematic curated (PRD C01–C28),candidate,待审核
+afternoon,下午,C07,时间,listening_only,0,,,🌇,yes,thematic curated (PRD C01–C28),candidate,待审核
+evening,晚上,C07,时间,listening_only,0,,,🌆,yes,thematic curated (PRD C01–C28),candidate,待审核
+night,夜晚,C07,时间,listening_only,0,,,🌃,yes,thematic curated (PRD C01–C28),candidate,待审核
+today,今天,C07,时间,listening_only,0,,,📅,yes,thematic curated (PRD C01–C28),candidate,待审核
+tomorrow,明天,C07,时间,listening_only,0,,,⏭️,yes,thematic curated (PRD C01–C28),candidate,待审核
+yesterday,昨天,C07,时间,listening_only,0,,,⏮️,yes,thematic curated (PRD C01–C28),candidate,待审核
+week,一周,C07,时间,listening_only,0,,,🗓️,yes,thematic curated (PRD C01–C28),candidate,待审核
+pig,猪,C08,动物,listening_only,0,,,🐷,yes,thematic curated (PRD C01–C28),candidate,待审核
+cow,奶牛,C08,动物,listening_only,0,,,🐮,yes,thematic curated (PRD C01–C28),candidate,待审核
+sheep,绵羊,C08,动物,listening_only,0,,,🐑,yes,thematic curated (PRD C01–C28),candidate,待审核
+horse,马,C08,动物,listening_only,0,,,🐴,yes,thematic curated (PRD C01–C28),candidate,待审核
+lion,狮子,C08,动物,listening_only,0,,,🦁,yes,thematic curated (PRD C01–C28),candidate,待审核
+tiger,老虎,C08,动物,listening_only,0,,,🐯,yes,thematic curated (PRD C01–C28),candidate,待审核
+monkey,猴子,C08,动物,listening_only,0,,,🐵,yes,thematic curated (PRD C01–C28),candidate,待审核
+elephant,大象,C08,动物,listening_only,0,,,🐘,yes,thematic curated (PRD C01–C28),candidate,待审核
+rabbit,兔子,C08,动物,listening_only,0,,,🐰,yes,thematic curated (PRD C01–C28),candidate,待审核
+bear,熊,C08,动物,listening_only,0,,,🐻,yes,thematic curated (PRD C01–C28),candidate,待审核
+panda,熊猫,C08,动物,listening_only,0,,,🐼,yes,thematic curated (PRD C01–C28),candidate,待审核
+turtle,乌龟,C08,动物,listening_only,0,,,🐢,yes,thematic curated (PRD C01–C28),candidate,待审核
+snake,蛇,C08,动物,listening_only,0,,,🐍,yes,thematic curated (PRD C01–C28),candidate,待审核
+bee,蜜蜂,C09,鸟类与虫,listening_only,0,,,🐝,yes,thematic curated (PRD C01–C28),candidate,待审核
+butterfly,蝴蝶,C09,鸟类与虫,listening_only,0,,,🦋,yes,thematic curated (PRD C01–C28),candidate,待审核
+spider,蜘蛛,C09,鸟类与虫,listening_only,0,,,🕷️,yes,thematic curated (PRD C01–C28),candidate,待审核
+owl,猫头鹰,C09,鸟类与虫,listening_only,0,,,🦉,yes,thematic curated (PRD C01–C28),candidate,待审核
+worm,虫子,C09,鸟类与虫,listening_only,0,,,🪱,yes,thematic curated (PRD C01–C28),candidate,待审核
+ladybug,瓢虫,C09,鸟类与虫,listening_only,0,,,🐞,yes,thematic curated (PRD C01–C28),candidate,待审核
+pear,梨,C10,水果,listening_only,0,,,🍐,yes,thematic curated (PRD C01–C28),candidate,待审核
+peach,桃子,C10,水果,listening_only,0,,,🍑,yes,thematic curated (PRD C01–C28),candidate,待审核
+grape,葡萄,C10,水果,listening_only,0,,,🍇,yes,thematic curated (PRD C01–C28),candidate,待审核
+watermelon,西瓜,C10,水果,listening_only,0,,,🍉,yes,thematic curated (PRD C01–C28),candidate,待审核
+strawberry,草莓,C10,水果,listening_only,0,,,🍓,yes,thematic curated (PRD C01–C28),candidate,待审核
+lemon,柠檬,C10,水果,listening_only,0,,,🍋,yes,thematic curated (PRD C01–C28),candidate,待审核
+cherry,樱桃,C10,水果,listening_only,0,,,🍒,yes,thematic curated (PRD C01–C28),candidate,待审核
+pineapple,菠萝,C10,水果,listening_only,0,,,🍍,yes,thematic curated (PRD C01–C28),candidate,待审核
+mango,芒果,C10,水果,listening_only,0,,,🥭,yes,thematic curated (PRD C01–C28),candidate,待审核
+coconut,椰子,C10,水果,listening_only,0,,,🥥,yes,thematic curated (PRD C01–C28),candidate,待审核
+carrot,胡萝卜,C11,蔬菜,listening_only,0,,,🥕,yes,thematic curated (PRD C01–C28),candidate,待审核
+tomato,西红柿,C11,蔬菜,listening_only,0,,,🍅,yes,thematic curated (PRD C01–C28),candidate,待审核
+potato,土豆,C11,蔬菜,listening_only,0,,,🥔,yes,thematic curated (PRD C01–C28),candidate,待审核
+onion,洋葱,C11,蔬菜,listening_only,0,,,🧅,yes,thematic curated (PRD C01–C28),candidate,待审核
+corn,玉米,C11,蔬菜,listening_only,0,,,🌽,yes,thematic curated (PRD C01–C28),candidate,待审核
+mushroom,蘑菇,C11,蔬菜,listening_only,0,,,🍄,yes,thematic curated (PRD C01–C28),candidate,待审核
+broccoli,西兰花,C11,蔬菜,listening_only,0,,,🥦,yes,thematic curated (PRD C01–C28),candidate,待审核
+cucumber,黄瓜,C11,蔬菜,listening_only,0,,,🥒,yes,thematic curated (PRD C01–C28),candidate,待审核
+pepper,辣椒,C11,蔬菜,listening_only,0,,,🌶️,yes,thematic curated (PRD C01–C28),candidate,待审核
+pumpkin,南瓜,C11,蔬菜,listening_only,0,,,🎃,yes,thematic curated (PRD C01–C28),candidate,待审核
+bread,面包,C12,食物与饮品,listening_only,0,,,🍞,yes,thematic curated (PRD C01–C28),candidate,待审核
+rice,米饭,C12,食物与饮品,listening_only,0,,,🍚,yes,thematic curated (PRD C01–C28),candidate,待审核
+noodles,面条,C12,食物与饮品,listening_only,0,,,🍜,yes,thematic curated (PRD C01–C28),candidate,待审核
+cookie,饼干,C12,食物与饮品,listening_only,0,,,🍪,yes,thematic curated (PRD C01–C28),candidate,待审核
+ice cream,冰淇淋,C12,食物与饮品,listening_only,0,,,🍦,yes,thematic curated (PRD C01–C28),candidate,待审核
+water,水,C12,食物与饮品,listening_only,0,,,💧,yes,thematic curated (PRD C01–C28),candidate,待审核
+tea,茶,C12,食物与饮品,listening_only,0,,,🍵,yes,thematic curated (PRD C01–C28),candidate,待审核
+coffee,咖啡,C12,食物与饮品,listening_only,0,,,☕,yes,thematic curated (PRD C01–C28),candidate,待审核
+meat,肉,C12,食物与饮品,listening_only,0,,,🥩,yes,thematic curated (PRD C01–C28),candidate,待审核
+soup,汤,C12,食物与饮品,listening_only,0,,,🍲,yes,thematic curated (PRD C01–C28),candidate,待审核
+candy,糖果,C12,食物与饮品,listening_only,0,,,🍬,yes,thematic curated (PRD C01–C28),candidate,待审核
+chocolate,巧克力,C12,食物与饮品,listening_only,0,,,🍫,yes,thematic curated (PRD C01–C28),candidate,待审核
+pizza,披萨,C12,食物与饮品,listening_only,0,,,🍕,yes,thematic curated (PRD C01–C28),candidate,待审核
+car,小汽车,C13,交通工具,listening_only,0,,,🚗,yes,thematic curated (PRD C01–C28),candidate,待审核
+train,火车,C13,交通工具,listening_only,0,,,🚆,yes,thematic curated (PRD C01–C28),candidate,待审核
+plane,飞机,C13,交通工具,listening_only,0,,,✈️,yes,thematic curated (PRD C01–C28),candidate,待审核
+boat,小船,C13,交通工具,listening_only,0,,,⛵,yes,thematic curated (PRD C01–C28),candidate,待审核
+truck,卡车,C13,交通工具,listening_only,0,,,🚚,yes,thematic curated (PRD C01–C28),candidate,待审核
+taxi,出租车,C13,交通工具,listening_only,0,,,🚕,yes,thematic curated (PRD C01–C28),candidate,待审核
+helicopter,直升机,C13,交通工具,listening_only,0,,,🚁,yes,thematic curated (PRD C01–C28),candidate,待审核
+rocket,火箭,C13,交通工具,listening_only,0,,,🚀,yes,thematic curated (PRD C01–C28),candidate,待审核
+subway,地铁,C13,交通工具,listening_only,0,,,🚇,yes,thematic curated (PRD C01–C28),candidate,待审核
+grandma,奶奶,C14,家人与人物,listening_only,0,,,👵,yes,thematic curated (PRD C01–C28),candidate,待审核
+grandpa,爷爷,C14,家人与人物,listening_only,0,,,👴,yes,thematic curated (PRD C01–C28),candidate,待审核
+brother,兄弟,C14,家人与人物,listening_only,0,,,👦,yes,thematic curated (PRD C01–C28),candidate,待审核
+friend,朋友,C14,家人与人物,listening_only,0,,,🧑‍🤝‍🧑,yes,thematic curated (PRD C01–C28),candidate,待审核
+teacher,老师,C14,家人与人物,listening_only,0,,,👩‍🏫,yes,thematic curated (PRD C01–C28),candidate,待审核
+doctor,医生,C14,家人与人物,listening_only,0,,,👨‍⚕️,yes,thematic curated (PRD C01–C28),candidate,待审核
+nurse,护士,C14,家人与人物,listening_only,0,,,👩‍⚕️,yes,thematic curated (PRD C01–C28),candidate,待审核
+police officer,警察,C14,家人与人物,listening_only,0,,,👮,yes,thematic curated (PRD C01–C28),candidate,待审核
+farmer,农民,C14,家人与人物,listening_only,0,,,👨‍🌾,yes,thematic curated (PRD C01–C28),candidate,待审核
+cook,厨师,C14,家人与人物,listening_only,0,,,👨‍🍳,yes,thematic curated (PRD C01–C28),candidate,待审核
+hand,手,C15,身体,listening_only,0,,,✋,yes,thematic curated (PRD C01–C28),candidate,待审核
+foot,脚,C15,身体,listening_only,0,,,🦶,yes,thematic curated (PRD C01–C28),candidate,待审核
+mouth,嘴,C15,身体,listening_only,0,,,👄,yes,thematic curated (PRD C01–C28),candidate,待审核
+hair,头发,C15,身体,listening_only,0,,,💇,yes,thematic curated (PRD C01–C28),candidate,待审核
+arm,手臂,C15,身体,listening_only,0,,,💪,yes,thematic curated (PRD C01–C28),candidate,待审核
+finger,手指,C15,身体,listening_only,0,,,👆,yes,thematic curated (PRD C01–C28),candidate,待审核
+knee,膝盖,C15,身体,listening_only,0,,,🦵,yes,thematic curated (PRD C01–C28),candidate,待审核
+back,背,C15,身体,listening_only,0,,,🔙,yes,thematic curated (PRD C01–C28),candidate,待审核
+face,脸,C15,身体,listening_only,0,,,😊,yes,thematic curated (PRD C01–C28),candidate,待审核
+shirt,衬衫,C16,服饰,listening_only,0,,,👕,yes,thematic curated (PRD C01–C28),candidate,待审核
+dress,连衣裙,C16,服饰,listening_only,0,,,👗,yes,thematic curated (PRD C01–C28),candidate,待审核
+shoes,鞋子,C16,服饰,listening_only,0,,,👟,yes,thematic curated (PRD C01–C28),candidate,待审核
+socks,袜子,C16,服饰,listening_only,0,,,🧦,yes,thematic curated (PRD C01–C28),candidate,待审核
+coat,外套,C16,服饰,listening_only,0,,,🧥,yes,thematic curated (PRD C01–C28),candidate,待审核
+pants,裤子,C16,服饰,listening_only,0,,,👖,yes,thematic curated (PRD C01–C28),candidate,待审核
+skirt,裙子,C16,服饰,listening_only,0,,,👚,yes,thematic curated (PRD C01–C28),candidate,待审核
+scarf,围巾,C16,服饰,listening_only,0,,,🧣,yes,thematic curated (PRD C01–C28),candidate,待审核
+gloves,手套,C16,服饰,listening_only,0,,,🧤,yes,thematic curated (PRD C01–C28),candidate,待审核
+glasses,眼镜,C16,服饰,listening_only,0,,,👓,yes,thematic curated (PRD C01–C28),candidate,待审核
+ball,球,C17,玩具与游戏,listening_only,0,,,⚽,yes,thematic curated (PRD C01–C28),candidate,待审核
+doll,玩偶,C17,玩具与游戏,listening_only,0,,,🪆,yes,thematic curated (PRD C01–C28),candidate,待审核
+blocks,积木,C17,玩具与游戏,listening_only,0,,,🧱,yes,thematic curated (PRD C01–C28),candidate,待审核
+robot,机器人,C17,玩具与游戏,listening_only,0,,,🤖,yes,thematic curated (PRD C01–C28),candidate,待审核
+balloon,气球,C17,玩具与游戏,listening_only,0,,,🎈,yes,thematic curated (PRD C01–C28),candidate,待审核
+puzzle,拼图,C17,玩具与游戏,listening_only,0,,,🧩,yes,thematic curated (PRD C01–C28),candidate,待审核
+teddy bear,泰迪熊,C17,玩具与游戏,listening_only,0,,,🧸,yes,thematic curated (PRD C01–C28),candidate,待审核
+car toy,玩具车,C17,玩具与游戏,listening_only,0,,,🚗,yes,thematic curated (PRD C01–C28),candidate,待审核
+drum,鼓,C17,玩具与游戏,listening_only,0,,,🥁,yes,thematic curated (PRD C01–C28),candidate,待审核
+plate,盘子,C18,厨房与餐具,listening_only,0,,,🍽️,yes,thematic curated (PRD C01–C28),candidate,待审核
+bowl,碗,C18,厨房与餐具,listening_only,0,,,🥣,yes,thematic curated (PRD C01–C28),candidate,待审核
+spoon,勺子,C18,厨房与餐具,listening_only,0,,,🥄,yes,thematic curated (PRD C01–C28),candidate,待审核
+fork,叉子,C18,厨房与餐具,listening_only,0,,,🍴,yes,thematic curated (PRD C01–C28),candidate,待审核
+knife,刀,C18,厨房与餐具,listening_only,0,,,🔪,yes,thematic curated (PRD C01–C28),candidate,待审核
+bottle,瓶子,C18,厨房与餐具,listening_only,0,,,🍼,yes,thematic curated (PRD C01–C28),candidate,待审核
+tree,树,C19,自然,listening_only,0,,,🌳,yes,thematic curated (PRD C01–C28),candidate,待审核
+flower,花,C19,自然,listening_only,0,,,🌸,yes,thematic curated (PRD C01–C28),candidate,待审核
+grass,草,C19,自然,listening_only,0,,,🌿,yes,thematic curated (PRD C01–C28),candidate,待审核
+leaf,叶子,C19,自然,listening_only,0,,,🍃,yes,thematic curated (PRD C01–C28),candidate,待审核
+mountain,山,C19,自然,listening_only,0,,,⛰️,yes,thematic curated (PRD C01–C28),candidate,待审核
+river,河,C19,自然,listening_only,0,,,🏞️,yes,thematic curated (PRD C01–C28),candidate,待审核
+sea,大海,C19,自然,listening_only,0,,,🌊,yes,thematic curated (PRD C01–C28),candidate,待审核
+moon,月亮,C19,自然,listening_only,0,,,🌙,yes,thematic curated (PRD C01–C28),candidate,待审核
+cloud,云,C19,自然,listening_only,0,,,☁️,yes,thematic curated (PRD C01–C28),candidate,待审核
+fire,火,C19,自然,listening_only,0,,,🔥,yes,thematic curated (PRD C01–C28),candidate,待审核
+stone,石头,C19,自然,listening_only,0,,,🪨,yes,thematic curated (PRD C01–C28),candidate,待审核
+sand,沙子,C19,自然,listening_only,0,,,🏖️,yes,thematic curated (PRD C01–C28),candidate,待审核
+school,学校,C20,场所,listening_only,0,,,🏫,yes,thematic curated (PRD C01–C28),candidate,待审核
+zoo,动物园,C20,场所,listening_only,0,,,🦁,yes,thematic curated (PRD C01–C28),candidate,待审核
+hospital,医院,C20,场所,listening_only,0,,,🏥,yes,thematic curated (PRD C01–C28),candidate,待审核
+library,图书馆,C20,场所,listening_only,0,,,📚,yes,thematic curated (PRD C01–C28),candidate,待审核
+playground,游乐场,C20,场所,listening_only,0,,,🛝,yes,thematic curated (PRD C01–C28),candidate,待审核
+restaurant,餐厅,C20,场所,listening_only,0,,,🍽️,yes,thematic curated (PRD C01–C28),candidate,待审核
+farm,农场,C20,场所,listening_only,0,,,🚜,yes,thematic curated (PRD C01–C28),candidate,待审核
+beach,海滩,C20,场所,listening_only,0,,,🏖️,yes,thematic curated (PRD C01–C28),candidate,待审核
+museum,博物馆,C20,场所,listening_only,0,,,🏛️,yes,thematic curated (PRD C01–C28),candidate,待审核
+run,跑,C21,动作,listening_only,0,,,🏃,yes,thematic curated (PRD C01–C28),candidate,待审核
+walk,走,C21,动作,listening_only,0,,,🚶,yes,thematic curated (PRD C01–C28),candidate,待审核
+jump,跳,C21,动作,listening_only,0,,,🤸,yes,thematic curated (PRD C01–C28),candidate,待审核
+swim,游泳,C21,动作,listening_only,0,,,🏊,yes,thematic curated (PRD C01–C28),candidate,待审核
+fly,飞,C21,动作,listening_only,0,,,🕊️,yes,thematic curated (PRD C01–C28),candidate,待审核
+eat,吃,C21,动作,listening_only,0,,,🍽️,yes,thematic curated (PRD C01–C28),candidate,待审核
+drink,喝,C21,动作,listening_only,0,,,🥤,yes,thematic curated (PRD C01–C28),candidate,待审核
+sleep,睡觉,C21,动作,listening_only,0,,,😴,yes,thematic curated (PRD C01–C28),candidate,待审核
+read,读,C21,动作,listening_only,0,,,📖,yes,thematic curated (PRD C01–C28),candidate,待审核
+write,写,C21,动作,listening_only,0,,,✍️,yes,thematic curated (PRD C01–C28),candidate,待审核
+draw,画画,C21,动作,listening_only,0,,,🎨,yes,thematic curated (PRD C01–C28),candidate,待审核
+sing,唱歌,C21,动作,listening_only,0,,,🎤,yes,thematic curated (PRD C01–C28),candidate,待审核
+dance,跳舞,C21,动作,listening_only,0,,,💃,yes,thematic curated (PRD C01–C28),candidate,待审核
+play,玩,C21,动作,listening_only,0,,,🎮,yes,thematic curated (PRD C01–C28),candidate,待审核
+clap,拍手,C21,动作,listening_only,0,,,👏,yes,thematic curated (PRD C01–C28),candidate,待审核
+listen,听,C21,动作,listening_only,0,,,👂,yes,thematic curated (PRD C01–C28),candidate,待审核
+look,看,C21,动作,listening_only,0,,,👀,yes,thematic curated (PRD C01–C28),candidate,待审核
+open,打开,C21,动作,listening_only,0,,,🔓,yes,thematic curated (PRD C01–C28),candidate,待审核
+close,关闭,C21,动作,listening_only,0,,,🔒,yes,thematic curated (PRD C01–C28),candidate,待审核
+bed,床,C22,家居,listening_only,0,,,🛏️,yes,thematic curated (PRD C01–C28),candidate,待审核
+sofa,沙发,C22,家居,listening_only,0,,,🛋️,yes,thematic curated (PRD C01–C28),candidate,待审核
+door,门,C22,家居,listening_only,0,,,🚪,yes,thematic curated (PRD C01–C28),candidate,待审核
+window,窗户,C22,家居,listening_only,0,,,🪟,yes,thematic curated (PRD C01–C28),candidate,待审核
+table,桌子,C22,家居,listening_only,0,,,🪑,yes,thematic curated (PRD C01–C28),candidate,待审核
+lamp,台灯,C22,家居,listening_only,0,,,💡,yes,thematic curated (PRD C01–C28),candidate,待审核
+mirror,镜子,C22,家居,listening_only,0,,,🪞,yes,thematic curated (PRD C01–C28),candidate,待审核
+toilet,马桶,C22,家居,listening_only,0,,,🚽,yes,thematic curated (PRD C01–C28),candidate,待审核
+key,钥匙,C22,家居,listening_only,0,,,🔑,yes,thematic curated (PRD C01–C28),candidate,待审核
+happy,开心,C23,情绪,listening_only,0,,,😊,yes,thematic curated (PRD C01–C28),candidate,待审核
+sad,难过,C23,情绪,listening_only,0,,,😢,yes,thematic curated (PRD C01–C28),candidate,待审核
+angry,生气,C23,情绪,listening_only,0,,,😠,yes,thematic curated (PRD C01–C28),candidate,待审核
+hungry,饿,C23,情绪,listening_only,0,,,😋,yes,thematic curated (PRD C01–C28),candidate,待审核
+thirsty,渴,C23,情绪,listening_only,0,,,🥵,yes,thematic curated (PRD C01–C28),candidate,待审核
+afraid,害怕,C23,情绪,listening_only,0,,,😨,yes,thematic curated (PRD C01–C28),candidate,待审核
+surprised,惊讶,C23,情绪,listening_only,0,,,😲,yes,thematic curated (PRD C01–C28),candidate,待审核
+excited,兴奋,C23,情绪,listening_only,0,,,🤩,yes,thematic curated (PRD C01–C28),candidate,待审核
+calm,平静,C23,情绪,listening_only,0,,,😌,yes,thematic curated (PRD C01–C28),candidate,待审核
+big,大,C24,形容词,listening_only,0,,,🐘,yes,thematic curated (PRD C01–C28),candidate,待审核
+small,小,C24,形容词,listening_only,0,,,🐭,yes,thematic curated (PRD C01–C28),candidate,待审核
+long,长,C24,形容词,listening_only,0,,,📏,yes,thematic curated (PRD C01–C28),candidate,待审核
+short,短,C24,形容词,listening_only,0,,,📐,yes,thematic curated (PRD C01–C28),candidate,待审核
+tall,高,C24,形容词,listening_only,0,,,🦒,yes,thematic curated (PRD C01–C28),candidate,待审核
+fast,快,C24,形容词,listening_only,0,,,⚡,yes,thematic curated (PRD C01–C28),candidate,待审核
+slow,慢,C24,形容词,listening_only,0,,,🐌,yes,thematic curated (PRD C01–C28),candidate,待审核
+new,新,C24,形容词,listening_only,0,,,✨,yes,thematic curated (PRD C01–C28),candidate,待审核
+old,旧,C24,形容词,listening_only,0,,,🏚️,yes,thematic curated (PRD C01–C28),candidate,待审核
+clean,干净,C24,形容词,listening_only,0,,,🧼,yes,thematic curated (PRD C01–C28),candidate,待审核
+dirty,脏,C24,形容词,listening_only,0,,,🧹,yes,thematic curated (PRD C01–C28),candidate,待审核
+soft,柔软,C24,形容词,listening_only,0,,,🧸,yes,thematic curated (PRD C01–C28),candidate,待审核
+hard,硬,C24,形容词,listening_only,0,,,🪨,yes,thematic curated (PRD C01–C28),candidate,待审核
+in,里面,C25,方位,listening_only,0,,,📥,yes,thematic curated (PRD C01–C28),candidate,待审核
+on,上面,C25,方位,listening_only,0,,,⬆️,yes,thematic curated (PRD C01–C28),candidate,待审核
+under,下面,C25,方位,listening_only,0,,,⬇️,yes,thematic curated (PRD C01–C28),candidate,待审核
+behind,后面,C25,方位,listening_only,0,,,↩️,yes,thematic curated (PRD C01–C28),candidate,待审核
+in front of,前面,C25,方位,listening_only,0,,,➡️,yes,thematic curated (PRD C01–C28),candidate,待审核
+next to,旁边,C25,方位,listening_only,0,,,↔️,yes,thematic curated (PRD C01–C28),candidate,待审核
+between,中间,C25,方位,listening_only,0,,,↕️,yes,thematic curated (PRD C01–C28),candidate,待审核
+up,向上,C25,方位,listening_only,0,,,⤴️,yes,thematic curated (PRD C01–C28),candidate,待审核
+down,向下,C25,方位,listening_only,0,,,⤵️,yes,thematic curated (PRD C01–C28),candidate,待审核
+here,这里,C25,方位,listening_only,0,,,📍,yes,thematic curated (PRD C01–C28),candidate,待审核
+there,那里,C25,方位,listening_only,0,,,📌,yes,thematic curated (PRD C01–C28),candidate,待审核
+class,班级,C26,学校生活,listening_only,0,,,🏫,yes,thematic curated (PRD C01–C28),candidate,待审核
+lesson,课程,C26,学校生活,listening_only,0,,,📖,yes,thematic curated (PRD C01–C28),candidate,待审核
+homework,作业,C26,学校生活,listening_only,0,,,📝,yes,thematic curated (PRD C01–C28),candidate,待审核
+test,测验,C26,学校生活,listening_only,0,,,📄,yes,thematic curated (PRD C01–C28),candidate,待审核
+library book,图书,C26,学校生活,listening_only,0,,,📚,yes,thematic curated (PRD C01–C28),candidate,待审核
+pencil case,笔袋,C26,学校生活,listening_only,0,,,👝,yes,thematic curated (PRD C01–C28),candidate,待审核
+teacher desk,讲台,C26,学校生活,listening_only,0,,,🪑,yes,thematic curated (PRD C01–C28),candidate,待审核
+playtime,课间,C26,学校生活,listening_only,0,,,⏰,yes,thematic curated (PRD C01–C28),candidate,待审核
+rule,规则,C26,学校生活,listening_only,0,,,📋,yes,thematic curated (PRD C01–C28),candidate,待审核
+football,足球,C27,运动,listening_only,0,,,⚽,yes,thematic curated (PRD C01–C28),candidate,待审核
+basketball,篮球,C27,运动,listening_only,0,,,🏀,yes,thematic curated (PRD C01–C28),candidate,待审核
+tennis,网球,C27,运动,listening_only,0,,,🎾,yes,thematic curated (PRD C01–C28),candidate,待审核
+baseball,棒球,C27,运动,listening_only,0,,,⚾,yes,thematic curated (PRD C01–C28),candidate,待审核
+volleyball,排球,C27,运动,listening_only,0,,,🏐,yes,thematic curated (PRD C01–C28),candidate,待审核
+swimming,游泳,C27,运动,listening_only,0,,,🏊,yes,thematic curated (PRD C01–C28),candidate,待审核
+running,跑步,C27,运动,listening_only,0,,,🏃,yes,thematic curated (PRD C01–C28),candidate,待审核
+cycling,骑车,C27,运动,listening_only,0,,,🚴,yes,thematic curated (PRD C01–C28),candidate,待审核
+skating,滑冰,C27,运动,listening_only,0,,,⛸️,yes,thematic curated (PRD C01–C28),candidate,待审核
+climbing,攀爬,C27,运动,listening_only,0,,,🧗,yes,thematic curated (PRD C01–C28),candidate,待审核
+birthday,生日,C28,节日与庆祝,listening_only,0,,,🎂,yes,thematic curated (PRD C01–C28),candidate,待审核
+party,派对,C28,节日与庆祝,listening_only,0,,,🎉,yes,thematic curated (PRD C01–C28),candidate,待审核
+gift,礼物,C28,节日与庆祝,listening_only,0,,,🎁,yes,thematic curated (PRD C01–C28),candidate,待审核
+candle,蜡烛,C28,节日与庆祝,listening_only,0,,,🕯️,yes,thematic curated (PRD C01–C28),candidate,待审核
+card,贺卡,C28,节日与庆祝,listening_only,0,,,💌,yes,thematic curated (PRD C01–C28),candidate,待审核
+firework,烟花,C28,节日与庆祝,listening_only,0,,,🎆,yes,thematic curated (PRD C01–C28),candidate,待审核
+dragon boat,龙舟,C28,节日与庆祝,listening_only,0,,,🐉,yes,thematic curated (PRD C01–C28),candidate,待审核
+mooncake,月饼,C28,节日与庆祝,listening_only,0,,,🥮,yes,thematic curated (PRD C01–C28),candidate,待审核
+Christmas,圣诞节,C28,节日与庆祝,listening_only,0,,,🎄,yes,thematic curated (PRD C01–C28),candidate,待审核
+New Year,新年,C28,节日与庆祝,listening_only,0,,,🎊,yes,thematic curated (PRD C01–C28),candidate,待审核
+bat,,,,decodable,2,L2 CVC (a),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+mat,,,,decodable,2,L2 CVC (a),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+fan,,,,decodable,2,L2 CVC (a),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+can,,,,decodable,2,L2 CVC (a),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+man,,,,decodable,2,L2 CVC (a),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+tag,,,,decodable,2,L2 CVC (a),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+mad,,,,decodable,2,L2 CVC (a),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+tip,,,,decodable,2,L2 CVC (i),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+dip,,,,decodable,2,L2 CVC (i),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+dig,,,,decodable,2,L2 CVC (i),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+lid,,,,decodable,2,L2 CVC (i),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+hid,,,,decodable,2,L2 CVC (i),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+bin,,,,decodable,2,L2 CVC (i),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+fin,,,,decodable,2,L2 CVC (i),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+win,,,,decodable,2,L2 CVC (i),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+peg,,,,decodable,2,L2 CVC (e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+men,,,,decodable,2,L2 CVC (e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+net,,,,decodable,2,L2 CVC (e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+wet,,,,decodable,2,L2 CVC (e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+jet,,,,decodable,2,L2 CVC (e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+pet,,,,decodable,2,L2 CVC (e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+get,,,,decodable,2,L2 CVC (e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+dot,,,,decodable,2,L2 CVC (o),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+lot,,,,decodable,2,L2 CVC (o),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+top,,,,decodable,2,L2 CVC (o),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+mop,,,,decodable,2,L2 CVC (o),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+hop,,,,decodable,2,L2 CVC (o),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+pop,,,,decodable,2,L2 CVC (o),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+box,,,,decodable,2,L2 CVC (o),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+nod,,,,decodable,2,L2 CVC (o),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+rod,,,,decodable,2,L2 CVC (o),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+cut,,,,decodable,2,L2 CVC (u),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+hut,,,,decodable,2,L2 CVC (u),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+fun,,,,decodable,2,L2 CVC (u),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+gun,,,,decodable,2,L2 CVC (u),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+bun,,,,decodable,2,L2 CVC (u),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+mud,,,,decodable,2,L2 CVC (u),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+bug,,,,decodable,2,L2 CVC (u),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+rug,,,,decodable,2,L2 CVC (u),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+chip,,,,decodable,3,L3 ch,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+chop,,,,decodable,3,L3 ch,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+chin,,,,decodable,3,L3 ch,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+chess,,,,decodable,3,L3 ch,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+chest,,,,decodable,3,L3 ch,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+lunch,,,,decodable,3,L3 ch,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+much,,,,decodable,3,L3 ch,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+rich,,,,decodable,3,L3 ch,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+such,,,,decodable,3,L3 ch,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+chat,,,,decodable,3,L3 ch,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+dish,,,,decodable,3,L3 sh,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+wish,,,,decodable,3,L3 sh,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+wash,,,,decodable,3,L3 sh,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+shell,,,,decodable,3,L3 sh,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+brush,,,,decodable,3,L3 sh,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+flash,,,,decodable,3,L3 sh,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+crash,,,,decodable,3,L3 sh,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+thin,,,,decodable,3,L3 th,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+thick,,,,decodable,3,L3 th,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+path,,,,decodable,3,L3 th,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+moth,,,,decodable,3,L3 th,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+math,,,,decodable,3,L3 th,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+this,,,,decodable,3,L3 th,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+that,,,,decodable,3,L3 th,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+then,,,,decodable,3,L3 th,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+them,,,,decodable,3,L3 th,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+with,,,,decodable,3,L3 th,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+wing,,,,decodable,3,L3 ng,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+bang,,,,decodable,3,L3 ng,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+hang,,,,decodable,3,L3 ng,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+thing,,,,decodable,3,L3 ng,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+spring,,,,decodable,3,L3 ng,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+lock,,,,decodable,3,L3 ck,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+kick,,,,decodable,3,L3 ck,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+pack,,,,decodable,3,L3 ck,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+neck,,,,decodable,3,L3 ck,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+sick,,,,decodable,3,L3 ck,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+pick,,,,decodable,3,L3 ck,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+quit,,,,decodable,3,L3 qu,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+squid,,,,decodable,3,L3 qu,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+quest,,,,decodable,3,L3 qu,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+liquid,,,,decodable,3,L3 qu,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+step,,,,decodable,3,L3 blends,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+trip,,,,decodable,3,L3 blends,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+flag,,,,decodable,3,L3 blends,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+spin,,,,decodable,3,L3 blends,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+plan,,,,decodable,3,L3 blends,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+lake,,,,decodable,4,L4 magic e (a_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+game,,,,decodable,4,L4 magic e (a_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+make,,,,decodable,4,L4 magic e (a_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+late,,,,decodable,4,L4 magic e (a_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+line,,,,decodable,4,L4 magic e (i_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+time,,,,decodable,4,L4 magic e (i_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+nice,,,,decodable,4,L4 magic e (i_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+slide,,,,decodable,4,L4 magic e (i_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+rope,,,,decodable,4,L4 magic e (o_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+note,,,,decodable,4,L4 magic e (o_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+hole,,,,decodable,4,L4 magic e (o_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+hope,,,,decodable,4,L4 magic e (o_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+June,,,,decodable,4,L4 magic e (u_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+tune,,,,decodable,4,L4 magic e (u_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+huge,,,,decodable,4,L4 magic e (u_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+mule,,,,decodable,4,L4 magic e (u_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+use,,,,decodable,4,L4 magic e (u_e),,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+rain,,,,decodable,4,L4 vowel teams,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+tail,,,,decodable,4,L4 vowel teams,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+goat,,,,decodable,4,L4 vowel teams,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+feet,,,,decodable,4,L4 vowel teams,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+seed,,,,decodable,4,L4 vowel teams,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+girl,,,,decodable,4,L4 vowel teams,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+said,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+was,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+they,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+were,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+where,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+what,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+who,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+why,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+how,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+come,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+some,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+once,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+little,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+again,,,,decodable,5,L5 story words,,,unknown,Letters and Sounds (OGL) / phonics scope,candidate,待补释义
+a,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+an,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+the,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+and,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+is,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+are,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+am,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+I,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+you,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+he,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+she,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+it,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+we,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+my,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+your,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+his,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+her,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+our,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+their,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+these,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+those,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+when,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+see,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+like,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+go,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+stand,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+help,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+will,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+do,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+have,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+has,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+had,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+be,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+been,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+very,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+too,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+all,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+many,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+good,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+bad,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+not,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+at,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+to,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+for,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+from,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+by,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+of,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+or,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+but,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+if,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+so,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+than,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义
+as,,,,taught_sight_word,4,sight word,,,unknown,Dolch/Fry sight words (public domain),candidate,待补释义

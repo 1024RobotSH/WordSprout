@@ -65,8 +65,9 @@ export function MapPage() {
       completedLessonIds,
       masteryStates,
       openedUnits: settings?.openedUnits ?? [],
+      openedLevels: settings?.openedLevels ?? [],
     }),
-    [completedLessonIds, masteryStates, settings?.openedUnits],
+    [completedLessonIds, masteryStates, settings?.openedUnits, settings?.openedLevels],
   );
 
   const levels = course.levels;

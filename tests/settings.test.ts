@@ -31,8 +31,8 @@ describe('clampSettings', () => {
     expect(clampSettings({ accent: 'fr-FR' as AppSettings['accent'] }).accent).toBe('en-US');
   });
 
-  it('en-GB 在首发口径下回落 en-US（决策 2026-12-18：首发仅 en-US，旧档案自动迁移）', () => {
-    expect(clampSettings({ accent: 'en-GB' }).accent).toBe('en-US');
+  it('双口音开放：en-GB 设置被保留（2026-12-21 决策）', () => {
+    expect(clampSettings({ accent: 'en-GB' }).accent).toBe('en-GB');
   });
 
   it('非法 zhAssist 回落 initial', () => {

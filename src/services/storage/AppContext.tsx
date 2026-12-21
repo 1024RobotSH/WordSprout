@@ -220,10 +220,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
     [refreshProfiles, switchProfile],
   );
 
-  // 高对比度开关联动 body.hc（PRD 9.3.1）
+  // 高对比度 / 动画 / 字幕设置联动 body class（PRD 9.3.1）
   useEffect(() => {
     document.body.classList.toggle('hc', settings?.highContrast === true);
-  }, [settings?.highContrast]);
+    document.body.classList.toggle('reduce-motion', settings?.animationsEnabled === false);
+    document.body.classList.toggle('captions-off', settings?.captionsEnabled === false);
+  }, [settings?.highContrast, settings?.animationsEnabled, settings?.captionsEnabled]);
 
   const value = useMemo<AppState>(
     () => ({

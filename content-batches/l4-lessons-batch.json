@@ -1,0 +1,1138 @@
+{
+  "batchId": "l4-lessons-batch",
+  "description": "L4 扩充到 12 课：4 个 Magic E 单元各新增 2 课，并覆盖长元音组合词",
+  "updatedAt": "2026-12-21T00:00:00+08:00",
+  "knowledgePoints": [
+    {
+      "id": "kp:phonics.vowel_teams",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "长元音组合 ai / ee / oa / ir",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "checkpoint": true
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "l4-1-2",
+      "title": "More a_e Words",
+      "level": 4,
+      "unitId": "u4-1",
+      "order": 2,
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "kp:phonics.magic_e_a",
+        "kp:word.word_lake",
+        "kp:word.word_game",
+        "kp:word.word_make"
+      ],
+      "primarySkills": [
+        "phonics"
+      ],
+      "secondarySkills": [
+        "listening",
+        "reading"
+      ],
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "parentTip": "继续读 a_e 单词：lake、game、make，注意 a 读字母名。",
+      "teachingScript": "① 复习 a_e /eɪ/；② 认读 lake、game、make；③ 活动：听音寻图、看图选词、单词寻宝进阶。",
+      "vocabulary": [
+        "word_lake",
+        "word_game",
+        "word_make"
+      ],
+      "graphemes": [],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l4-1-2-listen-lake",
+          "lessonId": "l4-1-2",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_lake"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_lake",
+          "options": [
+            "img_C19_word_lake_v1",
+            "img_C17_word_game_v1",
+            "img_C21_word_make_v1"
+          ],
+          "answer": "img_C19_word_lake_v1",
+          "feedback": {
+            "correct": "Great listening!",
+            "retry": "Listen one more time."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-1-2-choose-game",
+          "lessonId": "l4-1-2",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_game"
+          ],
+          "primarySkill": "reading",
+          "promptImage": "img_C17_word_game_v1",
+          "options": [
+            "lake",
+            "game",
+            "make"
+          ],
+          "answer": "game",
+          "feedback": {
+            "correct": "Well done!",
+            "retry": "Let's try again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-1-2-hunt-1-2",
+          "lessonId": "l4-1-2",
+          "gCode": "G18",
+          "type": "word_hunt_plus",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_lake",
+            "kp:word.word_make"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_lake",
+          "feedback": {
+            "correct": "You found them all!",
+            "retry": "Listen and look again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "targets": [
+              "img_C19_word_lake_v1",
+              "img_C21_word_make_v1"
+            ],
+            "options": [
+              "img_C19_word_lake_v1",
+              "img_C21_word_make_v1",
+              "img_C17_word_game_v1",
+              "img_C12_word_cake_v1",
+              "img_C18_word_gate_v1",
+              "img_C01_word_name_v1"
+            ]
+          }
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：a_e 认读 lake / game / make。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l4-1-3",
+      "title": "a_e & Vowel Teams",
+      "level": 4,
+      "unitId": "u4-1",
+      "order": 3,
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "kp:phonics.magic_e_a",
+        "kp:phonics.vowel_teams",
+        "kp:word.word_late",
+        "kp:word.word_rain",
+        "kp:word.word_tail"
+      ],
+      "primarySkills": [
+        "phonics"
+      ],
+      "secondarySkills": [
+        "listening",
+        "reading"
+      ],
+      "prerequisites": [
+        "kp:phonics.magic_e_a",
+        "kp:phonics.vowel_teams"
+      ],
+      "parentTip": "对比 a_e 与 ai：late、rain、tail，感受长音 /eɪ/。",
+      "teachingScript": "① 复习 a_e 与 ai 的长音 /eɪ/；② 认读 late、rain、tail；③ 活动：听音寻图、看图选词、单词寻宝进阶。",
+      "vocabulary": [
+        "word_late",
+        "word_rain",
+        "word_tail"
+      ],
+      "graphemes": [],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l4-1-3-listen-late",
+          "lessonId": "l4-1-3",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_late"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_late",
+          "options": [
+            "img_C24_word_late_v1",
+            "img_C05_word_rain_v1",
+            "img_C08_word_tail_v1"
+          ],
+          "answer": "img_C24_word_late_v1",
+          "feedback": {
+            "correct": "Great listening!",
+            "retry": "Listen one more time."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-1-3-choose-rain",
+          "lessonId": "l4-1-3",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_rain"
+          ],
+          "primarySkill": "reading",
+          "promptImage": "img_C05_word_rain_v1",
+          "options": [
+            "late",
+            "rain",
+            "tail"
+          ],
+          "answer": "rain",
+          "feedback": {
+            "correct": "Well done!",
+            "retry": "Let's try again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-1-3-hunt-1-3",
+          "lessonId": "l4-1-3",
+          "gCode": "G18",
+          "type": "word_hunt_plus",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_late",
+            "kp:word.word_tail"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_late",
+          "feedback": {
+            "correct": "You found them all!",
+            "retry": "Listen and look again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "targets": [
+              "img_C24_word_late_v1",
+              "img_C08_word_tail_v1"
+            ],
+            "options": [
+              "img_C05_word_rain_v1",
+              "img_C08_word_tail_v1",
+              "img_C24_word_late_v1",
+              "img_C12_word_cake_v1",
+              "img_C18_word_gate_v1",
+              "img_C19_word_lake_v1"
+            ]
+          }
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：a_e 与 ai 认读 late / rain / tail。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l4-2-2",
+      "title": "More i_e Words",
+      "level": 4,
+      "unitId": "u4-2",
+      "order": 2,
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "kp:phonics.magic_e_i",
+        "kp:word.word_line",
+        "kp:word.word_time",
+        "kp:word.word_nice"
+      ],
+      "primarySkills": [
+        "phonics"
+      ],
+      "secondarySkills": [
+        "listening",
+        "reading"
+      ],
+      "prerequisites": [
+        "kp:phonics.magic_e_i"
+      ],
+      "parentTip": "继续读 i_e 单词：line、time、nice，注意 i 读字母名。",
+      "teachingScript": "① 复习 i_e /aɪ/；② 认读 line、time、nice；③ 活动：听音寻图、看图选词、单词寻宝进阶。",
+      "vocabulary": [
+        "word_line",
+        "word_time",
+        "word_nice"
+      ],
+      "graphemes": [],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l4-2-2-listen-line",
+          "lessonId": "l4-2-2",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_line"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_line",
+          "options": [
+            "img_C04_word_line_v1",
+            "img_C07_word_time_v1",
+            "img_C24_word_nice_v1"
+          ],
+          "answer": "img_C04_word_line_v1",
+          "feedback": {
+            "correct": "Great listening!",
+            "retry": "Listen one more time."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-2-2-choose-time",
+          "lessonId": "l4-2-2",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_time"
+          ],
+          "primarySkill": "reading",
+          "promptImage": "img_C07_word_time_v1",
+          "options": [
+            "line",
+            "time",
+            "nice"
+          ],
+          "answer": "time",
+          "feedback": {
+            "correct": "Well done!",
+            "retry": "Let's try again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-2-2-hunt-2-2",
+          "lessonId": "l4-2-2",
+          "gCode": "G18",
+          "type": "word_hunt_plus",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_line",
+            "kp:word.word_nice"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_line",
+          "feedback": {
+            "correct": "You found them all!",
+            "retry": "Listen and look again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "targets": [
+              "img_C04_word_line_v1",
+              "img_C24_word_nice_v1"
+            ],
+            "options": [
+              "img_C04_word_line_v1",
+              "img_C24_word_nice_v1",
+              "img_C07_word_time_v1",
+              "img_C13_word_bike_v1",
+              "img_C17_word_kite_v1",
+              "img_C06_word_five_v1"
+            ]
+          }
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：i_e 认读 line / time / nice。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l4-2-3",
+      "title": "i_e & Vowel Teams",
+      "level": 4,
+      "unitId": "u4-2",
+      "order": 3,
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "kp:phonics.magic_e_i",
+        "kp:phonics.vowel_teams",
+        "kp:word.word_slide",
+        "kp:word.word_feet",
+        "kp:word.word_seed"
+      ],
+      "primarySkills": [
+        "phonics"
+      ],
+      "secondarySkills": [
+        "listening",
+        "reading"
+      ],
+      "prerequisites": [
+        "kp:phonics.magic_e_i",
+        "kp:phonics.vowel_teams"
+      ],
+      "parentTip": "对比 i_e 与 ee：slide、feet、seed，感受长音 /aɪ/ 与 /iː/。",
+      "teachingScript": "① 复习 i_e 与 ee；② 认读 slide、feet、seed；③ 活动：听音寻图、看图选词、单词寻宝进阶。",
+      "vocabulary": [
+        "word_slide",
+        "word_feet",
+        "word_seed"
+      ],
+      "graphemes": [],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l4-2-3-listen-slide",
+          "lessonId": "l4-2-3",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_slide"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_slide",
+          "options": [
+            "img_C17_word_slide_v1",
+            "img_C15_word_feet_v1",
+            "img_C19_word_seed_v1"
+          ],
+          "answer": "img_C17_word_slide_v1",
+          "feedback": {
+            "correct": "Great listening!",
+            "retry": "Listen one more time."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-2-3-choose-feet",
+          "lessonId": "l4-2-3",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_feet"
+          ],
+          "primarySkill": "reading",
+          "promptImage": "img_C15_word_feet_v1",
+          "options": [
+            "slide",
+            "feet",
+            "seed"
+          ],
+          "answer": "feet",
+          "feedback": {
+            "correct": "Well done!",
+            "retry": "Let's try again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-2-3-hunt-2-3",
+          "lessonId": "l4-2-3",
+          "gCode": "G18",
+          "type": "word_hunt_plus",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_slide",
+            "kp:word.word_seed"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_slide",
+          "feedback": {
+            "correct": "You found them all!",
+            "retry": "Listen and look again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "targets": [
+              "img_C17_word_slide_v1",
+              "img_C19_word_seed_v1"
+            ],
+            "options": [
+              "img_C17_word_slide_v1",
+              "img_C19_word_seed_v1",
+              "img_C15_word_feet_v1",
+              "img_C13_word_bike_v1",
+              "img_C17_word_kite_v1",
+              "img_C04_word_line_v1"
+            ]
+          }
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：i_e 与 ee 认读 slide / feet / seed。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l4-3-2",
+      "title": "More o_e Words",
+      "level": 4,
+      "unitId": "u4-3",
+      "order": 2,
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "kp:phonics.magic_e_o",
+        "kp:word.word_rope",
+        "kp:word.word_note",
+        "kp:word.word_hole"
+      ],
+      "primarySkills": [
+        "phonics"
+      ],
+      "secondarySkills": [
+        "listening",
+        "reading"
+      ],
+      "prerequisites": [
+        "kp:phonics.magic_e_o"
+      ],
+      "parentTip": "继续读 o_e 单词：rope、note、hole，注意 o 读字母名。",
+      "teachingScript": "① 复习 o_e /əʊ/；② 认读 rope、note、hole；③ 活动：听音寻图、看图选词、单词寻宝进阶。",
+      "vocabulary": [
+        "word_rope",
+        "word_note",
+        "word_hole"
+      ],
+      "graphemes": [],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l4-3-2-listen-rope",
+          "lessonId": "l4-3-2",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_rope"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_rope",
+          "options": [
+            "img_C17_word_rope_v1",
+            "img_C02_word_note_v1",
+            "img_C19_word_hole_v1"
+          ],
+          "answer": "img_C17_word_rope_v1",
+          "feedback": {
+            "correct": "Great listening!",
+            "retry": "Listen one more time."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-3-2-choose-note",
+          "lessonId": "l4-3-2",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_note"
+          ],
+          "primarySkill": "reading",
+          "promptImage": "img_C02_word_note_v1",
+          "options": [
+            "rope",
+            "note",
+            "hole"
+          ],
+          "answer": "note",
+          "feedback": {
+            "correct": "Well done!",
+            "retry": "Let's try again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-3-2-hunt-3-2",
+          "lessonId": "l4-3-2",
+          "gCode": "G18",
+          "type": "word_hunt_plus",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_rope",
+            "kp:word.word_hole"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_rope",
+          "feedback": {
+            "correct": "You found them all!",
+            "retry": "Listen and look again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "targets": [
+              "img_C17_word_rope_v1",
+              "img_C19_word_hole_v1"
+            ],
+            "options": [
+              "img_C17_word_rope_v1",
+              "img_C19_word_hole_v1",
+              "img_C02_word_note_v1",
+              "img_C18_word_home_v1",
+              "img_C19_word_rose_v1",
+              "img_C15_word_bone_v1"
+            ]
+          }
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：o_e 认读 rope / note / hole。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l4-3-3",
+      "title": "o_e & Vowel Teams",
+      "level": 4,
+      "unitId": "u4-3",
+      "order": 3,
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "kp:phonics.magic_e_o",
+        "kp:phonics.vowel_teams",
+        "kp:word.word_hope",
+        "kp:word.word_goat",
+        "kp:word.word_girl"
+      ],
+      "primarySkills": [
+        "phonics"
+      ],
+      "secondarySkills": [
+        "listening",
+        "reading"
+      ],
+      "prerequisites": [
+        "kp:phonics.magic_e_o",
+        "kp:phonics.vowel_teams"
+      ],
+      "parentTip": "对比 o_e 与 oa：hope、goat、girl，感受长音 /əʊ/。",
+      "teachingScript": "① 复习 o_e 与 oa；② 认读 hope、goat、girl；③ 活动：听音寻图、看图选词、单词寻宝进阶。",
+      "vocabulary": [
+        "word_hope",
+        "word_goat",
+        "word_girl"
+      ],
+      "graphemes": [],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l4-3-3-listen-hope",
+          "lessonId": "l4-3-3",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_hope"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_hope",
+          "options": [
+            "img_C23_word_hope_v1",
+            "img_C08_word_goat_v1",
+            "img_C14_word_girl_v1"
+          ],
+          "answer": "img_C23_word_hope_v1",
+          "feedback": {
+            "correct": "Great listening!",
+            "retry": "Listen one more time."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-3-3-choose-goat",
+          "lessonId": "l4-3-3",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_goat"
+          ],
+          "primarySkill": "reading",
+          "promptImage": "img_C08_word_goat_v1",
+          "options": [
+            "hope",
+            "goat",
+            "girl"
+          ],
+          "answer": "goat",
+          "feedback": {
+            "correct": "Well done!",
+            "retry": "Let's try again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-3-3-hunt-3-3",
+          "lessonId": "l4-3-3",
+          "gCode": "G18",
+          "type": "word_hunt_plus",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_hope",
+            "kp:word.word_girl"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_hope",
+          "feedback": {
+            "correct": "You found them all!",
+            "retry": "Listen and look again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "targets": [
+              "img_C23_word_hope_v1",
+              "img_C14_word_girl_v1"
+            ],
+            "options": [
+              "img_C23_word_hope_v1",
+              "img_C14_word_girl_v1",
+              "img_C08_word_goat_v1",
+              "img_C18_word_home_v1",
+              "img_C19_word_rose_v1",
+              "img_C17_word_rope_v1"
+            ]
+          }
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：o_e 与 oa 认读 hope / goat / girl。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l4-4-2",
+      "title": "More u_e Words",
+      "level": 4,
+      "unitId": "u4-4",
+      "order": 2,
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "kp:phonics.magic_e_u",
+        "kp:word.word_june",
+        "kp:word.word_tune",
+        "kp:word.word_huge"
+      ],
+      "primarySkills": [
+        "phonics"
+      ],
+      "secondarySkills": [
+        "listening",
+        "reading"
+      ],
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "parentTip": "继续读 u_e 单词：June、tune、huge，注意 u 读字母名。",
+      "teachingScript": "① 复习 u_e /juː/；② 认读 June、tune、huge；③ 活动：听音寻图、看图选词、单词寻宝进阶。",
+      "vocabulary": [
+        "word_june",
+        "word_tune",
+        "word_huge"
+      ],
+      "graphemes": [],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l4-4-2-listen-june",
+          "lessonId": "l4-4-2",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_june"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_june",
+          "options": [
+            "img_C07_word_june_v1",
+            "img_C17_word_tune_v1",
+            "img_C24_word_huge_v1"
+          ],
+          "answer": "img_C07_word_june_v1",
+          "feedback": {
+            "correct": "Great listening!",
+            "retry": "Listen one more time."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-4-2-choose-tune",
+          "lessonId": "l4-4-2",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_tune"
+          ],
+          "primarySkill": "reading",
+          "promptImage": "img_C17_word_tune_v1",
+          "options": [
+            "June",
+            "tune",
+            "huge"
+          ],
+          "answer": "tune",
+          "feedback": {
+            "correct": "Well done!",
+            "retry": "Let's try again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-4-2-hunt-4-2",
+          "lessonId": "l4-4-2",
+          "gCode": "G18",
+          "type": "word_hunt_plus",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_june",
+            "kp:word.word_huge"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_june",
+          "feedback": {
+            "correct": "You found them all!",
+            "retry": "Listen and look again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "targets": [
+              "img_C07_word_june_v1",
+              "img_C24_word_huge_v1"
+            ],
+            "options": [
+              "img_C07_word_june_v1",
+              "img_C24_word_huge_v1",
+              "img_C17_word_tune_v1",
+              "img_C05_word_cube_v1",
+              "img_C22_word_cute_v1",
+              "img_C18_word_tube_v1"
+            ]
+          }
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：u_e 认读 June / tune / huge。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    },
+    {
+      "lessonId": "l4-4-3",
+      "title": "u_e Review",
+      "level": 4,
+      "unitId": "u4-4",
+      "order": 3,
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "kp:phonics.magic_e_u",
+        "kp:word.word_mule",
+        "kp:word.word_use",
+        "kp:word.word_cube"
+      ],
+      "primarySkills": [
+        "phonics"
+      ],
+      "secondarySkills": [
+        "listening",
+        "reading"
+      ],
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "parentTip": "复习 u_e：读一读 mule、use、cube，并和旧词比一比。",
+      "teachingScript": "① 复习 u_e /juː/；② 认读 mule、use、cube；③ 活动：听音寻图、看图选词、单词寻宝进阶。",
+      "vocabulary": [
+        "word_mule",
+        "word_use",
+        "word_cube"
+      ],
+      "graphemes": [],
+      "phonemes": [],
+      "media": {},
+      "activities": [
+        {
+          "activityId": "act-l4-4-3-listen-mule",
+          "lessonId": "l4-4-3",
+          "gCode": "G01",
+          "type": "listen_choose_image",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_mule"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_mule",
+          "options": [
+            "img_C08_word_mule_v1",
+            "img_C21_word_use_v1",
+            "img_C05_word_cube_v1"
+          ],
+          "answer": "img_C08_word_mule_v1",
+          "feedback": {
+            "correct": "Great listening!",
+            "retry": "Listen one more time."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-4-3-choose-use",
+          "lessonId": "l4-4-3",
+          "gCode": "G02",
+          "type": "look_choose_word",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_use"
+          ],
+          "primarySkill": "reading",
+          "promptImage": "img_C21_word_use_v1",
+          "options": [
+            "mule",
+            "use",
+            "cube"
+          ],
+          "answer": "use",
+          "feedback": {
+            "correct": "Well done!",
+            "retry": "Let's try again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {}
+        },
+        {
+          "activityId": "act-l4-4-3-hunt-4-3",
+          "lessonId": "l4-4-3",
+          "gCode": "G18",
+          "type": "word_hunt_plus",
+          "difficulty": 2,
+          "knowledgePointIds": [
+            "kp:word.word_mule",
+            "kp:word.word_cube"
+          ],
+          "primarySkill": "listening",
+          "promptAudio": "word_mule",
+          "feedback": {
+            "correct": "You found them all!",
+            "retry": "Listen and look again."
+          },
+          "hintSteps": [
+            "replay_prompt",
+            "narrow_options"
+          ],
+          "config": {
+            "targets": [
+              "img_C08_word_mule_v1",
+              "img_C05_word_cube_v1"
+            ],
+            "options": [
+              "img_C08_word_mule_v1",
+              "img_C21_word_use_v1",
+              "img_C05_word_cube_v1",
+              "img_C22_word_cute_v1",
+              "img_C18_word_tube_v1",
+              "img_C07_word_june_v1"
+            ]
+          }
+        }
+      ],
+      "answerFeedback": {},
+      "completionCriteria": {
+        "minActivitiesCompleted": 2,
+        "allowRetry": true
+      },
+      "reviewPlan": "次日复习：u_e 认读 mule / use / cube。",
+      "contentReview": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "version": "0.1.0"
+      }
+    }
+  ],
+  "levelUpdates": [
+    {
+      "level": 4,
+      "unitCount": 4,
+      "lessonCount": 12,
+      "plannedWordCount": 35,
+      "checkpointIds": [
+        "kp:phonics.magic_e_a",
+        "kp:phonics.magic_e_i",
+        "kp:phonics.magic_e_o",
+        "kp:phonics.magic_e_u",
+        "kp:phonics.vowel_teams"
+      ],
+      "description": "Magic E（a_e / i_e / o_e / u_e）与长元音组合 · 4 单元 12 课（2026-12-21 批次）"
+    }
+  ]
+}

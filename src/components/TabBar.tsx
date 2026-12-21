@@ -3,9 +3,7 @@
  * 复习中心 Phase 5 上线；宝箱在后续阶段上线：点击给出真实提示，不做假跳转（PRD 16.6）。
  */
 import { useNavigate } from 'react-router-dom';
-import { t } from '@/services/copy';
 import { useApp } from '@/services/storage/AppContext';
-import { useToast } from './Toast';
 
 export type TabId = 'home' | 'map' | 'review' | 'box' | 'parent';
 
@@ -19,7 +17,6 @@ const TABS: { id: TabId; ic: string; zh: string }[] = [
 
 export function TabBar({ active }: { active: TabId }) {
   const navigate = useNavigate();
-  const { show } = useToast();
   const { settings } = useApp();
   const zh = (settings?.zhAssist ?? 'initial') !== 'off';
 
@@ -35,7 +32,7 @@ export function TabBar({ active }: { active: TabId }) {
         navigate('/review');
         break;
       case 'box':
-        show(t('copy.common.boxComingSoon', undefined, settings?.zhAssist));
+        navigate('/box');
         break;
       case 'parent':
         navigate('/parent-gate');

@@ -8,12 +8,24 @@
 - **产品文档**：[docs/WordSprout-PRD-V2.0.md](docs/WordSprout-PRD-V2.0.md)（V2.3 基线）
 - **UI 设计稿**：[docs/WordSprout-UI-Kit.html](docs/WordSprout-UI-Kit.html)（V2.2，50 界面 + 设计令牌，浏览器打开可交互浏览）
 
-### 最近更新（2026-12-21 · Phase 6.6）
+### 最近更新（2026-12-21 · Phase 6.7 全量内容达成）
 
-- **补齐 6 个缺失题型**：G13 找不同、G14 故事排序、G15 绘本互动阅读、G18 单词寻宝进阶、G21 单词接龙、G22 情景角色扮演
+- **PRD 全量规模达成**：35 单元 / 88 课 / **545 词** / 659 知识点；L3 12 单元、L4 12 课、L5 8 篇原创故事
+- **批次内容流水线**：`scripts/build-content-batches.mjs`（候选 CSV → 批次 JSON，自动补全释义/分类/Emoji）+ `scripts/apply-content-batch.mjs`（幂等导入、`--review` 审核标记）+ 5 个批次文件（`content-batches/`）
+- **资产全量生产**：已审核资产 **1708 条**（图片 564 张 = 545 词图 + 19 场景图；音频 1144 条 = 572 条内容 × en-US/en-GB），全部 Piper m4a / Twemoji PNG；`generate-audio.mjs` 支持异步并发（`AUDIO_CONCURRENCY`）
+- **L3–L5 补齐**：L3 新增 5 个二合字母拓展单元（15 个新词 + 5 个 checkpoint）；L4 每个 Magic E 单元补至 3 课并融入长元音组合词；L5 新增 4 篇原创故事（S06–S09 共 8 张场景图，G15 绘本 + G14/G22）
+- **说明**：新增 436 词均已审核；旧 65 词与旧 55 课仍待人工审核；`vocabulary.complete` 保持 `false`（545 ≥ 534）
+- 详见下方 Phase 6.6/6.7 记录与 `docs/dev-log.md`
+
+### Phase 6.6 更新摘要（2026-12-21）
+
+- **补齐 6 个缺失题型**：G13 找不同、G14 故事排序、G15 绘本互动阅读、G18 单词寻宝进阶、G21 单词接龙、G22 情景角色扮演；**已接入现有课程**（L0-1-2 / L1-3-7 / L2-1-3 / L2-3-2 / L3-1-1）
 - **首批正式素材**：65 张词卡 PNG（Twemoji CC-BY 4.0，已审核上线，界面优先显示词图）；132 条单词/句子正式音频（Piper 本地合成 m4a，en-US + en-GB 双口音，已审核）；52 条字母音待真人录制
+- **双口音开放**：en-GB 设置不再禁用，`LAUNCH_ACCENTS` 同步为 `['en-US', 'en-GB']`（设置 / 内容校验 / 资产校验三处一致）
 - **素材生成管线**：`npm run images:generate` / `npm run audio:generate`，清单记录来源、许可与音色，`validate:assets` 校验合规字段
 - **规则与体验修复**：完成课程即解锁下一单元/Level、未上线 Level 显示「敬请期待」、活动切换状态重置、矮视口内容裁切与滚动兜底、家长中心与复习中心返回按钮
+- **P0 补齐**：52 条字母音由 Piper 音素输入（`[[IPA]]`）生成并审核为 m4a；新增 `scripts/generate-scenes.mjs`（Twemoji + SVG 拼装），已生成 3 张 sh 故事页场景图并接入 G15
+- **P1 功能上线**：单词宝箱/检索（`/box`，含未解锁态与我的词）、星星与徽章奖励页（`/rewards`，6 枚徽章持久化）、家长手动开放单元/Level（`/parent/unlock`）、家长自定义词（`/parent/custom-words`）；设置项：字幕/减少动画/奖励动画已生效，每日提醒/更长回应时间/重试文字标签已隐藏
 - 详见下方 Phase 6.6 章节
 
 ## 目标设备与运行环境（首发基线）
@@ -265,15 +277,25 @@ lint:decodable 门禁（6 例单测，已入 CI）+ G01 组件测试 3 例（jsd
   - 解锁规则改为完成前一单元/Level 全部课程即解锁；未上线 Level（L4/L5）显示「敬请期待」且不可进入
   - 矮视口下活动区题面/图框/选项自适应收紧，`.content` 与首页、家长验证门、播放器词卡、弹窗遮罩统一纵向滚动兜底
   - 家长中心与复习中心补充返回按钮；音频路径测试适配 approved m4a / draft wav
-- 当前测试 **179 例**（15 文件）；已审核资产 **197 条**（65 图 + 132 音频）
+- 当前测试 **185 例**（15 文件）；已审核资产 **252 条**（68 图 + 184 音频）
+- **字母音（phoneme）Piper 生成**：`scripts/generate-audio.mjs` 对 phoneme 行改用 Piper `[[IPA]]` 音素输入
+  （如 `[[æ]]` → /æ/，避免读成字母名），52 条（26 字母 × 双口音）已全部生成并审核为 m4a；
+  `public/audio` 已无 draft wav（184 条 m4a 全部 approved）
+- **故事页场景图**：新增 `scripts/generate-scenes.mjs`（Twemoji SVG + 原创 SVG 背景拼装 512×512 场景卡）；
+  已生成并审核 3 张 sh 故事页场景图（`img_S01_story_sh_p1~p3_v1.png`），`StoryExplorer` 支持 `pages[].imageId`
+  优先显示场景图、缺失回退 Emoji；`l3-1-1` 故事页已接入
+- **新题型已接入课程**：`l0-1-2` 加入 G22 情景角色扮演；`l1-3-7` 加入 G13 找不同；
+  `l2-1-3` 加入 G18 单词寻宝进阶；`l2-3-2` 加入 G21 单词接龙；
+  `l3-1-1` 加入 G14 故事排序与 G15 绘本互动阅读（并新增课程覆盖测试，保证 6 个新题型均被引用）
+- **双口音开放**：`settings.ts`、`scripts/contentValidation.mjs`、`scripts/validate-assets.mjs`
+  三处 `LAUNCH_ACCENTS` 统一为 `['en-US', 'en-GB']`，设置页英式口音可选
 
 **生产阻塞项（内容/资产生产，人工或后续批次接入）**：
-- G13/G14/G15/G18/G21/G22 组件已就绪，但尚无课程数据引用；G11/G12/G13/G15/G18/G22 需主题场景图
-  与故事分镜插画（12.6：scene-image 约 40 张、story 插画 8 篇）后替换占位渲染
+- G11/G12/G13/G18/G22 仍用词图/Emoji 占位；G15 仅 l3-1-1 故事页有 3 张场景图，后续故事与
+  约 40 张主题场景图可按 `generate-scenes.mjs` 的场景定义继续扩充（12.6：scene-image 约 40 张、story 插画 8 篇）
 - L3 全量（ch/th/ng/ck/qu/连缀/元音组合，约 150 词）→ L4（Magic E/tricky words/短句，约 120 词）
   → L5 原创故事 8 篇（3.7.1：可解码 ≥80%、story_word ≤3/篇、逐句双口音音频）
-- 52 条字母音（phoneme）需真人录制；课程/词汇内容审核 `reviewed` 尚未执行
-- en-GB 音频已生成，但 App 内仍按 `LAUNCH_ACCENTS=['en-US']` 禁用英式口音（待产品决策是否开启）
+- 课程/词汇内容审核 `reviewed` 尚未执行
 
 **验收**：题型统一配置规范 / 难度随阶段递进 / 阅读符合已学拼读范围 / 每项能力均有多种证据
 

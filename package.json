@@ -23,6 +23,8 @@
     "audio:inventory": "node scripts/audio-inventory.mjs",
     "audio:generate": "node scripts/generate-audio.mjs",
     "images:generate": "node scripts/generate-images.mjs",
+    "scenes:generate": "node scripts/generate-scenes.mjs",
+    "content:candidates": "node scripts/build-word-candidates.mjs",
     "check": "npm run typecheck && npm run lint && npm run test && npm run validate:content && npm run validate:assets && npm run lint:decodable"
   },
   "dependencies": {

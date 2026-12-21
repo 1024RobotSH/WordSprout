@@ -5,6 +5,25 @@
 
 ---
 
+## Phase 6.7 全量内容达成（2026-12-21 交付）
+
+### 交付内容
+
+- **规模**：35 单元 / 88 课 / 545 词 / 659 知识点；L0 16 课、L1 30 课、L2 8 课、L3 12 单元 14 课、L4 4 单元 12 课、L5 4 单元 8 篇故事
+- **批次流水线**：`scripts/build-content-batches.mjs` 从 `docs/word-candidates.csv` 生成 `content-batches/words-pool-1.json`、`words-pool-2.json`、`l3-units-batch.json`、`l4-lessons-batch.json`、`l5-stories-batch.json`；`scripts/apply-content-batch.mjs` 支持幂等导入、已有 unit 合并更新、`levelUpdates` 白名单更新与 `--review`
+- **资产**：已审核 1708 条（545 词图 + 19 场景图；572 条内容 × 双口音 m4a）；`generate-audio.mjs` 支持异步并发；`generate-scenes.mjs` 新增 S06–S09；`generate-images.mjs` 支持保留 FE0F 的 Twemoji 回退
+- **内容**：L3 新增 u3-8–u3-12（sh/ch/th/ng/ck 拓展，15 词 + 5 checkpoint）；L4 各 Magic E 单元补至 3 课并融入 ai/ee/oa/ir 长元音词；L5 新增 4 篇原创故事（G15 4 页 + 理解题 + G14/G22，每篇 2 个 story_word，kp:story.s5–s8）
+- **测试**：`npm run check` 通过（15 文件 185 例）；`npm run build` 通过
+
+### 已知问题与待办
+
+- 旧 65 词与旧 55 课仍为未审核（新增 436 词已 reviewed）；`vocabulary.complete` 保持 false（545 词 ≥ 534）
+- 10 个候选词因重复/复数变体规则跳过；`rectangle` 的 `▬` 替换为 `🟦`
+- 真机验收 T01–T11、可用性测试、性能预算测量仍未执行；测试中 canvas getContext 警告未消除
+- README/dev-log 早期章节保留历史数字，以本 Phase 与顶部最近更新为准
+
+---
+
 ## Phase 1 品牌、工程骨架与 iPad 体验（2026-12-17 交付）
 
 ### 交付内容
@@ -564,3 +583,19 @@ L1 30 课完成后 21/26 字母音检查点 → L2 解锁。
 2. G13/G14/G15/G18/G21/G22 尚无课程数据引用，G11/G12/G13/G15/G18/G22 待场景图/故事插画替换；
 3. L3 全量、L4、L5 原创故事内容未生产；课程/词汇 reviewed 审核未执行；
 4. en-GB 音频已就绪但 App 内仍按 LAUNCH_ACCENTS=['en-US'] 禁用英式口音，待产品决策。
+
+### P0 推进（2026-12-21）
+
+- 新题型接入现有课程：l0-1-2 加 G22；l1-3-7 加 G13；l2-1-3 加 G18；l2-3-2 加 G21；l3-1-1 加 G14/G15；
+  新增课程覆盖单测（6 个新题型均被引用），测试增至 185 例。
+- 双口音开放：en-GB 设置可选，三处 LAUNCH_ACCENTS 同步为 ['en-US','en-GB']。
+- 仍待人工：52 条字母音真人录制；场景图与故事插画生产；L3–L5 内容与审核。
+
+### P0 补齐（2026-12-21 续）
+
+- 字母音：`generate-audio.mjs` 对 phoneme 行使用 Piper `[[IPA]]` 音素输入（已验证 `[[æ]]→æ` 等），
+  52 条字母音（26 字母 × en-US/en-GB）已生成并审核为 m4a，清理全部占位 wav；音频 184 条全部 approved。
+- 故事页场景图：新增 `scripts/generate-scenes.mjs`（Twemoji SVG + 原创 SVG 背景，512×512），
+  生成并审核 img_S01_story_sh_p1~p3_v1.png；StoryExplorer 支持 pages[].imageId 优先显示场景图；
+  l3-1-1 故事页已接入；已审核资产 252 条（68 图 + 184 音频）。
+- 仍待后续：G11/G12/G13/G18/G22 主题场景图、L3–L5 内容与审核、课程/词汇 reviewed。

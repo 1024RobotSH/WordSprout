@@ -390,7 +390,9 @@
       "skill": "phonics",
       "title": "字母音 /æ/",
       "level": 1,
-      "prerequisites": ["kp:letter.s.sound"],
+      "prerequisites": [
+        "kp:letter.s.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-18T00:00:00+08:00"
     },
@@ -420,7 +422,9 @@
       "skill": "phonics",
       "title": "字母音 /t/",
       "level": 1,
-      "prerequisites": ["kp:letter.a.sound"],
+      "prerequisites": [
+        "kp:letter.a.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-18T00:00:00+08:00"
     },
@@ -450,7 +454,9 @@
       "skill": "phonics",
       "title": "字母音 /ɪ/",
       "level": 1,
-      "prerequisites": ["kp:letter.t.sound"],
+      "prerequisites": [
+        "kp:letter.t.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-18T00:00:00+08:00"
     },
@@ -480,7 +486,9 @@
       "skill": "phonics",
       "title": "字母音 /p/",
       "level": 1,
-      "prerequisites": ["kp:letter.i.sound"],
+      "prerequisites": [
+        "kp:letter.i.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-18T00:00:00+08:00"
     },
@@ -510,7 +518,9 @@
       "skill": "phonics",
       "title": "字母音 /n/",
       "level": 1,
-      "prerequisites": ["kp:letter.p.sound"],
+      "prerequisites": [
+        "kp:letter.p.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-18T00:00:00+08:00"
     },
@@ -540,7 +550,9 @@
       "skill": "phonics",
       "title": "字母音 /k/（c）",
       "level": 1,
-      "prerequisites": ["kp:letter.n.sound"],
+      "prerequisites": [
+        "kp:letter.n.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -570,7 +582,9 @@
       "skill": "phonics",
       "title": "字母音 /k/（k）",
       "level": 1,
-      "prerequisites": ["kp:letter.c.sound"],
+      "prerequisites": [
+        "kp:letter.c.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -600,7 +614,9 @@
       "skill": "phonics",
       "title": "字母音 /e/",
       "level": 1,
-      "prerequisites": ["kp:letter.k.sound"],
+      "prerequisites": [
+        "kp:letter.k.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -630,7 +646,9 @@
       "skill": "phonics",
       "title": "字母音 /h/",
       "level": 1,
-      "prerequisites": ["kp:letter.e.sound"],
+      "prerequisites": [
+        "kp:letter.e.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -660,7 +678,9 @@
       "skill": "phonics",
       "title": "字母音 /r/",
       "level": 1,
-      "prerequisites": ["kp:letter.h.sound"],
+      "prerequisites": [
+        "kp:letter.h.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -690,7 +710,9 @@
       "skill": "phonics",
       "title": "字母音 /m/",
       "level": 1,
-      "prerequisites": ["kp:letter.r.sound"],
+      "prerequisites": [
+        "kp:letter.r.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -720,7 +742,9 @@
       "skill": "phonics",
       "title": "字母音 /d/",
       "level": 1,
-      "prerequisites": ["kp:letter.m.sound"],
+      "prerequisites": [
+        "kp:letter.m.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -750,7 +774,9 @@
       "skill": "phonics",
       "title": "字母音 /g/",
       "level": 1,
-      "prerequisites": ["kp:letter.d.sound"],
+      "prerequisites": [
+        "kp:letter.d.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -780,7 +806,9 @@
       "skill": "phonics",
       "title": "字母音 /ɒ/",
       "level": 1,
-      "prerequisites": ["kp:letter.g.sound"],
+      "prerequisites": [
+        "kp:letter.g.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -810,7 +838,9 @@
       "skill": "phonics",
       "title": "字母音 /ʌ/",
       "level": 1,
-      "prerequisites": ["kp:letter.o.sound"],
+      "prerequisites": [
+        "kp:letter.o.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -840,7 +870,9 @@
       "skill": "phonics",
       "title": "字母音 /l/",
       "level": 1,
-      "prerequisites": ["kp:letter.u.sound"],
+      "prerequisites": [
+        "kp:letter.u.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -870,7 +902,9 @@
       "skill": "phonics",
       "title": "字母音 /f/",
       "level": 1,
-      "prerequisites": ["kp:letter.l.sound"],
+      "prerequisites": [
+        "kp:letter.l.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -900,7 +934,9 @@
       "skill": "phonics",
       "title": "字母音 /b/",
       "level": 1,
-      "prerequisites": ["kp:letter.f.sound"],
+      "prerequisites": [
+        "kp:letter.f.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -930,7 +966,9 @@
       "skill": "phonics",
       "title": "字母音 /dʒ/",
       "level": 1,
-      "prerequisites": ["kp:letter.b.sound"],
+      "prerequisites": [
+        "kp:letter.b.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -960,7 +998,9 @@
       "skill": "phonics",
       "title": "字母音 /kw/（q）",
       "level": 1,
-      "prerequisites": ["kp:letter.j.sound"],
+      "prerequisites": [
+        "kp:letter.j.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -990,7 +1030,9 @@
       "skill": "phonics",
       "title": "字母音 /v/",
       "level": 1,
-      "prerequisites": ["kp:letter.q.sound"],
+      "prerequisites": [
+        "kp:letter.q.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -1020,7 +1062,9 @@
       "skill": "phonics",
       "title": "字母音 /w/",
       "level": 1,
-      "prerequisites": ["kp:letter.v.sound"],
+      "prerequisites": [
+        "kp:letter.v.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -1050,7 +1094,9 @@
       "skill": "phonics",
       "title": "字母音 /ks/",
       "level": 1,
-      "prerequisites": ["kp:letter.w.sound"],
+      "prerequisites": [
+        "kp:letter.w.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -1080,7 +1126,9 @@
       "skill": "phonics",
       "title": "字母音 /j/（y）",
       "level": 1,
-      "prerequisites": ["kp:letter.x.sound"],
+      "prerequisites": [
+        "kp:letter.x.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -1110,7 +1158,9 @@
       "skill": "phonics",
       "title": "字母音 /z/",
       "level": 1,
-      "prerequisites": ["kp:letter.y.sound"],
+      "prerequisites": [
+        "kp:letter.y.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -1140,7 +1190,9 @@
       "skill": "listening",
       "title": "听懂 sun",
       "level": 1,
-      "prerequisites": ["kp:letter.s.sound"],
+      "prerequisites": [
+        "kp:letter.s.sound"
+      ],
       "checkpoint": false,
       "refId": "word_sun",
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1151,7 +1203,9 @@
       "skill": "listening",
       "title": "听懂 ant",
       "level": 1,
-      "prerequisites": ["kp:letter.a.sound"],
+      "prerequisites": [
+        "kp:letter.a.sound"
+      ],
       "checkpoint": false,
       "refId": "word_ant",
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1162,7 +1216,9 @@
       "skill": "listening",
       "title": "听懂 tap",
       "level": 1,
-      "prerequisites": ["kp:letter.t.sound"],
+      "prerequisites": [
+        "kp:letter.t.sound"
+      ],
       "checkpoint": false,
       "refId": "word_tap",
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1173,7 +1229,9 @@
       "skill": "listening",
       "title": "听懂 ink",
       "level": 1,
-      "prerequisites": ["kp:letter.i.sound"],
+      "prerequisites": [
+        "kp:letter.i.sound"
+      ],
       "checkpoint": false,
       "refId": "word_ink",
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1184,7 +1242,9 @@
       "skill": "listening",
       "title": "听懂 pin",
       "level": 1,
-      "prerequisites": ["kp:letter.p.sound"],
+      "prerequisites": [
+        "kp:letter.p.sound"
+      ],
       "checkpoint": false,
       "refId": "word_pin",
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1195,7 +1255,9 @@
       "skill": "listening",
       "title": "听懂 nap",
       "level": 1,
-      "prerequisites": ["kp:letter.n.sound"],
+      "prerequisites": [
+        "kp:letter.n.sound"
+      ],
       "checkpoint": false,
       "refId": "word_nap",
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1206,7 +1268,9 @@
       "skill": "listening",
       "title": "听懂 kid",
       "level": 1,
-      "prerequisites": ["kp:letter.k.sound"],
+      "prerequisites": [
+        "kp:letter.k.sound"
+      ],
       "checkpoint": false,
       "refId": "word_kid",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1217,7 +1281,10 @@
       "skill": "listening",
       "title": "听懂 hen",
       "level": 1,
-      "prerequisites": ["kp:letter.h.sound", "kp:letter.e.sound"],
+      "prerequisites": [
+        "kp:letter.h.sound",
+        "kp:letter.e.sound"
+      ],
       "checkpoint": false,
       "refId": "word_hen",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1228,7 +1295,9 @@
       "skill": "listening",
       "title": "听懂 map",
       "level": 1,
-      "prerequisites": ["kp:letter.m.sound"],
+      "prerequisites": [
+        "kp:letter.m.sound"
+      ],
       "checkpoint": false,
       "refId": "word_map",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1239,7 +1308,9 @@
       "skill": "listening",
       "title": "听懂 hat",
       "level": 1,
-      "prerequisites": ["kp:letter.h.sound"],
+      "prerequisites": [
+        "kp:letter.h.sound"
+      ],
       "checkpoint": false,
       "refId": "word_hat",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1250,7 +1321,11 @@
       "skill": "listening",
       "title": "听懂 ten",
       "level": 2,
-      "prerequisites": ["kp:letter.t.sound", "kp:letter.e.sound", "kp:letter.n.sound"],
+      "prerequisites": [
+        "kp:letter.t.sound",
+        "kp:letter.e.sound",
+        "kp:letter.n.sound"
+      ],
       "checkpoint": false,
       "refId": "word_ten",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1261,7 +1336,9 @@
       "skill": "listening",
       "title": "听懂 log",
       "level": 1,
-      "prerequisites": ["kp:letter.o.sound"],
+      "prerequisites": [
+        "kp:letter.o.sound"
+      ],
       "checkpoint": false,
       "refId": "word_log",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1272,7 +1349,9 @@
       "skill": "listening",
       "title": "听懂 leg",
       "level": 1,
-      "prerequisites": ["kp:letter.l.sound"],
+      "prerequisites": [
+        "kp:letter.l.sound"
+      ],
       "checkpoint": false,
       "refId": "word_leg",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1283,7 +1362,9 @@
       "skill": "listening",
       "title": "听懂 bus",
       "level": 1,
-      "prerequisites": ["kp:letter.b.sound"],
+      "prerequisites": [
+        "kp:letter.b.sound"
+      ],
       "checkpoint": false,
       "refId": "word_bus",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1294,7 +1375,11 @@
       "skill": "listening",
       "title": "听懂 pot",
       "level": 2,
-      "prerequisites": ["kp:letter.p.sound", "kp:letter.o.sound", "kp:letter.t.sound"],
+      "prerequisites": [
+        "kp:letter.p.sound",
+        "kp:letter.o.sound",
+        "kp:letter.t.sound"
+      ],
       "checkpoint": false,
       "refId": "word_pot",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1305,7 +1390,11 @@
       "skill": "listening",
       "title": "听懂 cup",
       "level": 2,
-      "prerequisites": ["kp:letter.c.sound", "kp:letter.u.sound", "kp:letter.p.sound"],
+      "prerequisites": [
+        "kp:letter.c.sound",
+        "kp:letter.u.sound",
+        "kp:letter.p.sound"
+      ],
       "checkpoint": false,
       "refId": "word_cup",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1316,7 +1405,11 @@
       "skill": "listening",
       "title": "听懂 nut",
       "level": 2,
-      "prerequisites": ["kp:letter.n.sound", "kp:letter.u.sound", "kp:letter.t.sound"],
+      "prerequisites": [
+        "kp:letter.n.sound",
+        "kp:letter.u.sound",
+        "kp:letter.t.sound"
+      ],
       "checkpoint": false,
       "refId": "word_nut",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1327,7 +1420,9 @@
       "skill": "listening",
       "title": "听懂 juice",
       "level": 1,
-      "prerequisites": ["kp:letter.j.sound"],
+      "prerequisites": [
+        "kp:letter.j.sound"
+      ],
       "checkpoint": false,
       "refId": "word_juice",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1338,7 +1433,9 @@
       "skill": "listening",
       "title": "听懂 queen",
       "level": 1,
-      "prerequisites": ["kp:letter.q.sound"],
+      "prerequisites": [
+        "kp:letter.q.sound"
+      ],
       "checkpoint": false,
       "refId": "word_queen",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1349,7 +1446,9 @@
       "skill": "listening",
       "title": "听懂 van",
       "level": 1,
-      "prerequisites": ["kp:letter.v.sound"],
+      "prerequisites": [
+        "kp:letter.v.sound"
+      ],
       "checkpoint": false,
       "refId": "word_van",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1360,7 +1459,9 @@
       "skill": "listening",
       "title": "听懂 whale",
       "level": 1,
-      "prerequisites": ["kp:letter.w.sound"],
+      "prerequisites": [
+        "kp:letter.w.sound"
+      ],
       "checkpoint": false,
       "refId": "word_whale",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1371,7 +1472,9 @@
       "skill": "listening",
       "title": "听懂 fox",
       "level": 1,
-      "prerequisites": ["kp:letter.x.sound"],
+      "prerequisites": [
+        "kp:letter.x.sound"
+      ],
       "checkpoint": false,
       "refId": "word_fox",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1382,7 +1485,9 @@
       "skill": "listening",
       "title": "听懂 yo-yo",
       "level": 1,
-      "prerequisites": ["kp:letter.y.sound"],
+      "prerequisites": [
+        "kp:letter.y.sound"
+      ],
       "checkpoint": false,
       "refId": "word_yo_yo",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1393,7 +1498,9 @@
       "skill": "listening",
       "title": "听懂 zebra",
       "level": 1,
-      "prerequisites": ["kp:letter.z.sound"],
+      "prerequisites": [
+        "kp:letter.z.sound"
+      ],
       "checkpoint": false,
       "refId": "word_zebra",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1404,7 +1511,9 @@
       "skill": "phonics",
       "title": "二合字母 sh /ʃ/",
       "level": 3,
-      "prerequisites": ["kp:phonics.cvc"],
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -1414,7 +1523,9 @@
       "skill": "listening",
       "title": "听懂 ship",
       "level": 3,
-      "prerequisites": ["kp:phonics.digraph.sh"],
+      "prerequisites": [
+        "kp:phonics.digraph.sh"
+      ],
       "checkpoint": false,
       "refId": "word_ship",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1425,7 +1536,9 @@
       "skill": "listening",
       "title": "听懂 shop",
       "level": 3,
-      "prerequisites": ["kp:phonics.digraph.sh"],
+      "prerequisites": [
+        "kp:phonics.digraph.sh"
+      ],
       "checkpoint": false,
       "refId": "word_shop",
       "updatedAt": "2026-12-19T00:00:00+08:00"
@@ -1437,8 +1550,12 @@
       "title": "CVC 拼读（辅音-元音-辅音）",
       "level": 2,
       "prerequisites": [
-        "kp:letter.s.sound", "kp:letter.a.sound", "kp:letter.t.sound",
-        "kp:letter.i.sound", "kp:letter.p.sound", "kp:letter.n.sound"
+        "kp:letter.s.sound",
+        "kp:letter.a.sound",
+        "kp:letter.t.sound",
+        "kp:letter.i.sound",
+        "kp:letter.p.sound",
+        "kp:letter.n.sound"
       ],
       "checkpoint": true,
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1449,7 +1566,9 @@
       "skill": "phonics",
       "title": "短元音 a /æ/",
       "level": 2,
-      "prerequisites": ["kp:letter.a.sound"],
+      "prerequisites": [
+        "kp:letter.a.sound"
+      ],
       "checkpoint": false,
       "updatedAt": "2026-12-18T00:00:00+08:00"
     },
@@ -1459,7 +1578,9 @@
       "skill": "phonics",
       "title": "短元音 i /ɪ/",
       "level": 2,
-      "prerequisites": ["kp:letter.i.sound"],
+      "prerequisites": [
+        "kp:letter.i.sound"
+      ],
       "checkpoint": false,
       "updatedAt": "2026-12-18T00:00:00+08:00"
     },
@@ -1469,7 +1590,9 @@
       "skill": "phonics",
       "title": "短元音 e /e/",
       "level": 2,
-      "prerequisites": ["kp:letter.e.sound"],
+      "prerequisites": [
+        "kp:letter.e.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -1479,7 +1602,9 @@
       "skill": "phonics",
       "title": "短元音 o /ɒ/",
       "level": 2,
-      "prerequisites": ["kp:letter.o.sound"],
+      "prerequisites": [
+        "kp:letter.o.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -1489,7 +1614,9 @@
       "skill": "phonics",
       "title": "短元音 u /ʌ/",
       "level": 2,
-      "prerequisites": ["kp:letter.u.sound"],
+      "prerequisites": [
+        "kp:letter.u.sound"
+      ],
       "checkpoint": true,
       "updatedAt": "2026-12-19T00:00:00+08:00"
     },
@@ -1499,7 +1626,9 @@
       "skill": "phonological",
       "title": "音素合成（blending）",
       "level": 2,
-      "prerequisites": ["kp:phonics.cvc"],
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
       "checkpoint": false,
       "updatedAt": "2026-12-18T00:00:00+08:00"
     },
@@ -1509,7 +1638,9 @@
       "skill": "phonological",
       "title": "音素拆分（segmenting）",
       "level": 2,
-      "prerequisites": ["kp:phonemic.blend"],
+      "prerequisites": [
+        "kp:phonemic.blend"
+      ],
       "checkpoint": false,
       "updatedAt": "2026-12-18T00:00:00+08:00"
     },
@@ -1519,7 +1650,9 @@
       "skill": "phonological",
       "title": "首音识别（onset）",
       "level": 2,
-      "prerequisites": ["kp:letter.s.sound"],
+      "prerequisites": [
+        "kp:letter.s.sound"
+      ],
       "checkpoint": false,
       "updatedAt": "2026-12-18T00:00:00+08:00"
     },
@@ -1529,7 +1662,11 @@
       "skill": "listening",
       "title": "听懂 sat",
       "level": 2,
-      "prerequisites": ["kp:letter.s.sound", "kp:letter.a.sound", "kp:letter.t.sound"],
+      "prerequisites": [
+        "kp:letter.s.sound",
+        "kp:letter.a.sound",
+        "kp:letter.t.sound"
+      ],
       "checkpoint": false,
       "refId": "word_sat",
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1540,7 +1677,11 @@
       "skill": "listening",
       "title": "听懂 pat",
       "level": 2,
-      "prerequisites": ["kp:letter.p.sound", "kp:letter.a.sound", "kp:letter.t.sound"],
+      "prerequisites": [
+        "kp:letter.p.sound",
+        "kp:letter.a.sound",
+        "kp:letter.t.sound"
+      ],
       "checkpoint": false,
       "refId": "word_pat",
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1551,7 +1692,11 @@
       "skill": "listening",
       "title": "听懂 pan",
       "level": 2,
-      "prerequisites": ["kp:letter.p.sound", "kp:letter.a.sound", "kp:letter.n.sound"],
+      "prerequisites": [
+        "kp:letter.p.sound",
+        "kp:letter.a.sound",
+        "kp:letter.n.sound"
+      ],
       "checkpoint": false,
       "refId": "word_pan",
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1562,7 +1707,11 @@
       "skill": "listening",
       "title": "听懂 sit",
       "level": 2,
-      "prerequisites": ["kp:letter.s.sound", "kp:letter.i.sound", "kp:letter.t.sound"],
+      "prerequisites": [
+        "kp:letter.s.sound",
+        "kp:letter.i.sound",
+        "kp:letter.t.sound"
+      ],
       "checkpoint": false,
       "refId": "word_sit",
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1573,7 +1722,11 @@
       "skill": "listening",
       "title": "听懂 sip",
       "level": 2,
-      "prerequisites": ["kp:letter.s.sound", "kp:letter.i.sound", "kp:letter.p.sound"],
+      "prerequisites": [
+        "kp:letter.s.sound",
+        "kp:letter.i.sound",
+        "kp:letter.p.sound"
+      ],
       "checkpoint": false,
       "refId": "word_sip",
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1584,7 +1737,11 @@
       "skill": "listening",
       "title": "听懂 tin",
       "level": 2,
-      "prerequisites": ["kp:letter.t.sound", "kp:letter.i.sound", "kp:letter.n.sound"],
+      "prerequisites": [
+        "kp:letter.t.sound",
+        "kp:letter.i.sound",
+        "kp:letter.n.sound"
+      ],
       "checkpoint": false,
       "refId": "word_tin",
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1595,7 +1752,11 @@
       "skill": "listening",
       "title": "听懂 nip",
       "level": 2,
-      "prerequisites": ["kp:letter.n.sound", "kp:letter.i.sound", "kp:letter.p.sound"],
+      "prerequisites": [
+        "kp:letter.n.sound",
+        "kp:letter.i.sound",
+        "kp:letter.p.sound"
+      ],
       "checkpoint": false,
       "refId": "word_nip",
       "updatedAt": "2026-12-18T00:00:00+08:00"
@@ -1619,6 +1780,5911 @@
       "prerequisites": [],
       "checkpoint": false,
       "updatedAt": "2026-12-17T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.digraph.ch",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 ch /tʃ/",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.cvc",
+        "kp:phonics.digraph.sh"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.digraph.th",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 th /θ/",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.cvc",
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.digraph.ng",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 ng /ŋ/",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.cvc",
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.digraph.ck",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 ck /k/",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.cvc",
+        "kp:phonics.digraph.ng"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.digraph.qu",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 qu /kw/",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.cvc",
+        "kp:phonics.digraph.ck"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.blend",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "辅音连缀 st / fr / cr",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.cvc",
+        "kp:phonics.digraph.qu"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.magic_e_a",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "Magic E：a_e /eɪ/",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.cvc",
+        "kp:phonics.short_a"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.magic_e_i",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "Magic E：i_e /aɪ/",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.cvc",
+        "kp:phonics.short_i"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.magic_e_o",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "Magic E：o_e /əʊ/",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.cvc",
+        "kp:phonics.short_o"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.magic_e_u",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "Magic E：u_e /juː/",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.cvc",
+        "kp:phonics.short_u"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:story.s1",
+      "domain": "story",
+      "skill": "reading",
+      "title": "绘本阅读：小鸭与小青蛙（pond / splash）",
+      "level": 5,
+      "prerequisites": [
+        "kp:phonics.digraph.sh",
+        "kp:phonics.digraph.ck",
+        "kp:phonics.blend"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:story.s2",
+      "domain": "story",
+      "skill": "reading",
+      "title": "绘本阅读：给女王的蛋糕（bake / yummy）",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s1",
+        "kp:phonics.magic_e_a",
+        "kp:phonics.digraph.ng"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:story.s3",
+      "domain": "story",
+      "skill": "reading",
+      "title": "绘本阅读：公园骑行（park / smile）",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s2",
+        "kp:phonics.magic_e_i"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:story.s4",
+      "domain": "story",
+      "skill": "reading",
+      "title": "绘本阅读：小狗回家（tired / garden）",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s3",
+        "kp:phonics.magic_e_o",
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_chick",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chick",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_chick",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cheese",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cheese",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_cheese",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_chair",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chair",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_chair",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_thumb",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 thumb",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_thumb",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tooth",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tooth",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_tooth",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bath",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bath",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_bath",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_ring",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 ring",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng"
+      ],
+      "checkpoint": false,
+      "refId": "word_ring",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_king",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 king",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng"
+      ],
+      "checkpoint": false,
+      "refId": "word_king",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_song",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 song",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng"
+      ],
+      "checkpoint": false,
+      "refId": "word_song",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_duck",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 duck",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck"
+      ],
+      "checkpoint": false,
+      "refId": "word_duck",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_sock",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sock",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck"
+      ],
+      "checkpoint": false,
+      "refId": "word_sock",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_clock",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 clock",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck"
+      ],
+      "checkpoint": false,
+      "refId": "word_clock",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_quick",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 quick",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.qu"
+      ],
+      "checkpoint": false,
+      "refId": "word_quick",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_quilt",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 quilt",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.qu"
+      ],
+      "checkpoint": false,
+      "refId": "word_quilt",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_quiz",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 quiz",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.qu"
+      ],
+      "checkpoint": false,
+      "refId": "word_quiz",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_stop",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 stop",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.blend"
+      ],
+      "checkpoint": false,
+      "refId": "word_stop",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_frog",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 frog",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.blend"
+      ],
+      "checkpoint": false,
+      "refId": "word_frog",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_crab",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 crab",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.blend"
+      ],
+      "checkpoint": false,
+      "refId": "word_crab",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cake",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cake",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "checkpoint": false,
+      "refId": "word_cake",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_name",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 name",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "checkpoint": false,
+      "refId": "word_name",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_gate",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 gate",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "checkpoint": false,
+      "refId": "word_gate",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bike",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bike",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_i"
+      ],
+      "checkpoint": false,
+      "refId": "word_bike",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_kite",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 kite",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_i"
+      ],
+      "checkpoint": false,
+      "refId": "word_kite",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_five",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 five",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_i"
+      ],
+      "checkpoint": false,
+      "refId": "word_five",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_home",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 home",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": false,
+      "refId": "word_home",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_rose",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rose",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": false,
+      "refId": "word_rose",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bone",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bone",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": false,
+      "refId": "word_bone",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cube",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cube",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": false,
+      "refId": "word_cube",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cute",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cute",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": false,
+      "refId": "word_cute",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tube",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tube",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": false,
+      "refId": "word_tube",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pond",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 pond",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s1"
+      ],
+      "checkpoint": false,
+      "refId": "word_pond",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_splash",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 splash",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s1"
+      ],
+      "checkpoint": false,
+      "refId": "word_splash",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bake",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 bake",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s2"
+      ],
+      "checkpoint": false,
+      "refId": "word_bake",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_yummy",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 yummy",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s2"
+      ],
+      "checkpoint": false,
+      "refId": "word_yummy",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_park",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 park",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s3"
+      ],
+      "checkpoint": false,
+      "refId": "word_park",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_smile",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 smile",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s3"
+      ],
+      "checkpoint": false,
+      "refId": "word_smile",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tired",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 tired",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s4"
+      ],
+      "checkpoint": false,
+      "refId": "word_tired",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_garden",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 garden",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s4"
+      ],
+      "checkpoint": false,
+      "refId": "word_garden",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_chip",
+      "domain": "word",
+      "skill": "reading",
+      "title": "认读 chip",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_chip",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_lunch",
+      "domain": "word",
+      "skill": "reading",
+      "title": "认读 lunch",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_lunch",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_peach",
+      "domain": "word",
+      "skill": "reading",
+      "title": "认读 peach",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_peach",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_thin",
+      "domain": "word",
+      "skill": "reading",
+      "title": "认读 thin",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_thin",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_thick",
+      "domain": "word",
+      "skill": "reading",
+      "title": "认读 thick",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_thick",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_path",
+      "domain": "word",
+      "skill": "reading",
+      "title": "认读 path",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_path",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hi",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hi",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hi",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_good_morning",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 good morning",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_good_morning",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_good_night",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 good night",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_good_night",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_sorry",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sorry",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sorry",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_welcome",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 welcome",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_welcome",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_goodbye",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 goodbye",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_goodbye",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_excuse_me",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 excuse me",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_excuse_me",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_yes",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 yes",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_yes",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_no",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 no",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_no",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_ruler",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 ruler",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_ruler",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_eraser",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 eraser",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_eraser",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_crayon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 crayon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_crayon",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_glue",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 glue",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_glue",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_scissors",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 scissors",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_scissors",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_notebook",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 notebook",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_notebook",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_school_bag",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 school bag",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_school_bag",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_desk",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 desk",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_desk",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_blackboard",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 blackboard",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_blackboard",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_orange",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 orange",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_orange",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_purple",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 purple",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_purple",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pink",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pink",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pink",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_brown",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 brown",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_brown",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_black",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 black",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_black",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_white",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 white",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_white",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_gray",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 gray",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_gray",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_circle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 circle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_circle",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_square",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 square",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_square",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_triangle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 triangle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_triangle",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_star",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 star",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_star",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_heart",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 heart",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_heart",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_rectangle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rectangle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rectangle",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_diamond",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 diamond",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_diamond",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_sunny",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sunny",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sunny",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_rainy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rainy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rainy",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_windy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 windy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_windy",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cloudy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cloudy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cloudy",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_snowy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 snowy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_snowy",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hot",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hot",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hot",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cold",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cold",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cold",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_rainbow",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rainbow",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rainbow",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_six",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 six",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_six",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_seven",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 seven",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_seven",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_eight",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 eight",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_eight",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_nine",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 nine",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_nine",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_zero",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 zero",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_zero",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hundred",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hundred",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hundred",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_morning",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 morning",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_morning",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_afternoon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 afternoon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_afternoon",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_evening",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 evening",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_evening",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_night",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 night",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_night",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_today",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 today",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_today",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tomorrow",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tomorrow",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tomorrow",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_yesterday",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 yesterday",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_yesterday",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_week",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 week",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_week",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pig",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pig",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pig",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cow",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cow",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cow",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_sheep",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sheep",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sheep",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_horse",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 horse",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_horse",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_lion",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lion",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_lion",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tiger",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tiger",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tiger",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_monkey",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 monkey",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_monkey",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_elephant",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 elephant",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_elephant",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_rabbit",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rabbit",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rabbit",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bear",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bear",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bear",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_panda",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 panda",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_panda",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_turtle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 turtle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_turtle",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_snake",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 snake",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_snake",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bee",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bee",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bee",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_butterfly",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 butterfly",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_butterfly",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_spider",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 spider",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_spider",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_owl",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 owl",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_owl",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_worm",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 worm",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_worm",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_ladybug",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 ladybug",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_ladybug",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pear",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pear",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pear",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_grape",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 grape",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_grape",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_watermelon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 watermelon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_watermelon",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_strawberry",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 strawberry",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_strawberry",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_lemon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lemon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_lemon",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cherry",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cherry",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cherry",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pineapple",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pineapple",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pineapple",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_mango",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mango",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_mango",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_coconut",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 coconut",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_coconut",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_carrot",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 carrot",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_carrot",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tomato",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tomato",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tomato",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_potato",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 potato",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_potato",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_onion",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 onion",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_onion",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_corn",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 corn",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_corn",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_mushroom",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mushroom",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_mushroom",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_broccoli",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 broccoli",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_broccoli",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cucumber",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cucumber",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cucumber",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pepper",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pepper",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pepper",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pumpkin",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pumpkin",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pumpkin",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bread",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bread",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bread",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_rice",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rice",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rice",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_noodles",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 noodles",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_noodles",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cookie",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cookie",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cookie",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_ice_cream",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 ice cream",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_ice_cream",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_water",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 water",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_water",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tea",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tea",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tea",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_coffee",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 coffee",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_coffee",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_meat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 meat",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_meat",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_soup",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 soup",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_soup",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_candy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 candy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_candy",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_chocolate",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chocolate",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_chocolate",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pizza",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pizza",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pizza",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_car",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 car",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_car",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_train",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 train",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_train",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_plane",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 plane",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_plane",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_boat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 boat",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_boat",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_truck",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 truck",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_truck",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_taxi",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 taxi",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_taxi",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_helicopter",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 helicopter",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_helicopter",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_rocket",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rocket",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rocket",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_subway",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 subway",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_subway",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_grandma",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 grandma",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_grandma",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_grandpa",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 grandpa",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_grandpa",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_brother",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 brother",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_brother",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_friend",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 friend",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_friend",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_teacher",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 teacher",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_teacher",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_doctor",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 doctor",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_doctor",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_nurse",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 nurse",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_nurse",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_police_officer",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 police officer",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_police_officer",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_farmer",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 farmer",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_farmer",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cook",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cook",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cook",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hand",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hand",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hand",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_foot",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 foot",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_foot",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_mouth",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mouth",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_mouth",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hair",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hair",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hair",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_arm",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 arm",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_arm",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_finger",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 finger",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_finger",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_knee",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 knee",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_knee",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_back",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 back",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_back",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_face",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 face",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_face",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_shirt",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 shirt",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_shirt",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_dress",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dress",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_dress",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_shoes",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 shoes",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_shoes",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_coat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 coat",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_coat",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pants",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pants",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pants",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_skirt",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 skirt",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_skirt",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_scarf",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 scarf",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_scarf",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_gloves",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 gloves",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_gloves",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_glasses",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 glasses",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_glasses",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_ball",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 ball",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_ball",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_doll",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 doll",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_doll",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_blocks",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 blocks",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_blocks",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_robot",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 robot",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_robot",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_balloon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 balloon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_balloon",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_puzzle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 puzzle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_puzzle",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_teddy_bear",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 teddy bear",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_teddy_bear",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_car_toy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 car toy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_car_toy",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_drum",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 drum",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_drum",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_plate",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 plate",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_plate",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bowl",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bowl",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bowl",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_spoon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 spoon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_spoon",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_fork",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fork",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_fork",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_knife",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 knife",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_knife",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bottle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bottle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bottle",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tree",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tree",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tree",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_flower",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 flower",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_flower",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_grass",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 grass",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_grass",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_leaf",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 leaf",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_leaf",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_mountain",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mountain",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_mountain",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_river",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 river",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_river",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_sea",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sea",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sea",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_moon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 moon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_moon",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cloud",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cloud",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cloud",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_fire",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fire",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_fire",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_stone",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 stone",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_stone",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_sand",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sand",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sand",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_school",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 school",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_school",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_zoo",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 zoo",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_zoo",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hospital",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hospital",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hospital",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_library",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 library",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_library",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_playground",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 playground",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_playground",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_restaurant",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 restaurant",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_restaurant",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_farm",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 farm",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_farm",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_beach",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 beach",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_beach",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_museum",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 museum",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_museum",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_run",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 run",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_run",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_walk",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 walk",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_walk",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_jump",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 jump",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_jump",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_swim",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 swim",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_swim",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_fly",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fly",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_fly",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_eat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 eat",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_eat",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_drink",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 drink",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_drink",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_sleep",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sleep",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sleep",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_read",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 read",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_read",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_write",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 write",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_write",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_draw",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 draw",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_draw",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_sing",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sing",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sing",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_dance",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dance",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_dance",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_play",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 play",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_play",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_clap",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 clap",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_clap",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_listen",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 listen",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_listen",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_look",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 look",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_look",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_open",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 open",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_open",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_close",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 close",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_close",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bed",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bed",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bed",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_sofa",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sofa",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sofa",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_door",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 door",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_door",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_window",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 window",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_window",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_table",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 table",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_table",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_lamp",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lamp",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_lamp",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_mirror",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mirror",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_mirror",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_toilet",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 toilet",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_toilet",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_key",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 key",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_key",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_happy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 happy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_happy",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_sad",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sad",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sad",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_angry",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 angry",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_angry",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hungry",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hungry",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hungry",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_thirsty",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 thirsty",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_thirsty",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_afraid",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 afraid",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_afraid",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_surprised",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 surprised",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_surprised",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_excited",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 excited",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_excited",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_calm",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 calm",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_calm",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_big",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 big",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_big",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_small",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 small",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_small",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_long",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 long",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_long",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_short",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 short",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_short",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tall",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tall",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tall",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_fast",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fast",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_fast",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_slow",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 slow",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_slow",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_new",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 new",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_new",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_old",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 old",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_old",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_clean",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 clean",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_clean",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_dirty",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dirty",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_dirty",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_soft",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 soft",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_soft",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hard",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hard",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hard",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_in",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 in",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_in",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_on",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 on",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_on",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_under",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 under",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_under",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_behind",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 behind",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_behind",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_in_front_of",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 in front of",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_in_front_of",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_next_to",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 next to",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_next_to",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_between",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 between",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_between",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_up",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 up",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_up",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_down",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 down",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_down",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_here",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 here",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_here",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_there",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 there",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_there",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_class",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 class",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_class",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_lesson",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lesson",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_lesson",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_homework",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 homework",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_homework",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_test",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 test",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_test",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_library_book",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 library book",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_library_book",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pencil_case",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pencil case",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pencil_case",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_teacher_desk",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 teacher desk",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_teacher_desk",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_playtime",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 playtime",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_playtime",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_rule",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rule",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rule",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_football",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 football",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_football",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_basketball",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 basketball",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_basketball",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tennis",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tennis",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tennis",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_baseball",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 baseball",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_baseball",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_volleyball",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 volleyball",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_volleyball",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_swimming",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 swimming",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_swimming",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_running",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 running",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_running",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cycling",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cycling",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cycling",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_skating",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 skating",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_skating",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_climbing",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 climbing",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_climbing",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_birthday",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 birthday",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_birthday",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_party",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 party",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_party",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_gift",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 gift",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_gift",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_candle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 candle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_candle",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_card",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 card",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_card",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_firework",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 firework",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_firework",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_dragon_boat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dragon boat",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_dragon_boat",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_mooncake",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mooncake",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_mooncake",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_christmas",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 Christmas",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_christmas",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_new_year",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 New Year",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_new_year",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bat",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_bat",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_mat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mat",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_mat",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_fan",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fan",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_fan",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_can",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 can",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_can",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_man",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 man",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_man",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tag",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tag",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_tag",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_mad",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mad",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_mad",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tip",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tip",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_tip",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_dip",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dip",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_dip",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_dig",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dig",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_dig",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_lid",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lid",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_lid",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hid",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hid",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_hid",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bin",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bin",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_bin",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_fin",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fin",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_fin",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_win",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 win",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_win",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_peg",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 peg",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_peg",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_men",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 men",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_men",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_net",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 net",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_net",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_wet",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 wet",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_wet",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_jet",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 jet",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_jet",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pet",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pet",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_pet",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_get",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 get",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_get",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_dot",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dot",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_dot",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_lot",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lot",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_lot",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_top",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 top",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_top",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_mop",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mop",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_mop",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hop",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hop",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_hop",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pop",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pop",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_pop",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_box",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 box",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_box",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_nod",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 nod",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_nod",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_rod",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rod",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_rod",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_cut",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cut",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_cut",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hut",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hut",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_hut",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_fun",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fun",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_fun",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_gun",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 gun",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_gun",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bun",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bun",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_bun",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_mud",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mud",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_mud",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bug",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bug",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_bug",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_rug",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rug",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_rug",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_chop",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chop",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_chop",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_chin",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chin",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_chin",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_chess",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chess",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_chess",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_chest",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chest",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_chest",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_much",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 much",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_much",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_rich",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rich",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_rich",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_such",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 such",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_such",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_chat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chat",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_chat",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_dish",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dish",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_dish",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_wish",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 wish",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_wish",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_wash",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 wash",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_wash",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_shell",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 shell",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh"
+      ],
+      "checkpoint": false,
+      "refId": "word_shell",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_brush",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 brush",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh"
+      ],
+      "checkpoint": false,
+      "refId": "word_brush",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_flash",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 flash",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh"
+      ],
+      "checkpoint": false,
+      "refId": "word_flash",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_crash",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 crash",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh"
+      ],
+      "checkpoint": false,
+      "refId": "word_crash",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_moth",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 moth",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_moth",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_math",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 math",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_math",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_this",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 this",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_this",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_that",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 that",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_that",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_then",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 then",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_then",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_them",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 them",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_them",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_with",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 with",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_with",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_wing",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 wing",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_wing",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bang",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bang",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_bang",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hang",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hang",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng"
+      ],
+      "checkpoint": false,
+      "refId": "word_hang",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_thing",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 thing",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng"
+      ],
+      "checkpoint": false,
+      "refId": "word_thing",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_spring",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 spring",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_spring",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_lock",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lock",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_lock",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_kick",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 kick",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_kick",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pack",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pack",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_pack",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_neck",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 neck",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck"
+      ],
+      "checkpoint": false,
+      "refId": "word_neck",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_sick",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sick",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck"
+      ],
+      "checkpoint": false,
+      "refId": "word_sick",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_pick",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pick",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck"
+      ],
+      "checkpoint": false,
+      "refId": "word_pick",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_quit",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 quit",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.qu"
+      ],
+      "checkpoint": false,
+      "refId": "word_quit",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_squid",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 squid",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.qu"
+      ],
+      "checkpoint": false,
+      "refId": "word_squid",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_quest",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 quest",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.qu"
+      ],
+      "checkpoint": false,
+      "refId": "word_quest",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_liquid",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 liquid",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.qu"
+      ],
+      "checkpoint": false,
+      "refId": "word_liquid",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_step",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 step",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.blend"
+      ],
+      "checkpoint": false,
+      "refId": "word_step",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_trip",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 trip",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.blend"
+      ],
+      "checkpoint": false,
+      "refId": "word_trip",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_flag",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 flag",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.blend"
+      ],
+      "checkpoint": false,
+      "refId": "word_flag",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_spin",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 spin",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.blend"
+      ],
+      "checkpoint": false,
+      "refId": "word_spin",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_plan",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 plan",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.blend"
+      ],
+      "checkpoint": false,
+      "refId": "word_plan",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_lake",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lake",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "checkpoint": false,
+      "refId": "word_lake",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_game",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 game",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "checkpoint": false,
+      "refId": "word_game",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_make",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 make",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "checkpoint": false,
+      "refId": "word_make",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_late",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 late",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "checkpoint": false,
+      "refId": "word_late",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_line",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 line",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_i"
+      ],
+      "checkpoint": false,
+      "refId": "word_line",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_time",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 time",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_i"
+      ],
+      "checkpoint": false,
+      "refId": "word_time",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_nice",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 nice",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_i"
+      ],
+      "checkpoint": false,
+      "refId": "word_nice",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_slide",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 slide",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_i"
+      ],
+      "checkpoint": false,
+      "refId": "word_slide",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_rope",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rope",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": false,
+      "refId": "word_rope",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_note",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 note",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": false,
+      "refId": "word_note",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hole",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hole",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": false,
+      "refId": "word_hole",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_hope",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hope",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": false,
+      "refId": "word_hope",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_june",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 June",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": false,
+      "refId": "word_june",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tune",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tune",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": false,
+      "refId": "word_tune",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_huge",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 huge",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": false,
+      "refId": "word_huge",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_mule",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mule",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": false,
+      "refId": "word_mule",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_use",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 use",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": false,
+      "refId": "word_use",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_rain",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rain",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.vowel_teams"
+      ],
+      "checkpoint": false,
+      "refId": "word_rain",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_tail",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tail",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.vowel_teams"
+      ],
+      "checkpoint": false,
+      "refId": "word_tail",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_goat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 goat",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.vowel_teams"
+      ],
+      "checkpoint": false,
+      "refId": "word_goat",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_feet",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 feet",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.vowel_teams"
+      ],
+      "checkpoint": false,
+      "refId": "word_feet",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_seed",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 seed",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.vowel_teams"
+      ],
+      "checkpoint": false,
+      "refId": "word_seed",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_girl",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 girl",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.vowel_teams"
+      ],
+      "checkpoint": false,
+      "refId": "word_girl",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_said",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 said",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s6"
+      ],
+      "checkpoint": false,
+      "refId": "word_said",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_was",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 was",
+      "level": 5,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_was",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_they",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 they",
+      "level": 5,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_they",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_were",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 were",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s7"
+      ],
+      "checkpoint": false,
+      "refId": "word_were",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_where",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 where",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s7"
+      ],
+      "checkpoint": false,
+      "refId": "word_where",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_what",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 what",
+      "level": 5,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_what",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_who",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 who",
+      "level": 5,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_who",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_why",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 why",
+      "level": 5,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_why",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_how",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 how",
+      "level": 5,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_how",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_come",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 come",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s6"
+      ],
+      "checkpoint": false,
+      "refId": "word_come",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_some",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 some",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s8"
+      ],
+      "checkpoint": false,
+      "refId": "word_some",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_once",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 once",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s8"
+      ],
+      "checkpoint": false,
+      "refId": "word_once",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_little",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 little",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s5"
+      ],
+      "checkpoint": false,
+      "refId": "word_little",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_again",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 again",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s5"
+      ],
+      "checkpoint": false,
+      "refId": "word_again",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_a",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 a",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_a",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_an",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 an",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_an",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_the",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 the",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_the",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_and",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 and",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_and",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_is",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 is",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_is",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_are",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 are",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_are",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_am",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 am",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_am",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_you",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 you",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_you",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_he",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 he",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_he",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_she",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 she",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_she",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_it",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 it",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_it",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_we",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 we",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_we",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_my",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 my",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_my",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_your",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 your",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_your",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_her",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 her",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_her",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_our",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 our",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_our",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_their",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 their",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_their",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_these",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 these",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_these",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_those",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 those",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_those",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_when",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 when",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_when",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_see",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 see",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_see",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_like",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 like",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_like",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_go",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 go",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_go",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_stand",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 stand",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_stand",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_help",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 help",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_help",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_will",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 will",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_will",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_do",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 do",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_do",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_have",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 have",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_have",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_has",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 has",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_has",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_had",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 had",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_had",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_be",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 be",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_be",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_been",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 been",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_been",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_very",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 very",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_very",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_too",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 too",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_too",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_all",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 all",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_all",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_many",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 many",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_many",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_good",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 good",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_good",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_bad",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bad",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bad",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_not",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 not",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_not",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_at",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 at",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_at",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_to",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 to",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_to",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_for",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 for",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_for",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_from",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 from",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_from",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_by",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 by",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_by",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_of",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 of",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_of",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_or",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 or",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_or",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_but",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 but",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_but",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_if",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 if",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_if",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_so",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 so",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_so",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:word.word_than",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 than",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_than",
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.digraph.sh_words",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 sh 拓展词",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.digraph.ch_words",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 ch 拓展词",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.digraph.th_words",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 th 拓展词",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.digraph.ng_words",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 ng 拓展词",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.digraph.ck_words",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "二合字母 ck 拓展词",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:phonics.vowel_teams",
+      "domain": "phonics",
+      "skill": "phonics",
+      "title": "长元音组合 ai / ee / oa / ir",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:story.s5",
+      "domain": "story",
+      "skill": "reading",
+      "title": "绘本阅读：小种子（little / again）",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s4",
+        "kp:phonics.digraph.sh",
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:story.s6",
+      "domain": "story",
+      "skill": "reading",
+      "title": "绘本阅读：回家吧，小猫（said / come）",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s5",
+        "kp:phonics.magic_e_a",
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:story.s7",
+      "domain": "story",
+      "skill": "reading",
+      "title": "绘本阅读：骨头在哪里？（where / were）",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s6",
+        "kp:phonics.magic_e_i",
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
+    },
+    {
+      "id": "kp:story.s8",
+      "domain": "story",
+      "skill": "reading",
+      "title": "绘本阅读：雪地里的一次相遇（once / some）",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s7",
+        "kp:phonics.magic_e_u",
+        "kp:phonics.digraph.ng"
+      ],
+      "checkpoint": true,
+      "updatedAt": "2026-12-21T00:00:00+08:00"
     }
   ]
 }

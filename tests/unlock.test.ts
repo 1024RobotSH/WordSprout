@@ -85,8 +85,8 @@ describe('未上线 Level（无 Unit/Lesson）', () => {
   const l3LessonIds = units.filter((u) => u.level === 3).flatMap((u) => u.lessonIds);
 
   it('无课程内容的 Level 状态为 coming（不再显示“继续”）', () => {
-    expect(getLevelStatus(level(4), levels, units, ctxOf(l0LessonIds))).toBe('coming');
-    expect(getLevelStatus(level(5), levels, units, ctxOf(l0LessonIds))).toBe('coming');
+    const emptyLevel = { id: 'L9', level: 6, checkpointIds: [] };
+    expect(getLevelStatus(emptyLevel, levels, units, ctxOf(l0LessonIds))).toBe('coming');
   });
 
   it('空检查点的上一级不视为通过：L5 不会被 L4 提前解锁', () => {

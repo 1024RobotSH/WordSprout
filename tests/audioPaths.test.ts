@@ -11,8 +11,9 @@ describe('findAudioScript / resolveAudioSrc', () => {
     expect(findAudioScript('word_hello', 'en-GB')?.text).toBe('hello');
     expect(resolveAudioSrc('word_hello', 'en-US')).toContain('/audio/word_word_hello_en-US_v1.m4a');
     expect(resolveAudioSrc('word_hello', 'en-GB')).toContain('/audio/word_word_hello_en-GB_v1.m4a');
-    // 字母音（phoneme）仍为 draft 占位 wav，待真人录制后转 m4a
-    expect(resolveAudioSrc('letter_a', 'en-US')).toContain('/audio/phoneme_letter_a_en-US_v1.wav');
+    // 字母音（phoneme）已由 Piper 音素输入生成并审核为 m4a
+    expect(resolveAudioSrc('letter_a', 'en-US')).toContain('/audio/phoneme_letter_a_en-US_v1.m4a');
+    expect(resolveAudioSrc('letter_a', 'en-GB')).toContain('/audio/phoneme_letter_a_en-GB_v1.m4a');
   });
 
   it('双口音互不混淆：en-US 不解析到 en-GB 文件', () => {

@@ -61,7 +61,7 @@ export function CompletionPage() {
   const goHome = () => navigate('/home');
 
   return (
-    <div className="screen complete">
+    <div className={`screen complete ${settings?.rewardAnimations === false ? 'reward-anim-off' : ''}`}>
       <div className="content">
         <div className="scroll result-scroll">
           <div className="result-wrap">

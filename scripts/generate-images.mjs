@@ -44,22 +44,29 @@ const dryRun = flag('dry-run');
 const CDN =
   process.env.IMAGE_CDN_BASE || 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg';
 
-/** emoji → Twemoji 文件名（去除 FE0F 变体选择符，保留 ZWJ 200D，小写连字符） */
-function twemojiCode(emoji) {
+/** emoji → Twemoji 文件名候选（优先去除 FE0F；部分 ZWJ 组合需要保留 FE0F） */
+function twemojiCodes(emoji) {
   const cps = [...emoji].map((ch) => ch.codePointAt(0));
-  const kept = cps.filter((cp) => cp !== 0xfe0f);
-  return kept.map((cp) => cp.toString(16)).join('-');
+  const base = cps.filter((cp) => cp !== 0xfe0f).map((cp) => cp.toString(16)).join('-');
+  const full = cps.map((cp) => cp.toString(16)).join('-');
+  return full === base ? [base] : [base, full];
 }
 
 async function fetchEmojiSvg(emoji) {
-  const code = twemojiCode(emoji);
-  const cachePath = join(cacheDir, `${code}.svg`);
+  const codes = twemojiCodes(emoji);
+  const cachePath = join(cacheDir, `${codes[0]}.svg`);
   if (existsSync(cachePath)) return readFileSync(cachePath, 'utf8');
-  const res = await fetch(`${CDN}/${code}.svg`);
-  if (!res.ok) throw new Error(`Twemoji 无此图案 ${emoji}（${code}）：HTTP ${res.status}`);
-  const svg = await res.text();
-  writeFileSync(cachePath, svg);
-  return svg;
+  let lastStatus = 0;
+  for (const code of codes) {
+    const res = await fetch(`${CDN}/${code}.svg`);
+    if (res.ok) {
+      const svg = await res.text();
+      writeFileSync(cachePath, svg);
+      return svg;
+    }
+    lastStatus = res.status;
+  }
+  throw new Error(`Twemoji 无此图案 ${emoji}（${codes.join(' / ')}）：HTTP ${lastStatus}`);
 }
 
 function buildCardSvg(emojiSvg) {

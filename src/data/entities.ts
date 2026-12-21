@@ -108,6 +108,8 @@ export interface AppSettings {
   onboardingDone: boolean;
   /** 家长手动开放的单元（PRD 8.2.1 规则 4），开放记录写入本地设置 */
   openedUnits: string[];
+  /** 家长手动开放的 Level（PRD 8.2.1 规则 4） */
+  openedLevels: string[];
   updatedAt: string;
 }
 

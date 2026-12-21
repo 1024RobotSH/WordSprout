@@ -1,0 +1,4151 @@
+{
+  "batchId": "words-pool-1",
+  "description": "全量词库批次 1：来自 docs/word-candidates.csv 的候选词与词知识点",
+  "updatedAt": "2026-12-21T00:00:00+08:00",
+  "words": [
+    {
+      "id": "word_hi",
+      "word": "hi",
+      "meaningZh": "嗨",
+      "category": "C01",
+      "emoji": "👋",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_good_morning",
+      "word": "good morning",
+      "meaningZh": "早上好",
+      "category": "C01",
+      "emoji": "🌅",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_good_night",
+      "word": "good night",
+      "meaningZh": "晚安",
+      "category": "C01",
+      "emoji": "🌙",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_sorry",
+      "word": "sorry",
+      "meaningZh": "对不起",
+      "category": "C01",
+      "emoji": "🙇",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_welcome",
+      "word": "welcome",
+      "meaningZh": "欢迎",
+      "category": "C01",
+      "emoji": "🤗",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_goodbye",
+      "word": "goodbye",
+      "meaningZh": "再见",
+      "category": "C01",
+      "emoji": "👋",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_excuse_me",
+      "word": "excuse me",
+      "meaningZh": "打扰一下",
+      "category": "C01",
+      "emoji": "🙋",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_yes",
+      "word": "yes",
+      "meaningZh": "是的",
+      "category": "C01",
+      "emoji": "✅",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_no",
+      "word": "no",
+      "meaningZh": "不是",
+      "category": "C01",
+      "emoji": "❌",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_ruler",
+      "word": "ruler",
+      "meaningZh": "尺子",
+      "category": "C02",
+      "emoji": "📏",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_eraser",
+      "word": "eraser",
+      "meaningZh": "橡皮",
+      "category": "C02",
+      "emoji": "🧽",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_crayon",
+      "word": "crayon",
+      "meaningZh": "蜡笔",
+      "category": "C02",
+      "emoji": "🖍️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_glue",
+      "word": "glue",
+      "meaningZh": "胶水",
+      "category": "C02",
+      "emoji": "🧴",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_scissors",
+      "word": "scissors",
+      "meaningZh": "剪刀",
+      "category": "C02",
+      "emoji": "✂️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_notebook",
+      "word": "notebook",
+      "meaningZh": "笔记本",
+      "category": "C02",
+      "emoji": "📒",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_school_bag",
+      "word": "school bag",
+      "meaningZh": "书包",
+      "category": "C02",
+      "emoji": "🎒",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_desk",
+      "word": "desk",
+      "meaningZh": "书桌",
+      "category": "C02",
+      "emoji": "🪑",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_blackboard",
+      "word": "blackboard",
+      "meaningZh": "黑板",
+      "category": "C02",
+      "emoji": "⬛",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_orange",
+      "word": "orange",
+      "meaningZh": "橙色",
+      "category": "C03",
+      "emoji": "🟠",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_purple",
+      "word": "purple",
+      "meaningZh": "紫色",
+      "category": "C03",
+      "emoji": "🟣",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_pink",
+      "word": "pink",
+      "meaningZh": "粉色",
+      "category": "C03",
+      "emoji": "🌸",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_brown",
+      "word": "brown",
+      "meaningZh": "棕色",
+      "category": "C03",
+      "emoji": "🟤",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_black",
+      "word": "black",
+      "meaningZh": "黑色",
+      "category": "C03",
+      "emoji": "⚫",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_white",
+      "word": "white",
+      "meaningZh": "白色",
+      "category": "C03",
+      "emoji": "⚪",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_gray",
+      "word": "gray",
+      "meaningZh": "灰色",
+      "category": "C03",
+      "emoji": "🩶",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_circle",
+      "word": "circle",
+      "meaningZh": "圆形",
+      "category": "C04",
+      "emoji": "⭕",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_square",
+      "word": "square",
+      "meaningZh": "正方形",
+      "category": "C04",
+      "emoji": "🟦",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_triangle",
+      "word": "triangle",
+      "meaningZh": "三角形",
+      "category": "C04",
+      "emoji": "🔺",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_star",
+      "word": "star",
+      "meaningZh": "星形",
+      "category": "C04",
+      "emoji": "⭐",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_heart",
+      "word": "heart",
+      "meaningZh": "心形",
+      "category": "C04",
+      "emoji": "❤️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_rectangle",
+      "word": "rectangle",
+      "meaningZh": "长方形",
+      "category": "C04",
+      "emoji": "🟦",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_diamond",
+      "word": "diamond",
+      "meaningZh": "菱形",
+      "category": "C04",
+      "emoji": "🔷",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_sunny",
+      "word": "sunny",
+      "meaningZh": "晴天",
+      "category": "C05",
+      "emoji": "☀️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_rainy",
+      "word": "rainy",
+      "meaningZh": "下雨",
+      "category": "C05",
+      "emoji": "🌧️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_windy",
+      "word": "windy",
+      "meaningZh": "刮风",
+      "category": "C05",
+      "emoji": "🌬️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_cloudy",
+      "word": "cloudy",
+      "meaningZh": "多云",
+      "category": "C05",
+      "emoji": "☁️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_snowy",
+      "word": "snowy",
+      "meaningZh": "下雪",
+      "category": "C05",
+      "emoji": "❄️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_hot",
+      "word": "hot",
+      "meaningZh": "热",
+      "category": "C05",
+      "emoji": "🥵",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_cold",
+      "word": "cold",
+      "meaningZh": "冷",
+      "category": "C05",
+      "emoji": "🥶",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_rainbow",
+      "word": "rainbow",
+      "meaningZh": "彩虹",
+      "category": "C05",
+      "emoji": "🌈",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_six",
+      "word": "six",
+      "meaningZh": "六",
+      "category": "C06",
+      "emoji": "6️⃣",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_seven",
+      "word": "seven",
+      "meaningZh": "七",
+      "category": "C06",
+      "emoji": "7️⃣",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_eight",
+      "word": "eight",
+      "meaningZh": "八",
+      "category": "C06",
+      "emoji": "8️⃣",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_nine",
+      "word": "nine",
+      "meaningZh": "九",
+      "category": "C06",
+      "emoji": "9️⃣",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_zero",
+      "word": "zero",
+      "meaningZh": "零",
+      "category": "C06",
+      "emoji": "0️⃣",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_hundred",
+      "word": "hundred",
+      "meaningZh": "一百",
+      "category": "C06",
+      "emoji": "💯",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_morning",
+      "word": "morning",
+      "meaningZh": "早上",
+      "category": "C07",
+      "emoji": "🌅",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_afternoon",
+      "word": "afternoon",
+      "meaningZh": "下午",
+      "category": "C07",
+      "emoji": "🌇",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_evening",
+      "word": "evening",
+      "meaningZh": "晚上",
+      "category": "C07",
+      "emoji": "🌆",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_night",
+      "word": "night",
+      "meaningZh": "夜晚",
+      "category": "C07",
+      "emoji": "🌃",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_today",
+      "word": "today",
+      "meaningZh": "今天",
+      "category": "C07",
+      "emoji": "📅",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_tomorrow",
+      "word": "tomorrow",
+      "meaningZh": "明天",
+      "category": "C07",
+      "emoji": "⏭️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_yesterday",
+      "word": "yesterday",
+      "meaningZh": "昨天",
+      "category": "C07",
+      "emoji": "⏮️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_week",
+      "word": "week",
+      "meaningZh": "一周",
+      "category": "C07",
+      "emoji": "🗓️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_pig",
+      "word": "pig",
+      "meaningZh": "猪",
+      "category": "C08",
+      "emoji": "🐷",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_cow",
+      "word": "cow",
+      "meaningZh": "奶牛",
+      "category": "C08",
+      "emoji": "🐮",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_sheep",
+      "word": "sheep",
+      "meaningZh": "绵羊",
+      "category": "C08",
+      "emoji": "🐑",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_horse",
+      "word": "horse",
+      "meaningZh": "马",
+      "category": "C08",
+      "emoji": "🐴",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_lion",
+      "word": "lion",
+      "meaningZh": "狮子",
+      "category": "C08",
+      "emoji": "🦁",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_tiger",
+      "word": "tiger",
+      "meaningZh": "老虎",
+      "category": "C08",
+      "emoji": "🐯",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_monkey",
+      "word": "monkey",
+      "meaningZh": "猴子",
+      "category": "C08",
+      "emoji": "🐵",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_elephant",
+      "word": "elephant",
+      "meaningZh": "大象",
+      "category": "C08",
+      "emoji": "🐘",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_rabbit",
+      "word": "rabbit",
+      "meaningZh": "兔子",
+      "category": "C08",
+      "emoji": "🐰",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_bear",
+      "word": "bear",
+      "meaningZh": "熊",
+      "category": "C08",
+      "emoji": "🐻",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_panda",
+      "word": "panda",
+      "meaningZh": "熊猫",
+      "category": "C08",
+      "emoji": "🐼",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_turtle",
+      "word": "turtle",
+      "meaningZh": "乌龟",
+      "category": "C08",
+      "emoji": "🐢",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_snake",
+      "word": "snake",
+      "meaningZh": "蛇",
+      "category": "C08",
+      "emoji": "🐍",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_bee",
+      "word": "bee",
+      "meaningZh": "蜜蜂",
+      "category": "C09",
+      "emoji": "🐝",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_butterfly",
+      "word": "butterfly",
+      "meaningZh": "蝴蝶",
+      "category": "C09",
+      "emoji": "🦋",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_spider",
+      "word": "spider",
+      "meaningZh": "蜘蛛",
+      "category": "C09",
+      "emoji": "🕷️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_owl",
+      "word": "owl",
+      "meaningZh": "猫头鹰",
+      "category": "C09",
+      "emoji": "🦉",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_worm",
+      "word": "worm",
+      "meaningZh": "虫子",
+      "category": "C09",
+      "emoji": "🪱",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_ladybug",
+      "word": "ladybug",
+      "meaningZh": "瓢虫",
+      "category": "C09",
+      "emoji": "🐞",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_pear",
+      "word": "pear",
+      "meaningZh": "梨",
+      "category": "C10",
+      "emoji": "🍐",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_grape",
+      "word": "grape",
+      "meaningZh": "葡萄",
+      "category": "C10",
+      "emoji": "🍇",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_watermelon",
+      "word": "watermelon",
+      "meaningZh": "西瓜",
+      "category": "C10",
+      "emoji": "🍉",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_strawberry",
+      "word": "strawberry",
+      "meaningZh": "草莓",
+      "category": "C10",
+      "emoji": "🍓",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_lemon",
+      "word": "lemon",
+      "meaningZh": "柠檬",
+      "category": "C10",
+      "emoji": "🍋",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_cherry",
+      "word": "cherry",
+      "meaningZh": "樱桃",
+      "category": "C10",
+      "emoji": "🍒",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_pineapple",
+      "word": "pineapple",
+      "meaningZh": "菠萝",
+      "category": "C10",
+      "emoji": "🍍",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_mango",
+      "word": "mango",
+      "meaningZh": "芒果",
+      "category": "C10",
+      "emoji": "🥭",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_coconut",
+      "word": "coconut",
+      "meaningZh": "椰子",
+      "category": "C10",
+      "emoji": "🥥",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_carrot",
+      "word": "carrot",
+      "meaningZh": "胡萝卜",
+      "category": "C11",
+      "emoji": "🥕",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_tomato",
+      "word": "tomato",
+      "meaningZh": "西红柿",
+      "category": "C11",
+      "emoji": "🍅",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_potato",
+      "word": "potato",
+      "meaningZh": "土豆",
+      "category": "C11",
+      "emoji": "🥔",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_onion",
+      "word": "onion",
+      "meaningZh": "洋葱",
+      "category": "C11",
+      "emoji": "🧅",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_corn",
+      "word": "corn",
+      "meaningZh": "玉米",
+      "category": "C11",
+      "emoji": "🌽",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_mushroom",
+      "word": "mushroom",
+      "meaningZh": "蘑菇",
+      "category": "C11",
+      "emoji": "🍄",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_broccoli",
+      "word": "broccoli",
+      "meaningZh": "西兰花",
+      "category": "C11",
+      "emoji": "🥦",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_cucumber",
+      "word": "cucumber",
+      "meaningZh": "黄瓜",
+      "category": "C11",
+      "emoji": "🥒",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_pepper",
+      "word": "pepper",
+      "meaningZh": "辣椒",
+      "category": "C11",
+      "emoji": "🌶️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_pumpkin",
+      "word": "pumpkin",
+      "meaningZh": "南瓜",
+      "category": "C11",
+      "emoji": "🎃",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_bread",
+      "word": "bread",
+      "meaningZh": "面包",
+      "category": "C12",
+      "emoji": "🍞",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_rice",
+      "word": "rice",
+      "meaningZh": "米饭",
+      "category": "C12",
+      "emoji": "🍚",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_noodles",
+      "word": "noodles",
+      "meaningZh": "面条",
+      "category": "C12",
+      "emoji": "🍜",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_cookie",
+      "word": "cookie",
+      "meaningZh": "饼干",
+      "category": "C12",
+      "emoji": "🍪",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_ice_cream",
+      "word": "ice cream",
+      "meaningZh": "冰淇淋",
+      "category": "C12",
+      "emoji": "🍦",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_water",
+      "word": "water",
+      "meaningZh": "水",
+      "category": "C12",
+      "emoji": "💧",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_tea",
+      "word": "tea",
+      "meaningZh": "茶",
+      "category": "C12",
+      "emoji": "🍵",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_coffee",
+      "word": "coffee",
+      "meaningZh": "咖啡",
+      "category": "C12",
+      "emoji": "☕",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_meat",
+      "word": "meat",
+      "meaningZh": "肉",
+      "category": "C12",
+      "emoji": "🥩",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_soup",
+      "word": "soup",
+      "meaningZh": "汤",
+      "category": "C12",
+      "emoji": "🍲",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_candy",
+      "word": "candy",
+      "meaningZh": "糖果",
+      "category": "C12",
+      "emoji": "🍬",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_chocolate",
+      "word": "chocolate",
+      "meaningZh": "巧克力",
+      "category": "C12",
+      "emoji": "🍫",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_pizza",
+      "word": "pizza",
+      "meaningZh": "披萨",
+      "category": "C12",
+      "emoji": "🍕",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_car",
+      "word": "car",
+      "meaningZh": "小汽车",
+      "category": "C13",
+      "emoji": "🚗",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_train",
+      "word": "train",
+      "meaningZh": "火车",
+      "category": "C13",
+      "emoji": "🚆",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_plane",
+      "word": "plane",
+      "meaningZh": "飞机",
+      "category": "C13",
+      "emoji": "✈️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_boat",
+      "word": "boat",
+      "meaningZh": "小船",
+      "category": "C13",
+      "emoji": "⛵",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_truck",
+      "word": "truck",
+      "meaningZh": "卡车",
+      "category": "C13",
+      "emoji": "🚚",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_taxi",
+      "word": "taxi",
+      "meaningZh": "出租车",
+      "category": "C13",
+      "emoji": "🚕",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_helicopter",
+      "word": "helicopter",
+      "meaningZh": "直升机",
+      "category": "C13",
+      "emoji": "🚁",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_rocket",
+      "word": "rocket",
+      "meaningZh": "火箭",
+      "category": "C13",
+      "emoji": "🚀",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_subway",
+      "word": "subway",
+      "meaningZh": "地铁",
+      "category": "C13",
+      "emoji": "🚇",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_grandma",
+      "word": "grandma",
+      "meaningZh": "奶奶",
+      "category": "C14",
+      "emoji": "👵",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_grandpa",
+      "word": "grandpa",
+      "meaningZh": "爷爷",
+      "category": "C14",
+      "emoji": "👴",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_brother",
+      "word": "brother",
+      "meaningZh": "兄弟",
+      "category": "C14",
+      "emoji": "👦",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_friend",
+      "word": "friend",
+      "meaningZh": "朋友",
+      "category": "C14",
+      "emoji": "🧑‍🤝‍🧑",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_teacher",
+      "word": "teacher",
+      "meaningZh": "老师",
+      "category": "C14",
+      "emoji": "👩‍🏫",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_doctor",
+      "word": "doctor",
+      "meaningZh": "医生",
+      "category": "C14",
+      "emoji": "👨‍⚕️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_nurse",
+      "word": "nurse",
+      "meaningZh": "护士",
+      "category": "C14",
+      "emoji": "👩‍⚕️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_police_officer",
+      "word": "police officer",
+      "meaningZh": "警察",
+      "category": "C14",
+      "emoji": "👮",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_farmer",
+      "word": "farmer",
+      "meaningZh": "农民",
+      "category": "C14",
+      "emoji": "👨‍🌾",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_cook",
+      "word": "cook",
+      "meaningZh": "厨师",
+      "category": "C14",
+      "emoji": "👨‍🍳",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_hand",
+      "word": "hand",
+      "meaningZh": "手",
+      "category": "C15",
+      "emoji": "✋",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_foot",
+      "word": "foot",
+      "meaningZh": "脚",
+      "category": "C15",
+      "emoji": "🦶",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_mouth",
+      "word": "mouth",
+      "meaningZh": "嘴",
+      "category": "C15",
+      "emoji": "👄",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_hair",
+      "word": "hair",
+      "meaningZh": "头发",
+      "category": "C15",
+      "emoji": "💇",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_arm",
+      "word": "arm",
+      "meaningZh": "手臂",
+      "category": "C15",
+      "emoji": "💪",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_finger",
+      "word": "finger",
+      "meaningZh": "手指",
+      "category": "C15",
+      "emoji": "👆",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_knee",
+      "word": "knee",
+      "meaningZh": "膝盖",
+      "category": "C15",
+      "emoji": "🦵",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_back",
+      "word": "back",
+      "meaningZh": "背",
+      "category": "C15",
+      "emoji": "🔙",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_face",
+      "word": "face",
+      "meaningZh": "脸",
+      "category": "C15",
+      "emoji": "😊",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_shirt",
+      "word": "shirt",
+      "meaningZh": "衬衫",
+      "category": "C16",
+      "emoji": "👕",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_dress",
+      "word": "dress",
+      "meaningZh": "连衣裙",
+      "category": "C16",
+      "emoji": "👗",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_shoes",
+      "word": "shoes",
+      "meaningZh": "鞋子",
+      "category": "C16",
+      "emoji": "👟",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_coat",
+      "word": "coat",
+      "meaningZh": "外套",
+      "category": "C16",
+      "emoji": "🧥",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_pants",
+      "word": "pants",
+      "meaningZh": "裤子",
+      "category": "C16",
+      "emoji": "👖",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_skirt",
+      "word": "skirt",
+      "meaningZh": "裙子",
+      "category": "C16",
+      "emoji": "👚",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_scarf",
+      "word": "scarf",
+      "meaningZh": "围巾",
+      "category": "C16",
+      "emoji": "🧣",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_gloves",
+      "word": "gloves",
+      "meaningZh": "手套",
+      "category": "C16",
+      "emoji": "🧤",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_glasses",
+      "word": "glasses",
+      "meaningZh": "眼镜",
+      "category": "C16",
+      "emoji": "👓",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_ball",
+      "word": "ball",
+      "meaningZh": "球",
+      "category": "C17",
+      "emoji": "⚽",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_doll",
+      "word": "doll",
+      "meaningZh": "玩偶",
+      "category": "C17",
+      "emoji": "🪆",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_blocks",
+      "word": "blocks",
+      "meaningZh": "积木",
+      "category": "C17",
+      "emoji": "🧱",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_robot",
+      "word": "robot",
+      "meaningZh": "机器人",
+      "category": "C17",
+      "emoji": "🤖",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_balloon",
+      "word": "balloon",
+      "meaningZh": "气球",
+      "category": "C17",
+      "emoji": "🎈",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_puzzle",
+      "word": "puzzle",
+      "meaningZh": "拼图",
+      "category": "C17",
+      "emoji": "🧩",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_teddy_bear",
+      "word": "teddy bear",
+      "meaningZh": "泰迪熊",
+      "category": "C17",
+      "emoji": "🧸",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_car_toy",
+      "word": "car toy",
+      "meaningZh": "玩具车",
+      "category": "C17",
+      "emoji": "🚗",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_drum",
+      "word": "drum",
+      "meaningZh": "鼓",
+      "category": "C17",
+      "emoji": "🥁",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_plate",
+      "word": "plate",
+      "meaningZh": "盘子",
+      "category": "C18",
+      "emoji": "🍽️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_bowl",
+      "word": "bowl",
+      "meaningZh": "碗",
+      "category": "C18",
+      "emoji": "🥣",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_spoon",
+      "word": "spoon",
+      "meaningZh": "勺子",
+      "category": "C18",
+      "emoji": "🥄",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_fork",
+      "word": "fork",
+      "meaningZh": "叉子",
+      "category": "C18",
+      "emoji": "🍴",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_knife",
+      "word": "knife",
+      "meaningZh": "刀",
+      "category": "C18",
+      "emoji": "🔪",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_bottle",
+      "word": "bottle",
+      "meaningZh": "瓶子",
+      "category": "C18",
+      "emoji": "🍼",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_tree",
+      "word": "tree",
+      "meaningZh": "树",
+      "category": "C19",
+      "emoji": "🌳",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_flower",
+      "word": "flower",
+      "meaningZh": "花",
+      "category": "C19",
+      "emoji": "🌸",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_grass",
+      "word": "grass",
+      "meaningZh": "草",
+      "category": "C19",
+      "emoji": "🌿",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_leaf",
+      "word": "leaf",
+      "meaningZh": "叶子",
+      "category": "C19",
+      "emoji": "🍃",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_mountain",
+      "word": "mountain",
+      "meaningZh": "山",
+      "category": "C19",
+      "emoji": "⛰️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_river",
+      "word": "river",
+      "meaningZh": "河",
+      "category": "C19",
+      "emoji": "🏞️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_sea",
+      "word": "sea",
+      "meaningZh": "大海",
+      "category": "C19",
+      "emoji": "🌊",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_moon",
+      "word": "moon",
+      "meaningZh": "月亮",
+      "category": "C19",
+      "emoji": "🌙",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_cloud",
+      "word": "cloud",
+      "meaningZh": "云",
+      "category": "C19",
+      "emoji": "☁️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_fire",
+      "word": "fire",
+      "meaningZh": "火",
+      "category": "C19",
+      "emoji": "🔥",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_stone",
+      "word": "stone",
+      "meaningZh": "石头",
+      "category": "C19",
+      "emoji": "🪨",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_sand",
+      "word": "sand",
+      "meaningZh": "沙子",
+      "category": "C19",
+      "emoji": "🏖️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_school",
+      "word": "school",
+      "meaningZh": "学校",
+      "category": "C20",
+      "emoji": "🏫",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_zoo",
+      "word": "zoo",
+      "meaningZh": "动物园",
+      "category": "C20",
+      "emoji": "🦁",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_hospital",
+      "word": "hospital",
+      "meaningZh": "医院",
+      "category": "C20",
+      "emoji": "🏥",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_library",
+      "word": "library",
+      "meaningZh": "图书馆",
+      "category": "C20",
+      "emoji": "📚",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_playground",
+      "word": "playground",
+      "meaningZh": "游乐场",
+      "category": "C20",
+      "emoji": "🛝",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_restaurant",
+      "word": "restaurant",
+      "meaningZh": "餐厅",
+      "category": "C20",
+      "emoji": "🍽️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_farm",
+      "word": "farm",
+      "meaningZh": "农场",
+      "category": "C20",
+      "emoji": "🚜",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_beach",
+      "word": "beach",
+      "meaningZh": "海滩",
+      "category": "C20",
+      "emoji": "🏖️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_museum",
+      "word": "museum",
+      "meaningZh": "博物馆",
+      "category": "C20",
+      "emoji": "🏛️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_run",
+      "word": "run",
+      "meaningZh": "跑",
+      "category": "C21",
+      "emoji": "🏃",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_walk",
+      "word": "walk",
+      "meaningZh": "走",
+      "category": "C21",
+      "emoji": "🚶",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_jump",
+      "word": "jump",
+      "meaningZh": "跳",
+      "category": "C21",
+      "emoji": "🤸",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_swim",
+      "word": "swim",
+      "meaningZh": "游泳",
+      "category": "C21",
+      "emoji": "🏊",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_fly",
+      "word": "fly",
+      "meaningZh": "飞",
+      "category": "C21",
+      "emoji": "🕊️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_eat",
+      "word": "eat",
+      "meaningZh": "吃",
+      "category": "C21",
+      "emoji": "🍽️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_drink",
+      "word": "drink",
+      "meaningZh": "喝",
+      "category": "C21",
+      "emoji": "🥤",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_sleep",
+      "word": "sleep",
+      "meaningZh": "睡觉",
+      "category": "C21",
+      "emoji": "😴",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_read",
+      "word": "read",
+      "meaningZh": "读",
+      "category": "C21",
+      "emoji": "📖",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_write",
+      "word": "write",
+      "meaningZh": "写",
+      "category": "C21",
+      "emoji": "✍️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_draw",
+      "word": "draw",
+      "meaningZh": "画画",
+      "category": "C21",
+      "emoji": "🎨",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_sing",
+      "word": "sing",
+      "meaningZh": "唱歌",
+      "category": "C21",
+      "emoji": "🎤",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_dance",
+      "word": "dance",
+      "meaningZh": "跳舞",
+      "category": "C21",
+      "emoji": "💃",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_play",
+      "word": "play",
+      "meaningZh": "玩",
+      "category": "C21",
+      "emoji": "🎮",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_clap",
+      "word": "clap",
+      "meaningZh": "拍手",
+      "category": "C21",
+      "emoji": "👏",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_listen",
+      "word": "listen",
+      "meaningZh": "听",
+      "category": "C21",
+      "emoji": "👂",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_look",
+      "word": "look",
+      "meaningZh": "看",
+      "category": "C21",
+      "emoji": "👀",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_open",
+      "word": "open",
+      "meaningZh": "打开",
+      "category": "C21",
+      "emoji": "🔓",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_close",
+      "word": "close",
+      "meaningZh": "关闭",
+      "category": "C21",
+      "emoji": "🔒",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_bed",
+      "word": "bed",
+      "meaningZh": "床",
+      "category": "C22",
+      "emoji": "🛏️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_sofa",
+      "word": "sofa",
+      "meaningZh": "沙发",
+      "category": "C22",
+      "emoji": "🛋️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_door",
+      "word": "door",
+      "meaningZh": "门",
+      "category": "C22",
+      "emoji": "🚪",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_window",
+      "word": "window",
+      "meaningZh": "窗户",
+      "category": "C22",
+      "emoji": "🪟",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_table",
+      "word": "table",
+      "meaningZh": "桌子",
+      "category": "C22",
+      "emoji": "🪑",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_lamp",
+      "word": "lamp",
+      "meaningZh": "台灯",
+      "category": "C22",
+      "emoji": "💡",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_mirror",
+      "word": "mirror",
+      "meaningZh": "镜子",
+      "category": "C22",
+      "emoji": "🪞",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_toilet",
+      "word": "toilet",
+      "meaningZh": "马桶",
+      "category": "C22",
+      "emoji": "🚽",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_key",
+      "word": "key",
+      "meaningZh": "钥匙",
+      "category": "C22",
+      "emoji": "🔑",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_happy",
+      "word": "happy",
+      "meaningZh": "开心",
+      "category": "C23",
+      "emoji": "😊",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_sad",
+      "word": "sad",
+      "meaningZh": "难过",
+      "category": "C23",
+      "emoji": "😢",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_angry",
+      "word": "angry",
+      "meaningZh": "生气",
+      "category": "C23",
+      "emoji": "😠",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_hungry",
+      "word": "hungry",
+      "meaningZh": "饿",
+      "category": "C23",
+      "emoji": "😋",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_thirsty",
+      "word": "thirsty",
+      "meaningZh": "渴",
+      "category": "C23",
+      "emoji": "🥵",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_afraid",
+      "word": "afraid",
+      "meaningZh": "害怕",
+      "category": "C23",
+      "emoji": "😨",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_surprised",
+      "word": "surprised",
+      "meaningZh": "惊讶",
+      "category": "C23",
+      "emoji": "😲",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_excited",
+      "word": "excited",
+      "meaningZh": "兴奋",
+      "category": "C23",
+      "emoji": "🤩",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_calm",
+      "word": "calm",
+      "meaningZh": "平静",
+      "category": "C23",
+      "emoji": "😌",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_big",
+      "word": "big",
+      "meaningZh": "大",
+      "category": "C24",
+      "emoji": "🐘",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_small",
+      "word": "small",
+      "meaningZh": "小",
+      "category": "C24",
+      "emoji": "🐭",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_long",
+      "word": "long",
+      "meaningZh": "长",
+      "category": "C24",
+      "emoji": "📏",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    }
+  ],
+  "knowledgePoints": [
+    {
+      "id": "kp:word.word_hi",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hi",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hi"
+    },
+    {
+      "id": "kp:word.word_good_morning",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 good morning",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_good_morning"
+    },
+    {
+      "id": "kp:word.word_good_night",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 good night",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_good_night"
+    },
+    {
+      "id": "kp:word.word_sorry",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sorry",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sorry"
+    },
+    {
+      "id": "kp:word.word_welcome",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 welcome",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_welcome"
+    },
+    {
+      "id": "kp:word.word_goodbye",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 goodbye",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_goodbye"
+    },
+    {
+      "id": "kp:word.word_excuse_me",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 excuse me",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_excuse_me"
+    },
+    {
+      "id": "kp:word.word_yes",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 yes",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_yes"
+    },
+    {
+      "id": "kp:word.word_no",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 no",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_no"
+    },
+    {
+      "id": "kp:word.word_ruler",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 ruler",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_ruler"
+    },
+    {
+      "id": "kp:word.word_eraser",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 eraser",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_eraser"
+    },
+    {
+      "id": "kp:word.word_crayon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 crayon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_crayon"
+    },
+    {
+      "id": "kp:word.word_glue",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 glue",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_glue"
+    },
+    {
+      "id": "kp:word.word_scissors",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 scissors",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_scissors"
+    },
+    {
+      "id": "kp:word.word_notebook",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 notebook",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_notebook"
+    },
+    {
+      "id": "kp:word.word_school_bag",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 school bag",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_school_bag"
+    },
+    {
+      "id": "kp:word.word_desk",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 desk",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_desk"
+    },
+    {
+      "id": "kp:word.word_blackboard",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 blackboard",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_blackboard"
+    },
+    {
+      "id": "kp:word.word_orange",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 orange",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_orange"
+    },
+    {
+      "id": "kp:word.word_purple",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 purple",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_purple"
+    },
+    {
+      "id": "kp:word.word_pink",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pink",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pink"
+    },
+    {
+      "id": "kp:word.word_brown",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 brown",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_brown"
+    },
+    {
+      "id": "kp:word.word_black",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 black",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_black"
+    },
+    {
+      "id": "kp:word.word_white",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 white",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_white"
+    },
+    {
+      "id": "kp:word.word_gray",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 gray",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_gray"
+    },
+    {
+      "id": "kp:word.word_circle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 circle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_circle"
+    },
+    {
+      "id": "kp:word.word_square",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 square",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_square"
+    },
+    {
+      "id": "kp:word.word_triangle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 triangle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_triangle"
+    },
+    {
+      "id": "kp:word.word_star",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 star",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_star"
+    },
+    {
+      "id": "kp:word.word_heart",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 heart",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_heart"
+    },
+    {
+      "id": "kp:word.word_rectangle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rectangle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rectangle"
+    },
+    {
+      "id": "kp:word.word_diamond",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 diamond",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_diamond"
+    },
+    {
+      "id": "kp:word.word_sunny",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sunny",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sunny"
+    },
+    {
+      "id": "kp:word.word_rainy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rainy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rainy"
+    },
+    {
+      "id": "kp:word.word_windy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 windy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_windy"
+    },
+    {
+      "id": "kp:word.word_cloudy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cloudy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cloudy"
+    },
+    {
+      "id": "kp:word.word_snowy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 snowy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_snowy"
+    },
+    {
+      "id": "kp:word.word_hot",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hot",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hot"
+    },
+    {
+      "id": "kp:word.word_cold",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cold",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cold"
+    },
+    {
+      "id": "kp:word.word_rainbow",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rainbow",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rainbow"
+    },
+    {
+      "id": "kp:word.word_six",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 six",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_six"
+    },
+    {
+      "id": "kp:word.word_seven",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 seven",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_seven"
+    },
+    {
+      "id": "kp:word.word_eight",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 eight",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_eight"
+    },
+    {
+      "id": "kp:word.word_nine",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 nine",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_nine"
+    },
+    {
+      "id": "kp:word.word_zero",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 zero",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_zero"
+    },
+    {
+      "id": "kp:word.word_hundred",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hundred",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hundred"
+    },
+    {
+      "id": "kp:word.word_morning",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 morning",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_morning"
+    },
+    {
+      "id": "kp:word.word_afternoon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 afternoon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_afternoon"
+    },
+    {
+      "id": "kp:word.word_evening",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 evening",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_evening"
+    },
+    {
+      "id": "kp:word.word_night",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 night",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_night"
+    },
+    {
+      "id": "kp:word.word_today",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 today",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_today"
+    },
+    {
+      "id": "kp:word.word_tomorrow",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tomorrow",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tomorrow"
+    },
+    {
+      "id": "kp:word.word_yesterday",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 yesterday",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_yesterday"
+    },
+    {
+      "id": "kp:word.word_week",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 week",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_week"
+    },
+    {
+      "id": "kp:word.word_pig",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pig",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pig"
+    },
+    {
+      "id": "kp:word.word_cow",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cow",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cow"
+    },
+    {
+      "id": "kp:word.word_sheep",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sheep",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sheep"
+    },
+    {
+      "id": "kp:word.word_horse",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 horse",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_horse"
+    },
+    {
+      "id": "kp:word.word_lion",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lion",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_lion"
+    },
+    {
+      "id": "kp:word.word_tiger",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tiger",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tiger"
+    },
+    {
+      "id": "kp:word.word_monkey",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 monkey",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_monkey"
+    },
+    {
+      "id": "kp:word.word_elephant",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 elephant",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_elephant"
+    },
+    {
+      "id": "kp:word.word_rabbit",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rabbit",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rabbit"
+    },
+    {
+      "id": "kp:word.word_bear",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bear",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bear"
+    },
+    {
+      "id": "kp:word.word_panda",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 panda",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_panda"
+    },
+    {
+      "id": "kp:word.word_turtle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 turtle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_turtle"
+    },
+    {
+      "id": "kp:word.word_snake",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 snake",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_snake"
+    },
+    {
+      "id": "kp:word.word_bee",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bee",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bee"
+    },
+    {
+      "id": "kp:word.word_butterfly",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 butterfly",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_butterfly"
+    },
+    {
+      "id": "kp:word.word_spider",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 spider",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_spider"
+    },
+    {
+      "id": "kp:word.word_owl",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 owl",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_owl"
+    },
+    {
+      "id": "kp:word.word_worm",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 worm",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_worm"
+    },
+    {
+      "id": "kp:word.word_ladybug",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 ladybug",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_ladybug"
+    },
+    {
+      "id": "kp:word.word_pear",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pear",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pear"
+    },
+    {
+      "id": "kp:word.word_grape",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 grape",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_grape"
+    },
+    {
+      "id": "kp:word.word_watermelon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 watermelon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_watermelon"
+    },
+    {
+      "id": "kp:word.word_strawberry",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 strawberry",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_strawberry"
+    },
+    {
+      "id": "kp:word.word_lemon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lemon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_lemon"
+    },
+    {
+      "id": "kp:word.word_cherry",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cherry",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cherry"
+    },
+    {
+      "id": "kp:word.word_pineapple",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pineapple",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pineapple"
+    },
+    {
+      "id": "kp:word.word_mango",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mango",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_mango"
+    },
+    {
+      "id": "kp:word.word_coconut",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 coconut",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_coconut"
+    },
+    {
+      "id": "kp:word.word_carrot",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 carrot",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_carrot"
+    },
+    {
+      "id": "kp:word.word_tomato",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tomato",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tomato"
+    },
+    {
+      "id": "kp:word.word_potato",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 potato",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_potato"
+    },
+    {
+      "id": "kp:word.word_onion",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 onion",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_onion"
+    },
+    {
+      "id": "kp:word.word_corn",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 corn",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_corn"
+    },
+    {
+      "id": "kp:word.word_mushroom",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mushroom",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_mushroom"
+    },
+    {
+      "id": "kp:word.word_broccoli",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 broccoli",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_broccoli"
+    },
+    {
+      "id": "kp:word.word_cucumber",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cucumber",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cucumber"
+    },
+    {
+      "id": "kp:word.word_pepper",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pepper",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pepper"
+    },
+    {
+      "id": "kp:word.word_pumpkin",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pumpkin",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pumpkin"
+    },
+    {
+      "id": "kp:word.word_bread",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bread",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bread"
+    },
+    {
+      "id": "kp:word.word_rice",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rice",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rice"
+    },
+    {
+      "id": "kp:word.word_noodles",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 noodles",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_noodles"
+    },
+    {
+      "id": "kp:word.word_cookie",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cookie",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cookie"
+    },
+    {
+      "id": "kp:word.word_ice_cream",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 ice cream",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_ice_cream"
+    },
+    {
+      "id": "kp:word.word_water",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 water",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_water"
+    },
+    {
+      "id": "kp:word.word_tea",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tea",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tea"
+    },
+    {
+      "id": "kp:word.word_coffee",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 coffee",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_coffee"
+    },
+    {
+      "id": "kp:word.word_meat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 meat",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_meat"
+    },
+    {
+      "id": "kp:word.word_soup",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 soup",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_soup"
+    },
+    {
+      "id": "kp:word.word_candy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 candy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_candy"
+    },
+    {
+      "id": "kp:word.word_chocolate",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chocolate",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_chocolate"
+    },
+    {
+      "id": "kp:word.word_pizza",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pizza",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pizza"
+    },
+    {
+      "id": "kp:word.word_car",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 car",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_car"
+    },
+    {
+      "id": "kp:word.word_train",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 train",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_train"
+    },
+    {
+      "id": "kp:word.word_plane",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 plane",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_plane"
+    },
+    {
+      "id": "kp:word.word_boat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 boat",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_boat"
+    },
+    {
+      "id": "kp:word.word_truck",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 truck",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_truck"
+    },
+    {
+      "id": "kp:word.word_taxi",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 taxi",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_taxi"
+    },
+    {
+      "id": "kp:word.word_helicopter",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 helicopter",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_helicopter"
+    },
+    {
+      "id": "kp:word.word_rocket",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rocket",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rocket"
+    },
+    {
+      "id": "kp:word.word_subway",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 subway",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_subway"
+    },
+    {
+      "id": "kp:word.word_grandma",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 grandma",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_grandma"
+    },
+    {
+      "id": "kp:word.word_grandpa",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 grandpa",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_grandpa"
+    },
+    {
+      "id": "kp:word.word_brother",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 brother",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_brother"
+    },
+    {
+      "id": "kp:word.word_friend",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 friend",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_friend"
+    },
+    {
+      "id": "kp:word.word_teacher",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 teacher",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_teacher"
+    },
+    {
+      "id": "kp:word.word_doctor",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 doctor",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_doctor"
+    },
+    {
+      "id": "kp:word.word_nurse",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 nurse",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_nurse"
+    },
+    {
+      "id": "kp:word.word_police_officer",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 police officer",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_police_officer"
+    },
+    {
+      "id": "kp:word.word_farmer",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 farmer",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_farmer"
+    },
+    {
+      "id": "kp:word.word_cook",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cook",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cook"
+    },
+    {
+      "id": "kp:word.word_hand",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hand",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hand"
+    },
+    {
+      "id": "kp:word.word_foot",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 foot",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_foot"
+    },
+    {
+      "id": "kp:word.word_mouth",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mouth",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_mouth"
+    },
+    {
+      "id": "kp:word.word_hair",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hair",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hair"
+    },
+    {
+      "id": "kp:word.word_arm",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 arm",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_arm"
+    },
+    {
+      "id": "kp:word.word_finger",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 finger",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_finger"
+    },
+    {
+      "id": "kp:word.word_knee",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 knee",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_knee"
+    },
+    {
+      "id": "kp:word.word_back",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 back",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_back"
+    },
+    {
+      "id": "kp:word.word_face",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 face",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_face"
+    },
+    {
+      "id": "kp:word.word_shirt",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 shirt",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_shirt"
+    },
+    {
+      "id": "kp:word.word_dress",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dress",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_dress"
+    },
+    {
+      "id": "kp:word.word_shoes",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 shoes",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_shoes"
+    },
+    {
+      "id": "kp:word.word_coat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 coat",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_coat"
+    },
+    {
+      "id": "kp:word.word_pants",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pants",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pants"
+    },
+    {
+      "id": "kp:word.word_skirt",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 skirt",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_skirt"
+    },
+    {
+      "id": "kp:word.word_scarf",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 scarf",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_scarf"
+    },
+    {
+      "id": "kp:word.word_gloves",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 gloves",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_gloves"
+    },
+    {
+      "id": "kp:word.word_glasses",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 glasses",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_glasses"
+    },
+    {
+      "id": "kp:word.word_ball",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 ball",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_ball"
+    },
+    {
+      "id": "kp:word.word_doll",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 doll",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_doll"
+    },
+    {
+      "id": "kp:word.word_blocks",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 blocks",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_blocks"
+    },
+    {
+      "id": "kp:word.word_robot",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 robot",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_robot"
+    },
+    {
+      "id": "kp:word.word_balloon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 balloon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_balloon"
+    },
+    {
+      "id": "kp:word.word_puzzle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 puzzle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_puzzle"
+    },
+    {
+      "id": "kp:word.word_teddy_bear",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 teddy bear",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_teddy_bear"
+    },
+    {
+      "id": "kp:word.word_car_toy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 car toy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_car_toy"
+    },
+    {
+      "id": "kp:word.word_drum",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 drum",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_drum"
+    },
+    {
+      "id": "kp:word.word_plate",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 plate",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_plate"
+    },
+    {
+      "id": "kp:word.word_bowl",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bowl",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bowl"
+    },
+    {
+      "id": "kp:word.word_spoon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 spoon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_spoon"
+    },
+    {
+      "id": "kp:word.word_fork",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fork",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_fork"
+    },
+    {
+      "id": "kp:word.word_knife",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 knife",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_knife"
+    },
+    {
+      "id": "kp:word.word_bottle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bottle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bottle"
+    },
+    {
+      "id": "kp:word.word_tree",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tree",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tree"
+    },
+    {
+      "id": "kp:word.word_flower",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 flower",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_flower"
+    },
+    {
+      "id": "kp:word.word_grass",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 grass",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_grass"
+    },
+    {
+      "id": "kp:word.word_leaf",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 leaf",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_leaf"
+    },
+    {
+      "id": "kp:word.word_mountain",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mountain",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_mountain"
+    },
+    {
+      "id": "kp:word.word_river",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 river",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_river"
+    },
+    {
+      "id": "kp:word.word_sea",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sea",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sea"
+    },
+    {
+      "id": "kp:word.word_moon",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 moon",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_moon"
+    },
+    {
+      "id": "kp:word.word_cloud",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cloud",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cloud"
+    },
+    {
+      "id": "kp:word.word_fire",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fire",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_fire"
+    },
+    {
+      "id": "kp:word.word_stone",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 stone",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_stone"
+    },
+    {
+      "id": "kp:word.word_sand",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sand",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sand"
+    },
+    {
+      "id": "kp:word.word_school",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 school",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_school"
+    },
+    {
+      "id": "kp:word.word_zoo",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 zoo",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_zoo"
+    },
+    {
+      "id": "kp:word.word_hospital",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hospital",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hospital"
+    },
+    {
+      "id": "kp:word.word_library",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 library",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_library"
+    },
+    {
+      "id": "kp:word.word_playground",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 playground",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_playground"
+    },
+    {
+      "id": "kp:word.word_restaurant",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 restaurant",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_restaurant"
+    },
+    {
+      "id": "kp:word.word_farm",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 farm",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_farm"
+    },
+    {
+      "id": "kp:word.word_beach",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 beach",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_beach"
+    },
+    {
+      "id": "kp:word.word_museum",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 museum",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_museum"
+    },
+    {
+      "id": "kp:word.word_run",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 run",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_run"
+    },
+    {
+      "id": "kp:word.word_walk",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 walk",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_walk"
+    },
+    {
+      "id": "kp:word.word_jump",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 jump",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_jump"
+    },
+    {
+      "id": "kp:word.word_swim",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 swim",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_swim"
+    },
+    {
+      "id": "kp:word.word_fly",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fly",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_fly"
+    },
+    {
+      "id": "kp:word.word_eat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 eat",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_eat"
+    },
+    {
+      "id": "kp:word.word_drink",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 drink",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_drink"
+    },
+    {
+      "id": "kp:word.word_sleep",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sleep",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sleep"
+    },
+    {
+      "id": "kp:word.word_read",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 read",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_read"
+    },
+    {
+      "id": "kp:word.word_write",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 write",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_write"
+    },
+    {
+      "id": "kp:word.word_draw",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 draw",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_draw"
+    },
+    {
+      "id": "kp:word.word_sing",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sing",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sing"
+    },
+    {
+      "id": "kp:word.word_dance",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dance",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_dance"
+    },
+    {
+      "id": "kp:word.word_play",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 play",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_play"
+    },
+    {
+      "id": "kp:word.word_clap",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 clap",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_clap"
+    },
+    {
+      "id": "kp:word.word_listen",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 listen",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_listen"
+    },
+    {
+      "id": "kp:word.word_look",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 look",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_look"
+    },
+    {
+      "id": "kp:word.word_open",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 open",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_open"
+    },
+    {
+      "id": "kp:word.word_close",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 close",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_close"
+    },
+    {
+      "id": "kp:word.word_bed",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bed",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bed"
+    },
+    {
+      "id": "kp:word.word_sofa",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sofa",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sofa"
+    },
+    {
+      "id": "kp:word.word_door",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 door",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_door"
+    },
+    {
+      "id": "kp:word.word_window",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 window",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_window"
+    },
+    {
+      "id": "kp:word.word_table",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 table",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_table"
+    },
+    {
+      "id": "kp:word.word_lamp",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lamp",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_lamp"
+    },
+    {
+      "id": "kp:word.word_mirror",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mirror",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_mirror"
+    },
+    {
+      "id": "kp:word.word_toilet",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 toilet",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_toilet"
+    },
+    {
+      "id": "kp:word.word_key",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 key",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_key"
+    },
+    {
+      "id": "kp:word.word_happy",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 happy",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_happy"
+    },
+    {
+      "id": "kp:word.word_sad",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sad",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_sad"
+    },
+    {
+      "id": "kp:word.word_angry",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 angry",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_angry"
+    },
+    {
+      "id": "kp:word.word_hungry",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hungry",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hungry"
+    },
+    {
+      "id": "kp:word.word_thirsty",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 thirsty",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_thirsty"
+    },
+    {
+      "id": "kp:word.word_afraid",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 afraid",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_afraid"
+    },
+    {
+      "id": "kp:word.word_surprised",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 surprised",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_surprised"
+    },
+    {
+      "id": "kp:word.word_excited",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 excited",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_excited"
+    },
+    {
+      "id": "kp:word.word_calm",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 calm",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_calm"
+    },
+    {
+      "id": "kp:word.word_big",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 big",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_big"
+    },
+    {
+      "id": "kp:word.word_small",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 small",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_small"
+    },
+    {
+      "id": "kp:word.word_long",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 long",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_long"
+    }
+  ]
+}

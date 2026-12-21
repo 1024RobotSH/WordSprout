@@ -115,24 +115,6 @@ export function SettingsPage() {
             control={<Switch checked={settings.highContrast} onChange={(v) => patch({ highContrast: v })} ariaLabel={label('copy.settings.contrast')} />}
           />
           <SetRow
-            ic="⏳"
-            title={label('copy.settings.responseTime')}
-            desc={label('copy.settings.responseTimeD')}
-            control={<Switch checked={settings.longerResponseTime} onChange={(v) => patch({ longerResponseTime: v })} ariaLabel={label('copy.settings.responseTime')} />}
-          />
-          <SetRow
-            ic="🏷️"
-            title={label('copy.settings.labelOnRetry')}
-            desc={label('copy.settings.labelOnRetryD')}
-            control={<Switch checked={settings.labelOnRetry} onChange={(v) => patch({ labelOnRetry: v })} ariaLabel={label('copy.settings.labelOnRetry')} />}
-          />
-          <SetRow
-            ic="🔔"
-            title={label('copy.settings.reminder')}
-            desc={label('copy.settings.reminderD')}
-            control={<Switch checked={settings.dailyReminderEnabled} onChange={(v) => patch({ dailyReminderEnabled: v })} ariaLabel={label('copy.settings.reminder')} />}
-          />
-          <SetRow
             ic="⏱️"
             title={label('copy.settings.studyMinutes')}
             desc={label('copy.settings.studyMinutesD')}

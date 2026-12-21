@@ -32,8 +32,8 @@ for (const img of imageManifest.images) {
 
 // 2. 音频脚本：approved 必须存在物理文件（public/audio/，命名 12.5：
 //    {类型}_{内容}_{口音}_{版本}.{扩展名}）；approved 行须覆盖全部首发口音、版本同步
-//    （首发口径 LAUNCH_ACCENTS，决策 2026-12-18；非首发口音行保持 draft 即可）
-const LAUNCH_ACCENTS = ['en-US'];
+//    （双口音口径 LAUNCH_ACCENTS，2026-12-21 决策；en-US 与 en-GB 均须 approved）
+const LAUNCH_ACCENTS = ['en-US', 'en-GB'];
 const byId = new Map();
 for (const s of audioScripts.scripts) {
   if (!byId.has(s.audioId)) byId.set(s.audioId, []);

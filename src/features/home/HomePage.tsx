@@ -7,7 +7,6 @@
  */
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Chip } from '@/components/ui';
 import { SproutBuddy } from '@/components/SproutBuddy';
 import { TabBar } from '@/components/TabBar';
 import { useToast } from '@/components/Toast';
@@ -97,6 +96,7 @@ export function HomePage() {
         completedLessonIds: data?.completedLessonIds ?? new Set(),
         masteryStates: data?.masteryStates ?? [],
         openedUnits: settings?.openedUnits ?? [],
+        openedLevels: settings?.openedLevels ?? [],
       },
       completedToday: data?.completedToday ?? 0,
       dueReviewCount: data?.reviewItems.length ?? 0,
@@ -149,9 +149,14 @@ export function HomePage() {
             <div className="hh">{t('copy.home.title', undefined, settings?.zhAssist)}</div>
           </div>
           <div style={{ flex: 1 }} />
-          <Chip color="orange" className="" >
+          <button
+            className="chip orange"
+            style={{ border: 'none', cursor: 'pointer' }}
+            onClick={() => navigate('/rewards')}
+            aria-label={t('copy.home.starsTitle', undefined, settings?.zhAssist)}
+          >
             ⭐ {data.stars}
-          </Chip>
+          </button>
           <button
             className="audio-mini"
             title={t('copy.home.parentHold', undefined, settings?.zhAssist)}
@@ -216,7 +221,7 @@ export function HomePage() {
             <div className="big-ic">🔁</div>
           </button>
 
-          <button className="tile orange" onClick={() => show(t('copy.common.boxComingSoon', undefined, settings?.zhAssist))}>
+          <button className="tile orange" onClick={() => navigate('/box')}>
             <div className="tic">{zh ? '单词宝箱' : 'Word box'}</div>
             <div className="ttl">{t('copy.home.boxTitle', undefined, settings?.zhAssist)}</div>
             <div className="sub">{t('copy.home.boxSub', { n: data.collectedWords }, settings?.zhAssist)}</div>

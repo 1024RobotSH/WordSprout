@@ -12,19 +12,19 @@ export interface CreditEntry {
 export const ASSET_CREDITS: CreditEntry[] = [
   {
     name: 'Twemoji',
-    usage: '词卡插画（CC-BY 4.0，生成词图时署名）',
+    usage: '词卡插画与故事页场景图（Twemoji SVG + 原创 SVG 构图，CC-BY 4.0）',
     license: 'CC-BY 4.0',
     url: 'https://github.com/jdecked/twemoji',
   },
   {
     name: 'OpenMoji',
-    usage: '备选词卡插画素材',
+    usage: '备选词卡插画素材（当前未使用）',
     license: 'CC-BY-SA 4.0',
     url: 'https://openmoji.org',
   },
   {
     name: 'Kenney Game Assets',
-    usage: '备选场景图 / 物品插画素材',
+    usage: '备选场景图 / 物品插画素材（当前未使用）',
     license: 'CC0 1.0',
     url: 'https://kenney.nl/assets',
   },
@@ -36,7 +36,7 @@ export const ASSET_CREDITS: CreditEntry[] = [
   },
   {
     name: 'Kokoro-82M',
-    usage: '备选本地语音合成模型',
+    usage: '备选本地语音合成模型（当前未使用）',
     license: 'Apache-2.0',
     url: 'https://huggingface.co/hexgrad/Kokoro-82M',
   },

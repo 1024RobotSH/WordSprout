@@ -20,11 +20,9 @@ import { join } from 'node:path';
 export const TOTAL_WORD_COUNT = 534; // PRD 3.2.1：全量词库唯一词数
 
 /**
- * 首发口音模式（决策 2026-12-18，PRD V2.3.1 第 17 条）：首发仅 en-US，en-GB 推迟。
- * 音频脚本保留双口音记录行（en-GB 可保持 draft），但已审核课程/词库的准入只要求首发口音 approved。
- * 恢复双口音批次时改为 ['en-US', 'en-GB'] 并同步单测。
+ * 双口音口径（2026-12-21 决策）：en-US 与 en-GB 均需 approved；变更时同步 settings.ts 与门禁单测。
  */
-export const LAUNCH_ACCENTS = Object.freeze(['en-US']);
+export const LAUNCH_ACCENTS = Object.freeze(['en-US', 'en-GB']);
 
 /* ---------- 5.2.1 映射表（与 src/data/activityTypes.ts 保持一致，脚本不依赖 TS 编译） ---------- */
 export const GCODE_TYPE_MAP = Object.freeze({

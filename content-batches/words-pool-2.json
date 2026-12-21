@@ -1,0 +1,4375 @@
+{
+  "batchId": "words-pool-2",
+  "description": "全量词库批次 2：来自 docs/word-candidates.csv 的候选词与词知识点",
+  "updatedAt": "2026-12-21T00:00:00+08:00",
+  "words": [
+    {
+      "id": "word_short",
+      "word": "short",
+      "meaningZh": "短",
+      "category": "C24",
+      "emoji": "📐",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_tall",
+      "word": "tall",
+      "meaningZh": "高",
+      "category": "C24",
+      "emoji": "🦒",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_fast",
+      "word": "fast",
+      "meaningZh": "快",
+      "category": "C24",
+      "emoji": "⚡",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_slow",
+      "word": "slow",
+      "meaningZh": "慢",
+      "category": "C24",
+      "emoji": "🐌",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_new",
+      "word": "new",
+      "meaningZh": "新",
+      "category": "C24",
+      "emoji": "✨",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_old",
+      "word": "old",
+      "meaningZh": "旧",
+      "category": "C24",
+      "emoji": "🏚️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_clean",
+      "word": "clean",
+      "meaningZh": "干净",
+      "category": "C24",
+      "emoji": "🧼",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_dirty",
+      "word": "dirty",
+      "meaningZh": "脏",
+      "category": "C24",
+      "emoji": "🧹",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_soft",
+      "word": "soft",
+      "meaningZh": "柔软",
+      "category": "C24",
+      "emoji": "🧸",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_hard",
+      "word": "hard",
+      "meaningZh": "硬",
+      "category": "C24",
+      "emoji": "🪨",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_in",
+      "word": "in",
+      "meaningZh": "里面",
+      "category": "C25",
+      "emoji": "📥",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_on",
+      "word": "on",
+      "meaningZh": "上面",
+      "category": "C25",
+      "emoji": "⬆️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_under",
+      "word": "under",
+      "meaningZh": "下面",
+      "category": "C25",
+      "emoji": "⬇️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_behind",
+      "word": "behind",
+      "meaningZh": "后面",
+      "category": "C25",
+      "emoji": "↩️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_in_front_of",
+      "word": "in front of",
+      "meaningZh": "前面",
+      "category": "C25",
+      "emoji": "➡️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_next_to",
+      "word": "next to",
+      "meaningZh": "旁边",
+      "category": "C25",
+      "emoji": "↔️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_between",
+      "word": "between",
+      "meaningZh": "中间",
+      "category": "C25",
+      "emoji": "↕️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_up",
+      "word": "up",
+      "meaningZh": "向上",
+      "category": "C25",
+      "emoji": "⤴️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_down",
+      "word": "down",
+      "meaningZh": "向下",
+      "category": "C25",
+      "emoji": "⤵️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_here",
+      "word": "here",
+      "meaningZh": "这里",
+      "category": "C25",
+      "emoji": "📍",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_there",
+      "word": "there",
+      "meaningZh": "那里",
+      "category": "C25",
+      "emoji": "📌",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_class",
+      "word": "class",
+      "meaningZh": "班级",
+      "category": "C26",
+      "emoji": "🏫",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_lesson",
+      "word": "lesson",
+      "meaningZh": "课程",
+      "category": "C26",
+      "emoji": "📖",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_homework",
+      "word": "homework",
+      "meaningZh": "作业",
+      "category": "C26",
+      "emoji": "📝",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_test",
+      "word": "test",
+      "meaningZh": "测验",
+      "category": "C26",
+      "emoji": "📄",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_library_book",
+      "word": "library book",
+      "meaningZh": "图书",
+      "category": "C26",
+      "emoji": "📚",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_pencil_case",
+      "word": "pencil case",
+      "meaningZh": "笔袋",
+      "category": "C26",
+      "emoji": "👝",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_teacher_desk",
+      "word": "teacher desk",
+      "meaningZh": "讲台",
+      "category": "C26",
+      "emoji": "🪑",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_playtime",
+      "word": "playtime",
+      "meaningZh": "课间",
+      "category": "C26",
+      "emoji": "⏰",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_rule",
+      "word": "rule",
+      "meaningZh": "规则",
+      "category": "C26",
+      "emoji": "📋",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_football",
+      "word": "football",
+      "meaningZh": "足球",
+      "category": "C27",
+      "emoji": "⚽",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_basketball",
+      "word": "basketball",
+      "meaningZh": "篮球",
+      "category": "C27",
+      "emoji": "🏀",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_tennis",
+      "word": "tennis",
+      "meaningZh": "网球",
+      "category": "C27",
+      "emoji": "🎾",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_baseball",
+      "word": "baseball",
+      "meaningZh": "棒球",
+      "category": "C27",
+      "emoji": "⚾",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_volleyball",
+      "word": "volleyball",
+      "meaningZh": "排球",
+      "category": "C27",
+      "emoji": "🏐",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_swimming",
+      "word": "swimming",
+      "meaningZh": "游泳",
+      "category": "C27",
+      "emoji": "🏊",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_running",
+      "word": "running",
+      "meaningZh": "跑步",
+      "category": "C27",
+      "emoji": "🏃",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_cycling",
+      "word": "cycling",
+      "meaningZh": "骑车",
+      "category": "C27",
+      "emoji": "🚴",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_skating",
+      "word": "skating",
+      "meaningZh": "滑冰",
+      "category": "C27",
+      "emoji": "⛸️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_climbing",
+      "word": "climbing",
+      "meaningZh": "攀爬",
+      "category": "C27",
+      "emoji": "🧗",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_birthday",
+      "word": "birthday",
+      "meaningZh": "生日",
+      "category": "C28",
+      "emoji": "🎂",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_party",
+      "word": "party",
+      "meaningZh": "派对",
+      "category": "C28",
+      "emoji": "🎉",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_gift",
+      "word": "gift",
+      "meaningZh": "礼物",
+      "category": "C28",
+      "emoji": "🎁",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_candle",
+      "word": "candle",
+      "meaningZh": "蜡烛",
+      "category": "C28",
+      "emoji": "🕯️",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_card",
+      "word": "card",
+      "meaningZh": "贺卡",
+      "category": "C28",
+      "emoji": "💌",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_firework",
+      "word": "firework",
+      "meaningZh": "烟花",
+      "category": "C28",
+      "emoji": "🎆",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_dragon_boat",
+      "word": "dragon boat",
+      "meaningZh": "龙舟",
+      "category": "C28",
+      "emoji": "🐉",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_mooncake",
+      "word": "mooncake",
+      "meaningZh": "月饼",
+      "category": "C28",
+      "emoji": "🥮",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_christmas",
+      "word": "Christmas",
+      "meaningZh": "圣诞节",
+      "category": "C28",
+      "emoji": "🎄",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_new_year",
+      "word": "New Year",
+      "meaningZh": "新年",
+      "category": "C28",
+      "emoji": "🎊",
+      "vocabularyType": "listening_only",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_bat",
+      "word": "bat",
+      "meaningZh": "蝙蝠",
+      "category": "C08",
+      "emoji": "🦇",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_mat",
+      "word": "mat",
+      "meaningZh": "垫子",
+      "category": "C22",
+      "emoji": "🟫",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_fan",
+      "word": "fan",
+      "meaningZh": "风扇",
+      "category": "C22",
+      "emoji": "🌀",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_can",
+      "word": "can",
+      "meaningZh": "能；会",
+      "category": "C21",
+      "emoji": "💪",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_man",
+      "word": "man",
+      "meaningZh": "男人",
+      "category": "C14",
+      "emoji": "👨",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_tag",
+      "word": "tag",
+      "meaningZh": "标签",
+      "category": "C02",
+      "emoji": "🏷️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_mad",
+      "word": "mad",
+      "meaningZh": "生气的",
+      "category": "C23",
+      "emoji": "😠",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_tip",
+      "word": "tip",
+      "meaningZh": "尖端",
+      "category": "C24",
+      "emoji": "☝️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_dip",
+      "word": "dip",
+      "meaningZh": "蘸",
+      "category": "C21",
+      "emoji": "🥄",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_dig",
+      "word": "dig",
+      "meaningZh": "挖",
+      "category": "C21",
+      "emoji": "⛏️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_lid",
+      "word": "lid",
+      "meaningZh": "盖子",
+      "category": "C18",
+      "emoji": "🫙",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_hid",
+      "word": "hid",
+      "meaningZh": "躲藏",
+      "category": "C21",
+      "emoji": "🙈",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_bin",
+      "word": "bin",
+      "meaningZh": "垃圾桶",
+      "category": "C18",
+      "emoji": "🗑️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_fin",
+      "word": "fin",
+      "meaningZh": "鱼鳍",
+      "category": "C08",
+      "emoji": "🦈",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_win",
+      "word": "win",
+      "meaningZh": "赢",
+      "category": "C21",
+      "emoji": "🏆",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_peg",
+      "word": "peg",
+      "meaningZh": "木钉",
+      "category": "C18",
+      "emoji": "📌",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_men",
+      "word": "men",
+      "meaningZh": "男人们",
+      "category": "C14",
+      "emoji": "👬",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_net",
+      "word": "net",
+      "meaningZh": "网",
+      "category": "C17",
+      "emoji": "🥅",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_wet",
+      "word": "wet",
+      "meaningZh": "湿的",
+      "category": "C24",
+      "emoji": "💧",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_jet",
+      "word": "jet",
+      "meaningZh": "喷气式飞机",
+      "category": "C13",
+      "emoji": "✈️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_pet",
+      "word": "pet",
+      "meaningZh": "宠物",
+      "category": "C08",
+      "emoji": "🐾",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_get",
+      "word": "get",
+      "meaningZh": "得到",
+      "category": "C21",
+      "emoji": "🤲",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_dot",
+      "word": "dot",
+      "meaningZh": "点",
+      "category": "C04",
+      "emoji": "🔘",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_lot",
+      "word": "lot",
+      "meaningZh": "许多",
+      "category": "C24",
+      "emoji": "🔢",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_top",
+      "word": "top",
+      "meaningZh": "顶部",
+      "category": "C25",
+      "emoji": "🔝",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_mop",
+      "word": "mop",
+      "meaningZh": "拖把",
+      "category": "C18",
+      "emoji": "🧹",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_hop",
+      "word": "hop",
+      "meaningZh": "单脚跳",
+      "category": "C21",
+      "emoji": "🦘",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_pop",
+      "word": "pop",
+      "meaningZh": "爆裂声",
+      "category": "C21",
+      "emoji": "💥",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_box",
+      "word": "box",
+      "meaningZh": "盒子",
+      "category": "C22",
+      "emoji": "📦",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_nod",
+      "word": "nod",
+      "meaningZh": "点头",
+      "category": "C21",
+      "emoji": "🙂",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_rod",
+      "word": "rod",
+      "meaningZh": "棍子",
+      "category": "C17",
+      "emoji": "🪄",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_cut",
+      "word": "cut",
+      "meaningZh": "剪；切",
+      "category": "C21",
+      "emoji": "✂️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_hut",
+      "word": "hut",
+      "meaningZh": "小屋",
+      "category": "C20",
+      "emoji": "🛖",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_fun",
+      "word": "fun",
+      "meaningZh": "有趣的",
+      "category": "C24",
+      "emoji": "😄",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_gun",
+      "word": "gun",
+      "meaningZh": "枪",
+      "category": "C17",
+      "emoji": "🔫",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_bun",
+      "word": "bun",
+      "meaningZh": "小圆面包",
+      "category": "C12",
+      "emoji": "🥯",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_mud",
+      "word": "mud",
+      "meaningZh": "泥巴",
+      "category": "C19",
+      "emoji": "🟫",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_bug",
+      "word": "bug",
+      "meaningZh": "虫子",
+      "category": "C09",
+      "emoji": "🐛",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_rug",
+      "word": "rug",
+      "meaningZh": "地毯",
+      "category": "C22",
+      "emoji": "🧶",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.cvc"
+    },
+    {
+      "id": "word_chop",
+      "word": "chop",
+      "meaningZh": "砍；切碎",
+      "category": "C21",
+      "emoji": "🪓",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ch_words"
+    },
+    {
+      "id": "word_chin",
+      "word": "chin",
+      "meaningZh": "下巴",
+      "category": "C15",
+      "emoji": "😀",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ch_words"
+    },
+    {
+      "id": "word_chess",
+      "word": "chess",
+      "meaningZh": "国际象棋",
+      "category": "C17",
+      "emoji": "♟️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ch_words"
+    },
+    {
+      "id": "word_chest",
+      "word": "chest",
+      "meaningZh": "胸部",
+      "category": "C15",
+      "emoji": "🫀",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ch"
+    },
+    {
+      "id": "word_much",
+      "word": "much",
+      "meaningZh": "许多",
+      "category": "C24",
+      "emoji": "➕",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ch"
+    },
+    {
+      "id": "word_rich",
+      "word": "rich",
+      "meaningZh": "富有的",
+      "category": "C24",
+      "emoji": "💰",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ch"
+    },
+    {
+      "id": "word_such",
+      "word": "such",
+      "meaningZh": "这样的",
+      "category": "C24",
+      "emoji": "🔍",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ch"
+    },
+    {
+      "id": "word_chat",
+      "word": "chat",
+      "meaningZh": "聊天",
+      "category": "C21",
+      "emoji": "💬",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ch"
+    },
+    {
+      "id": "word_dish",
+      "word": "dish",
+      "meaningZh": "盘子",
+      "category": "C18",
+      "emoji": "🍽️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.sh_words"
+    },
+    {
+      "id": "word_wish",
+      "word": "wish",
+      "meaningZh": "愿望",
+      "category": "C23",
+      "emoji": "🌠",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.sh_words"
+    },
+    {
+      "id": "word_wash",
+      "word": "wash",
+      "meaningZh": "洗",
+      "category": "C21",
+      "emoji": "🚿",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.sh_words"
+    },
+    {
+      "id": "word_shell",
+      "word": "shell",
+      "meaningZh": "贝壳",
+      "category": "C19",
+      "emoji": "🐚",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.sh"
+    },
+    {
+      "id": "word_brush",
+      "word": "brush",
+      "meaningZh": "刷子",
+      "category": "C02",
+      "emoji": "🖌️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.sh"
+    },
+    {
+      "id": "word_flash",
+      "word": "flash",
+      "meaningZh": "闪光",
+      "category": "C19",
+      "emoji": "⚡",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.sh"
+    },
+    {
+      "id": "word_crash",
+      "word": "crash",
+      "meaningZh": "碰撞",
+      "category": "C21",
+      "emoji": "💥",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.sh"
+    },
+    {
+      "id": "word_moth",
+      "word": "moth",
+      "meaningZh": "飞蛾",
+      "category": "C09",
+      "emoji": "🦋",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.th_words"
+    },
+    {
+      "id": "word_math",
+      "word": "math",
+      "meaningZh": "数学",
+      "category": "C26",
+      "emoji": "➗",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.th_words"
+    },
+    {
+      "id": "word_this",
+      "word": "this",
+      "meaningZh": "这个",
+      "category": "C25",
+      "emoji": "👇",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.th"
+    },
+    {
+      "id": "word_that",
+      "word": "that",
+      "meaningZh": "那个",
+      "category": "C25",
+      "emoji": "👉",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.th"
+    },
+    {
+      "id": "word_then",
+      "word": "then",
+      "meaningZh": "然后",
+      "category": "C07",
+      "emoji": "➡️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.th"
+    },
+    {
+      "id": "word_them",
+      "word": "them",
+      "meaningZh": "他们（宾格）",
+      "category": "C14",
+      "emoji": "👥",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.th"
+    },
+    {
+      "id": "word_with",
+      "word": "with",
+      "meaningZh": "和……一起",
+      "category": "C01",
+      "emoji": "🤝",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.th_words"
+    },
+    {
+      "id": "word_wing",
+      "word": "wing",
+      "meaningZh": "翅膀",
+      "category": "C09",
+      "emoji": "🪽",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ng_words"
+    },
+    {
+      "id": "word_bang",
+      "word": "bang",
+      "meaningZh": "砰的一声",
+      "category": "C21",
+      "emoji": "💥",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ng_words"
+    },
+    {
+      "id": "word_hang",
+      "word": "hang",
+      "meaningZh": "悬挂",
+      "category": "C21",
+      "emoji": "🪝",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ng"
+    },
+    {
+      "id": "word_thing",
+      "word": "thing",
+      "meaningZh": "东西；事情",
+      "category": "C24",
+      "emoji": "🔹",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ng"
+    },
+    {
+      "id": "word_spring",
+      "word": "spring",
+      "meaningZh": "春天",
+      "category": "C07",
+      "emoji": "🌱",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ng_words"
+    },
+    {
+      "id": "word_lock",
+      "word": "lock",
+      "meaningZh": "锁",
+      "category": "C22",
+      "emoji": "🔐",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ck_words"
+    },
+    {
+      "id": "word_kick",
+      "word": "kick",
+      "meaningZh": "踢",
+      "category": "C21",
+      "emoji": "🦶",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ck_words"
+    },
+    {
+      "id": "word_pack",
+      "word": "pack",
+      "meaningZh": "打包",
+      "category": "C21",
+      "emoji": "🧳",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ck_words"
+    },
+    {
+      "id": "word_neck",
+      "word": "neck",
+      "meaningZh": "脖子",
+      "category": "C15",
+      "emoji": "🧣",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ck"
+    },
+    {
+      "id": "word_sick",
+      "word": "sick",
+      "meaningZh": "生病的",
+      "category": "C23",
+      "emoji": "🤒",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ck"
+    },
+    {
+      "id": "word_pick",
+      "word": "pick",
+      "meaningZh": "采摘；挑选",
+      "category": "C21",
+      "emoji": "🤏",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.ck"
+    },
+    {
+      "id": "word_quit",
+      "word": "quit",
+      "meaningZh": "停止；离开",
+      "category": "C21",
+      "emoji": "⏹️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.qu"
+    },
+    {
+      "id": "word_squid",
+      "word": "squid",
+      "meaningZh": "鱿鱼",
+      "category": "C08",
+      "emoji": "🦑",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.qu"
+    },
+    {
+      "id": "word_quest",
+      "word": "quest",
+      "meaningZh": "探险；寻找",
+      "category": "C21",
+      "emoji": "🧭",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.qu"
+    },
+    {
+      "id": "word_liquid",
+      "word": "liquid",
+      "meaningZh": "液体",
+      "category": "C12",
+      "emoji": "🧪",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.digraph.qu"
+    },
+    {
+      "id": "word_step",
+      "word": "step",
+      "meaningZh": "脚步；台阶",
+      "category": "C21",
+      "emoji": "👣",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.blend"
+    },
+    {
+      "id": "word_trip",
+      "word": "trip",
+      "meaningZh": "旅行",
+      "category": "C13",
+      "emoji": "🗺️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.blend"
+    },
+    {
+      "id": "word_flag",
+      "word": "flag",
+      "meaningZh": "旗帜",
+      "category": "C17",
+      "emoji": "🚩",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.blend"
+    },
+    {
+      "id": "word_spin",
+      "word": "spin",
+      "meaningZh": "旋转",
+      "category": "C21",
+      "emoji": "🔄",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.blend"
+    },
+    {
+      "id": "word_plan",
+      "word": "plan",
+      "meaningZh": "计划",
+      "category": "C26",
+      "emoji": "📋",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.blend"
+    },
+    {
+      "id": "word_lake",
+      "word": "lake",
+      "meaningZh": "湖",
+      "category": "C19",
+      "emoji": "🏞️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_a"
+    },
+    {
+      "id": "word_game",
+      "word": "game",
+      "meaningZh": "游戏",
+      "category": "C17",
+      "emoji": "🎲",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_a"
+    },
+    {
+      "id": "word_make",
+      "word": "make",
+      "meaningZh": "制作",
+      "category": "C21",
+      "emoji": "🛠️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_a"
+    },
+    {
+      "id": "word_late",
+      "word": "late",
+      "meaningZh": "迟到的",
+      "category": "C24",
+      "emoji": "🕰️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_a"
+    },
+    {
+      "id": "word_line",
+      "word": "line",
+      "meaningZh": "线；排队",
+      "category": "C04",
+      "emoji": "➖",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_i"
+    },
+    {
+      "id": "word_time",
+      "word": "time",
+      "meaningZh": "时间",
+      "category": "C07",
+      "emoji": "⏱️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_i"
+    },
+    {
+      "id": "word_nice",
+      "word": "nice",
+      "meaningZh": "友好的；好的",
+      "category": "C24",
+      "emoji": "👍",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_i"
+    },
+    {
+      "id": "word_slide",
+      "word": "slide",
+      "meaningZh": "滑梯",
+      "category": "C17",
+      "emoji": "🛝",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_i"
+    },
+    {
+      "id": "word_rope",
+      "word": "rope",
+      "meaningZh": "绳子",
+      "category": "C17",
+      "emoji": "🪢",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_o"
+    },
+    {
+      "id": "word_note",
+      "word": "note",
+      "meaningZh": "笔记；便条",
+      "category": "C02",
+      "emoji": "📝",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_o"
+    },
+    {
+      "id": "word_hole",
+      "word": "hole",
+      "meaningZh": "洞",
+      "category": "C19",
+      "emoji": "🕳️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_o"
+    },
+    {
+      "id": "word_hope",
+      "word": "hope",
+      "meaningZh": "希望",
+      "category": "C23",
+      "emoji": "💫",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_o"
+    },
+    {
+      "id": "word_june",
+      "word": "June",
+      "meaningZh": "六月",
+      "category": "C07",
+      "emoji": "📆",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_u"
+    },
+    {
+      "id": "word_tune",
+      "word": "tune",
+      "meaningZh": "曲调",
+      "category": "C17",
+      "emoji": "🎶",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_u"
+    },
+    {
+      "id": "word_huge",
+      "word": "huge",
+      "meaningZh": "巨大的",
+      "category": "C24",
+      "emoji": "🐋",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_u"
+    },
+    {
+      "id": "word_mule",
+      "word": "mule",
+      "meaningZh": "骡子",
+      "category": "C08",
+      "emoji": "🐴",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_u"
+    },
+    {
+      "id": "word_use",
+      "word": "use",
+      "meaningZh": "使用",
+      "category": "C21",
+      "emoji": "🔧",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.magic_e_u"
+    },
+    {
+      "id": "word_rain",
+      "word": "rain",
+      "meaningZh": "雨",
+      "category": "C05",
+      "emoji": "🌧️",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.vowel_teams"
+    },
+    {
+      "id": "word_tail",
+      "word": "tail",
+      "meaningZh": "尾巴",
+      "category": "C08",
+      "emoji": "🐒",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.vowel_teams"
+    },
+    {
+      "id": "word_goat",
+      "word": "goat",
+      "meaningZh": "山羊",
+      "category": "C08",
+      "emoji": "🐐",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.vowel_teams"
+    },
+    {
+      "id": "word_feet",
+      "word": "feet",
+      "meaningZh": "脚（复数）",
+      "category": "C15",
+      "emoji": "🦶",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.vowel_teams"
+    },
+    {
+      "id": "word_seed",
+      "word": "seed",
+      "meaningZh": "种子",
+      "category": "C19",
+      "emoji": "🌰",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.vowel_teams"
+    },
+    {
+      "id": "word_girl",
+      "word": "girl",
+      "meaningZh": "女孩",
+      "category": "C14",
+      "emoji": "👧",
+      "vocabularyType": "decodable",
+      "decodableAt": "kp:phonics.vowel_teams"
+    },
+    {
+      "id": "word_said",
+      "word": "said",
+      "meaningZh": "说（过去式）",
+      "category": "C21",
+      "emoji": "🗣️",
+      "vocabularyType": "story_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_was",
+      "word": "was",
+      "meaningZh": "是（过去式）",
+      "category": "C26",
+      "emoji": "🔤",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_they",
+      "word": "they",
+      "meaningZh": "他们",
+      "category": "C14",
+      "emoji": "👥",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_were",
+      "word": "were",
+      "meaningZh": "是（过去式）",
+      "category": "C26",
+      "emoji": "🔤",
+      "vocabularyType": "story_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_where",
+      "word": "where",
+      "meaningZh": "哪里",
+      "category": "C25",
+      "emoji": "❓",
+      "vocabularyType": "story_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_what",
+      "word": "what",
+      "meaningZh": "什么",
+      "category": "C25",
+      "emoji": "❓",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_who",
+      "word": "who",
+      "meaningZh": "谁",
+      "category": "C14",
+      "emoji": "🙋",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_why",
+      "word": "why",
+      "meaningZh": "为什么",
+      "category": "C25",
+      "emoji": "🤔",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_how",
+      "word": "how",
+      "meaningZh": "怎样",
+      "category": "C25",
+      "emoji": "🤷",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_come",
+      "word": "come",
+      "meaningZh": "来",
+      "category": "C21",
+      "emoji": "➡️",
+      "vocabularyType": "story_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_some",
+      "word": "some",
+      "meaningZh": "一些",
+      "category": "C24",
+      "emoji": "🔹",
+      "vocabularyType": "story_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_once",
+      "word": "once",
+      "meaningZh": "一次",
+      "category": "C06",
+      "emoji": "1️⃣",
+      "vocabularyType": "story_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_little",
+      "word": "little",
+      "meaningZh": "小的",
+      "category": "C24",
+      "emoji": "🐣",
+      "vocabularyType": "story_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_again",
+      "word": "again",
+      "meaningZh": "再一次",
+      "category": "C07",
+      "emoji": "🔁",
+      "vocabularyType": "story_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_a",
+      "word": "a",
+      "meaningZh": "一个",
+      "category": "C26",
+      "emoji": "🔤",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_an",
+      "word": "an",
+      "meaningZh": "一个（元音前）",
+      "category": "C26",
+      "emoji": "🅰️",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_the",
+      "word": "the",
+      "meaningZh": "这个；那个",
+      "category": "C26",
+      "emoji": "🔤",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_and",
+      "word": "and",
+      "meaningZh": "和",
+      "category": "C26",
+      "emoji": "➕",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_is",
+      "word": "is",
+      "meaningZh": "是",
+      "category": "C26",
+      "emoji": "🟰",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_are",
+      "word": "are",
+      "meaningZh": "是",
+      "category": "C26",
+      "emoji": "🟣",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_am",
+      "word": "am",
+      "meaningZh": "是",
+      "category": "C26",
+      "emoji": "🙋",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_you",
+      "word": "you",
+      "meaningZh": "你",
+      "category": "C14",
+      "emoji": "👉",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_he",
+      "word": "he",
+      "meaningZh": "他",
+      "category": "C14",
+      "emoji": "👦",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_she",
+      "word": "she",
+      "meaningZh": "她",
+      "category": "C14",
+      "emoji": "👧",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_it",
+      "word": "it",
+      "meaningZh": "它",
+      "category": "C14",
+      "emoji": "💠",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_we",
+      "word": "we",
+      "meaningZh": "我们",
+      "category": "C14",
+      "emoji": "👥",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_my",
+      "word": "my",
+      "meaningZh": "我的",
+      "category": "C14",
+      "emoji": "🙋",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_your",
+      "word": "your",
+      "meaningZh": "你的",
+      "category": "C14",
+      "emoji": "🙋",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_her",
+      "word": "her",
+      "meaningZh": "她的",
+      "category": "C14",
+      "emoji": "👧",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_our",
+      "word": "our",
+      "meaningZh": "我们的",
+      "category": "C14",
+      "emoji": "👨‍👩‍👧",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_their",
+      "word": "their",
+      "meaningZh": "他们的",
+      "category": "C14",
+      "emoji": "👥",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_these",
+      "word": "these",
+      "meaningZh": "这些",
+      "category": "C25",
+      "emoji": "👇",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_those",
+      "word": "those",
+      "meaningZh": "那些",
+      "category": "C25",
+      "emoji": "👉",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_when",
+      "word": "when",
+      "meaningZh": "什么时候",
+      "category": "C07",
+      "emoji": "🕒",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_see",
+      "word": "see",
+      "meaningZh": "看见",
+      "category": "C21",
+      "emoji": "👀",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_like",
+      "word": "like",
+      "meaningZh": "喜欢",
+      "category": "C23",
+      "emoji": "❤️",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_go",
+      "word": "go",
+      "meaningZh": "去",
+      "category": "C21",
+      "emoji": "➡️",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_stand",
+      "word": "stand",
+      "meaningZh": "站立",
+      "category": "C21",
+      "emoji": "🧍",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_help",
+      "word": "help",
+      "meaningZh": "帮助",
+      "category": "C21",
+      "emoji": "🤝",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_will",
+      "word": "will",
+      "meaningZh": "将会",
+      "category": "C21",
+      "emoji": "🔮",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_do",
+      "word": "do",
+      "meaningZh": "做",
+      "category": "C21",
+      "emoji": "✔️",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_have",
+      "word": "have",
+      "meaningZh": "有",
+      "category": "C21",
+      "emoji": "👐",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_has",
+      "word": "has",
+      "meaningZh": "有",
+      "category": "C21",
+      "emoji": "👐",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_had",
+      "word": "had",
+      "meaningZh": "有（过去式）",
+      "category": "C21",
+      "emoji": "📜",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_be",
+      "word": "be",
+      "meaningZh": "是；成为",
+      "category": "C26",
+      "emoji": "⚪",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_been",
+      "word": "been",
+      "meaningZh": "是（过去分词）",
+      "category": "C26",
+      "emoji": "⏳",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_very",
+      "word": "very",
+      "meaningZh": "非常",
+      "category": "C24",
+      "emoji": "⭐",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_too",
+      "word": "too",
+      "meaningZh": "也；太",
+      "category": "C24",
+      "emoji": "➕",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_all",
+      "word": "all",
+      "meaningZh": "全部",
+      "category": "C24",
+      "emoji": "💯",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_many",
+      "word": "many",
+      "meaningZh": "许多",
+      "category": "C24",
+      "emoji": "🔢",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_good",
+      "word": "good",
+      "meaningZh": "好的",
+      "category": "C24",
+      "emoji": "👍",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_bad",
+      "word": "bad",
+      "meaningZh": "坏的",
+      "category": "C24",
+      "emoji": "👎",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_not",
+      "word": "not",
+      "meaningZh": "不",
+      "category": "C24",
+      "emoji": "🚫",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_at",
+      "word": "at",
+      "meaningZh": "在",
+      "category": "C25",
+      "emoji": "🎯",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_to",
+      "word": "to",
+      "meaningZh": "到；向",
+      "category": "C25",
+      "emoji": "👉",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_for",
+      "word": "for",
+      "meaningZh": "为了；给",
+      "category": "C25",
+      "emoji": "🎁",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_from",
+      "word": "from",
+      "meaningZh": "从",
+      "category": "C25",
+      "emoji": "⬅️",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_by",
+      "word": "by",
+      "meaningZh": "在旁边；通过",
+      "category": "C25",
+      "emoji": "🔗",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_of",
+      "word": "of",
+      "meaningZh": "……的",
+      "category": "C25",
+      "emoji": "🔗",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_or",
+      "word": "or",
+      "meaningZh": "或者",
+      "category": "C26",
+      "emoji": "🔀",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_but",
+      "word": "but",
+      "meaningZh": "但是",
+      "category": "C26",
+      "emoji": "↪️",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_if",
+      "word": "if",
+      "meaningZh": "如果",
+      "category": "C26",
+      "emoji": "❔",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_so",
+      "word": "so",
+      "meaningZh": "所以",
+      "category": "C26",
+      "emoji": "🔜",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    },
+    {
+      "id": "word_than",
+      "word": "than",
+      "meaningZh": "比",
+      "category": "C26",
+      "emoji": "⚖️",
+      "vocabularyType": "taught_sight_word",
+      "decodableAt": ""
+    }
+  ],
+  "knowledgePoints": [
+    {
+      "id": "kp:word.word_short",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 short",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_short"
+    },
+    {
+      "id": "kp:word.word_tall",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tall",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tall"
+    },
+    {
+      "id": "kp:word.word_fast",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fast",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_fast"
+    },
+    {
+      "id": "kp:word.word_slow",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 slow",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_slow"
+    },
+    {
+      "id": "kp:word.word_new",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 new",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_new"
+    },
+    {
+      "id": "kp:word.word_old",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 old",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_old"
+    },
+    {
+      "id": "kp:word.word_clean",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 clean",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_clean"
+    },
+    {
+      "id": "kp:word.word_dirty",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dirty",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_dirty"
+    },
+    {
+      "id": "kp:word.word_soft",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 soft",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_soft"
+    },
+    {
+      "id": "kp:word.word_hard",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hard",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_hard"
+    },
+    {
+      "id": "kp:word.word_in",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 in",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_in"
+    },
+    {
+      "id": "kp:word.word_on",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 on",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_on"
+    },
+    {
+      "id": "kp:word.word_under",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 under",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_under"
+    },
+    {
+      "id": "kp:word.word_behind",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 behind",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_behind"
+    },
+    {
+      "id": "kp:word.word_in_front_of",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 in front of",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_in_front_of"
+    },
+    {
+      "id": "kp:word.word_next_to",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 next to",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_next_to"
+    },
+    {
+      "id": "kp:word.word_between",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 between",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_between"
+    },
+    {
+      "id": "kp:word.word_up",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 up",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_up"
+    },
+    {
+      "id": "kp:word.word_down",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 down",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_down"
+    },
+    {
+      "id": "kp:word.word_here",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 here",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_here"
+    },
+    {
+      "id": "kp:word.word_there",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 there",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_there"
+    },
+    {
+      "id": "kp:word.word_class",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 class",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_class"
+    },
+    {
+      "id": "kp:word.word_lesson",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lesson",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_lesson"
+    },
+    {
+      "id": "kp:word.word_homework",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 homework",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_homework"
+    },
+    {
+      "id": "kp:word.word_test",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 test",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_test"
+    },
+    {
+      "id": "kp:word.word_library_book",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 library book",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_library_book"
+    },
+    {
+      "id": "kp:word.word_pencil_case",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pencil case",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_pencil_case"
+    },
+    {
+      "id": "kp:word.word_teacher_desk",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 teacher desk",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_teacher_desk"
+    },
+    {
+      "id": "kp:word.word_playtime",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 playtime",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_playtime"
+    },
+    {
+      "id": "kp:word.word_rule",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rule",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_rule"
+    },
+    {
+      "id": "kp:word.word_football",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 football",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_football"
+    },
+    {
+      "id": "kp:word.word_basketball",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 basketball",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_basketball"
+    },
+    {
+      "id": "kp:word.word_tennis",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tennis",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_tennis"
+    },
+    {
+      "id": "kp:word.word_baseball",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 baseball",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_baseball"
+    },
+    {
+      "id": "kp:word.word_volleyball",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 volleyball",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_volleyball"
+    },
+    {
+      "id": "kp:word.word_swimming",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 swimming",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_swimming"
+    },
+    {
+      "id": "kp:word.word_running",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 running",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_running"
+    },
+    {
+      "id": "kp:word.word_cycling",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cycling",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_cycling"
+    },
+    {
+      "id": "kp:word.word_skating",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 skating",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_skating"
+    },
+    {
+      "id": "kp:word.word_climbing",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 climbing",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_climbing"
+    },
+    {
+      "id": "kp:word.word_birthday",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 birthday",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_birthday"
+    },
+    {
+      "id": "kp:word.word_party",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 party",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_party"
+    },
+    {
+      "id": "kp:word.word_gift",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 gift",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_gift"
+    },
+    {
+      "id": "kp:word.word_candle",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 candle",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_candle"
+    },
+    {
+      "id": "kp:word.word_card",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 card",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_card"
+    },
+    {
+      "id": "kp:word.word_firework",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 firework",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_firework"
+    },
+    {
+      "id": "kp:word.word_dragon_boat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dragon boat",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_dragon_boat"
+    },
+    {
+      "id": "kp:word.word_mooncake",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mooncake",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_mooncake"
+    },
+    {
+      "id": "kp:word.word_christmas",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 Christmas",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_christmas"
+    },
+    {
+      "id": "kp:word.word_new_year",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 New Year",
+      "level": 0,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_new_year"
+    },
+    {
+      "id": "kp:word.word_bat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bat",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_bat"
+    },
+    {
+      "id": "kp:word.word_mat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mat",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_mat"
+    },
+    {
+      "id": "kp:word.word_fan",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fan",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_fan"
+    },
+    {
+      "id": "kp:word.word_can",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 can",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_can"
+    },
+    {
+      "id": "kp:word.word_man",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 man",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_man"
+    },
+    {
+      "id": "kp:word.word_tag",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tag",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_tag"
+    },
+    {
+      "id": "kp:word.word_mad",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mad",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_mad"
+    },
+    {
+      "id": "kp:word.word_tip",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tip",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_tip"
+    },
+    {
+      "id": "kp:word.word_dip",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dip",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_dip"
+    },
+    {
+      "id": "kp:word.word_dig",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dig",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_dig"
+    },
+    {
+      "id": "kp:word.word_lid",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lid",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_lid"
+    },
+    {
+      "id": "kp:word.word_hid",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hid",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_hid"
+    },
+    {
+      "id": "kp:word.word_bin",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bin",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_bin"
+    },
+    {
+      "id": "kp:word.word_fin",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fin",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_fin"
+    },
+    {
+      "id": "kp:word.word_win",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 win",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_win"
+    },
+    {
+      "id": "kp:word.word_peg",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 peg",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_peg"
+    },
+    {
+      "id": "kp:word.word_men",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 men",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_men"
+    },
+    {
+      "id": "kp:word.word_net",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 net",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_net"
+    },
+    {
+      "id": "kp:word.word_wet",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 wet",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_wet"
+    },
+    {
+      "id": "kp:word.word_jet",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 jet",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_jet"
+    },
+    {
+      "id": "kp:word.word_pet",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pet",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_pet"
+    },
+    {
+      "id": "kp:word.word_get",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 get",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_get"
+    },
+    {
+      "id": "kp:word.word_dot",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dot",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_dot"
+    },
+    {
+      "id": "kp:word.word_lot",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lot",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_lot"
+    },
+    {
+      "id": "kp:word.word_top",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 top",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_top"
+    },
+    {
+      "id": "kp:word.word_mop",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mop",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_mop"
+    },
+    {
+      "id": "kp:word.word_hop",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hop",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_hop"
+    },
+    {
+      "id": "kp:word.word_pop",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pop",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_pop"
+    },
+    {
+      "id": "kp:word.word_box",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 box",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_box"
+    },
+    {
+      "id": "kp:word.word_nod",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 nod",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_nod"
+    },
+    {
+      "id": "kp:word.word_rod",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rod",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_rod"
+    },
+    {
+      "id": "kp:word.word_cut",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 cut",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_cut"
+    },
+    {
+      "id": "kp:word.word_hut",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hut",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_hut"
+    },
+    {
+      "id": "kp:word.word_fun",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 fun",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_fun"
+    },
+    {
+      "id": "kp:word.word_gun",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 gun",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_gun"
+    },
+    {
+      "id": "kp:word.word_bun",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bun",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_bun"
+    },
+    {
+      "id": "kp:word.word_mud",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mud",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_mud"
+    },
+    {
+      "id": "kp:word.word_bug",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bug",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_bug"
+    },
+    {
+      "id": "kp:word.word_rug",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rug",
+      "level": 2,
+      "prerequisites": [
+        "kp:phonics.cvc"
+      ],
+      "checkpoint": false,
+      "refId": "word_rug"
+    },
+    {
+      "id": "kp:word.word_chop",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chop",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_chop"
+    },
+    {
+      "id": "kp:word.word_chin",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chin",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_chin"
+    },
+    {
+      "id": "kp:word.word_chess",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chess",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_chess"
+    },
+    {
+      "id": "kp:word.word_chest",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chest",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_chest"
+    },
+    {
+      "id": "kp:word.word_much",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 much",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_much"
+    },
+    {
+      "id": "kp:word.word_rich",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rich",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_rich"
+    },
+    {
+      "id": "kp:word.word_such",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 such",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_such"
+    },
+    {
+      "id": "kp:word.word_chat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 chat",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ch"
+      ],
+      "checkpoint": false,
+      "refId": "word_chat"
+    },
+    {
+      "id": "kp:word.word_dish",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 dish",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_dish"
+    },
+    {
+      "id": "kp:word.word_wish",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 wish",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_wish"
+    },
+    {
+      "id": "kp:word.word_wash",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 wash",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_wash"
+    },
+    {
+      "id": "kp:word.word_shell",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 shell",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh"
+      ],
+      "checkpoint": false,
+      "refId": "word_shell"
+    },
+    {
+      "id": "kp:word.word_brush",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 brush",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh"
+      ],
+      "checkpoint": false,
+      "refId": "word_brush"
+    },
+    {
+      "id": "kp:word.word_flash",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 flash",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh"
+      ],
+      "checkpoint": false,
+      "refId": "word_flash"
+    },
+    {
+      "id": "kp:word.word_crash",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 crash",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.sh"
+      ],
+      "checkpoint": false,
+      "refId": "word_crash"
+    },
+    {
+      "id": "kp:word.word_moth",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 moth",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_moth"
+    },
+    {
+      "id": "kp:word.word_math",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 math",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_math"
+    },
+    {
+      "id": "kp:word.word_this",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 this",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_this"
+    },
+    {
+      "id": "kp:word.word_that",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 that",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_that"
+    },
+    {
+      "id": "kp:word.word_then",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 then",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_then"
+    },
+    {
+      "id": "kp:word.word_them",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 them",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th"
+      ],
+      "checkpoint": false,
+      "refId": "word_them"
+    },
+    {
+      "id": "kp:word.word_with",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 with",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.th_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_with"
+    },
+    {
+      "id": "kp:word.word_wing",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 wing",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_wing"
+    },
+    {
+      "id": "kp:word.word_bang",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bang",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_bang"
+    },
+    {
+      "id": "kp:word.word_hang",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hang",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng"
+      ],
+      "checkpoint": false,
+      "refId": "word_hang"
+    },
+    {
+      "id": "kp:word.word_thing",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 thing",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng"
+      ],
+      "checkpoint": false,
+      "refId": "word_thing"
+    },
+    {
+      "id": "kp:word.word_spring",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 spring",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ng_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_spring"
+    },
+    {
+      "id": "kp:word.word_lock",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lock",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_lock"
+    },
+    {
+      "id": "kp:word.word_kick",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 kick",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_kick"
+    },
+    {
+      "id": "kp:word.word_pack",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pack",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck_words"
+      ],
+      "checkpoint": false,
+      "refId": "word_pack"
+    },
+    {
+      "id": "kp:word.word_neck",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 neck",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck"
+      ],
+      "checkpoint": false,
+      "refId": "word_neck"
+    },
+    {
+      "id": "kp:word.word_sick",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 sick",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck"
+      ],
+      "checkpoint": false,
+      "refId": "word_sick"
+    },
+    {
+      "id": "kp:word.word_pick",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 pick",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.ck"
+      ],
+      "checkpoint": false,
+      "refId": "word_pick"
+    },
+    {
+      "id": "kp:word.word_quit",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 quit",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.qu"
+      ],
+      "checkpoint": false,
+      "refId": "word_quit"
+    },
+    {
+      "id": "kp:word.word_squid",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 squid",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.qu"
+      ],
+      "checkpoint": false,
+      "refId": "word_squid"
+    },
+    {
+      "id": "kp:word.word_quest",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 quest",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.qu"
+      ],
+      "checkpoint": false,
+      "refId": "word_quest"
+    },
+    {
+      "id": "kp:word.word_liquid",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 liquid",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.digraph.qu"
+      ],
+      "checkpoint": false,
+      "refId": "word_liquid"
+    },
+    {
+      "id": "kp:word.word_step",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 step",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.blend"
+      ],
+      "checkpoint": false,
+      "refId": "word_step"
+    },
+    {
+      "id": "kp:word.word_trip",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 trip",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.blend"
+      ],
+      "checkpoint": false,
+      "refId": "word_trip"
+    },
+    {
+      "id": "kp:word.word_flag",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 flag",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.blend"
+      ],
+      "checkpoint": false,
+      "refId": "word_flag"
+    },
+    {
+      "id": "kp:word.word_spin",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 spin",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.blend"
+      ],
+      "checkpoint": false,
+      "refId": "word_spin"
+    },
+    {
+      "id": "kp:word.word_plan",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 plan",
+      "level": 3,
+      "prerequisites": [
+        "kp:phonics.blend"
+      ],
+      "checkpoint": false,
+      "refId": "word_plan"
+    },
+    {
+      "id": "kp:word.word_lake",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 lake",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "checkpoint": false,
+      "refId": "word_lake"
+    },
+    {
+      "id": "kp:word.word_game",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 game",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "checkpoint": false,
+      "refId": "word_game"
+    },
+    {
+      "id": "kp:word.word_make",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 make",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "checkpoint": false,
+      "refId": "word_make"
+    },
+    {
+      "id": "kp:word.word_late",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 late",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_a"
+      ],
+      "checkpoint": false,
+      "refId": "word_late"
+    },
+    {
+      "id": "kp:word.word_line",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 line",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_i"
+      ],
+      "checkpoint": false,
+      "refId": "word_line"
+    },
+    {
+      "id": "kp:word.word_time",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 time",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_i"
+      ],
+      "checkpoint": false,
+      "refId": "word_time"
+    },
+    {
+      "id": "kp:word.word_nice",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 nice",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_i"
+      ],
+      "checkpoint": false,
+      "refId": "word_nice"
+    },
+    {
+      "id": "kp:word.word_slide",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 slide",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_i"
+      ],
+      "checkpoint": false,
+      "refId": "word_slide"
+    },
+    {
+      "id": "kp:word.word_rope",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rope",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": false,
+      "refId": "word_rope"
+    },
+    {
+      "id": "kp:word.word_note",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 note",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": false,
+      "refId": "word_note"
+    },
+    {
+      "id": "kp:word.word_hole",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hole",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": false,
+      "refId": "word_hole"
+    },
+    {
+      "id": "kp:word.word_hope",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 hope",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_o"
+      ],
+      "checkpoint": false,
+      "refId": "word_hope"
+    },
+    {
+      "id": "kp:word.word_june",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 June",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": false,
+      "refId": "word_june"
+    },
+    {
+      "id": "kp:word.word_tune",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tune",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": false,
+      "refId": "word_tune"
+    },
+    {
+      "id": "kp:word.word_huge",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 huge",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": false,
+      "refId": "word_huge"
+    },
+    {
+      "id": "kp:word.word_mule",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 mule",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": false,
+      "refId": "word_mule"
+    },
+    {
+      "id": "kp:word.word_use",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 use",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.magic_e_u"
+      ],
+      "checkpoint": false,
+      "refId": "word_use"
+    },
+    {
+      "id": "kp:word.word_rain",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 rain",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.vowel_teams"
+      ],
+      "checkpoint": false,
+      "refId": "word_rain"
+    },
+    {
+      "id": "kp:word.word_tail",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 tail",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.vowel_teams"
+      ],
+      "checkpoint": false,
+      "refId": "word_tail"
+    },
+    {
+      "id": "kp:word.word_goat",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 goat",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.vowel_teams"
+      ],
+      "checkpoint": false,
+      "refId": "word_goat"
+    },
+    {
+      "id": "kp:word.word_feet",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 feet",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.vowel_teams"
+      ],
+      "checkpoint": false,
+      "refId": "word_feet"
+    },
+    {
+      "id": "kp:word.word_seed",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 seed",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.vowel_teams"
+      ],
+      "checkpoint": false,
+      "refId": "word_seed"
+    },
+    {
+      "id": "kp:word.word_girl",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 girl",
+      "level": 4,
+      "prerequisites": [
+        "kp:phonics.vowel_teams"
+      ],
+      "checkpoint": false,
+      "refId": "word_girl"
+    },
+    {
+      "id": "kp:word.word_said",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 said",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s6"
+      ],
+      "checkpoint": false,
+      "refId": "word_said"
+    },
+    {
+      "id": "kp:word.word_was",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 was",
+      "level": 5,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_was"
+    },
+    {
+      "id": "kp:word.word_they",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 they",
+      "level": 5,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_they"
+    },
+    {
+      "id": "kp:word.word_were",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 were",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s7"
+      ],
+      "checkpoint": false,
+      "refId": "word_were"
+    },
+    {
+      "id": "kp:word.word_where",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 where",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s7"
+      ],
+      "checkpoint": false,
+      "refId": "word_where"
+    },
+    {
+      "id": "kp:word.word_what",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 what",
+      "level": 5,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_what"
+    },
+    {
+      "id": "kp:word.word_who",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 who",
+      "level": 5,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_who"
+    },
+    {
+      "id": "kp:word.word_why",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 why",
+      "level": 5,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_why"
+    },
+    {
+      "id": "kp:word.word_how",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 how",
+      "level": 5,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_how"
+    },
+    {
+      "id": "kp:word.word_come",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 come",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s6"
+      ],
+      "checkpoint": false,
+      "refId": "word_come"
+    },
+    {
+      "id": "kp:word.word_some",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 some",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s8"
+      ],
+      "checkpoint": false,
+      "refId": "word_some"
+    },
+    {
+      "id": "kp:word.word_once",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 once",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s8"
+      ],
+      "checkpoint": false,
+      "refId": "word_once"
+    },
+    {
+      "id": "kp:word.word_little",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 little",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s5"
+      ],
+      "checkpoint": false,
+      "refId": "word_little"
+    },
+    {
+      "id": "kp:word.word_again",
+      "domain": "word",
+      "skill": "reading",
+      "title": "读懂 again",
+      "level": 5,
+      "prerequisites": [
+        "kp:story.s5"
+      ],
+      "checkpoint": false,
+      "refId": "word_again"
+    },
+    {
+      "id": "kp:word.word_a",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 a",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_a"
+    },
+    {
+      "id": "kp:word.word_an",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 an",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_an"
+    },
+    {
+      "id": "kp:word.word_the",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 the",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_the"
+    },
+    {
+      "id": "kp:word.word_and",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 and",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_and"
+    },
+    {
+      "id": "kp:word.word_is",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 is",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_is"
+    },
+    {
+      "id": "kp:word.word_are",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 are",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_are"
+    },
+    {
+      "id": "kp:word.word_am",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 am",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_am"
+    },
+    {
+      "id": "kp:word.word_you",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 you",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_you"
+    },
+    {
+      "id": "kp:word.word_he",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 he",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_he"
+    },
+    {
+      "id": "kp:word.word_she",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 she",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_she"
+    },
+    {
+      "id": "kp:word.word_it",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 it",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_it"
+    },
+    {
+      "id": "kp:word.word_we",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 we",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_we"
+    },
+    {
+      "id": "kp:word.word_my",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 my",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_my"
+    },
+    {
+      "id": "kp:word.word_your",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 your",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_your"
+    },
+    {
+      "id": "kp:word.word_her",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 her",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_her"
+    },
+    {
+      "id": "kp:word.word_our",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 our",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_our"
+    },
+    {
+      "id": "kp:word.word_their",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 their",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_their"
+    },
+    {
+      "id": "kp:word.word_these",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 these",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_these"
+    },
+    {
+      "id": "kp:word.word_those",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 those",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_those"
+    },
+    {
+      "id": "kp:word.word_when",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 when",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_when"
+    },
+    {
+      "id": "kp:word.word_see",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 see",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_see"
+    },
+    {
+      "id": "kp:word.word_like",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 like",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_like"
+    },
+    {
+      "id": "kp:word.word_go",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 go",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_go"
+    },
+    {
+      "id": "kp:word.word_stand",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 stand",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_stand"
+    },
+    {
+      "id": "kp:word.word_help",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 help",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_help"
+    },
+    {
+      "id": "kp:word.word_will",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 will",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_will"
+    },
+    {
+      "id": "kp:word.word_do",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 do",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_do"
+    },
+    {
+      "id": "kp:word.word_have",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 have",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_have"
+    },
+    {
+      "id": "kp:word.word_has",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 has",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_has"
+    },
+    {
+      "id": "kp:word.word_had",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 had",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_had"
+    },
+    {
+      "id": "kp:word.word_be",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 be",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_be"
+    },
+    {
+      "id": "kp:word.word_been",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 been",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_been"
+    },
+    {
+      "id": "kp:word.word_very",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 very",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_very"
+    },
+    {
+      "id": "kp:word.word_too",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 too",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_too"
+    },
+    {
+      "id": "kp:word.word_all",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 all",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_all"
+    },
+    {
+      "id": "kp:word.word_many",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 many",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_many"
+    },
+    {
+      "id": "kp:word.word_good",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 good",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_good"
+    },
+    {
+      "id": "kp:word.word_bad",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 bad",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_bad"
+    },
+    {
+      "id": "kp:word.word_not",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 not",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_not"
+    },
+    {
+      "id": "kp:word.word_at",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 at",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_at"
+    },
+    {
+      "id": "kp:word.word_to",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 to",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_to"
+    },
+    {
+      "id": "kp:word.word_for",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 for",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_for"
+    },
+    {
+      "id": "kp:word.word_from",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 from",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_from"
+    },
+    {
+      "id": "kp:word.word_by",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 by",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_by"
+    },
+    {
+      "id": "kp:word.word_of",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 of",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_of"
+    },
+    {
+      "id": "kp:word.word_or",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 or",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_or"
+    },
+    {
+      "id": "kp:word.word_but",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 but",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_but"
+    },
+    {
+      "id": "kp:word.word_if",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 if",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_if"
+    },
+    {
+      "id": "kp:word.word_so",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 so",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_so"
+    },
+    {
+      "id": "kp:word.word_than",
+      "domain": "word",
+      "skill": "listening",
+      "title": "听懂 than",
+      "level": 4,
+      "prerequisites": [],
+      "checkpoint": false,
+      "refId": "word_than"
+    }
+  ]
+}

@@ -89,6 +89,8 @@
   "copy.parent.entry.speakingD": { "en": "Parent marks, no recording", "zh": "家长标记 4 级 · 不录音", "reviewed": true },
   "copy.parent.entry.customWords": { "en": "My words", "zh": "自定义词", "reviewed": true },
   "copy.parent.entry.customWordsD": { "en": "Add & edit", "zh": "添加 / 编辑", "reviewed": true },
+  "copy.parent.entry.unlock": { "en": "Open units", "zh": "手动开放单元", "reviewed": true },
+  "copy.parent.entry.unlockD": { "en": "Parent override lock", "zh": "提前开放锁定内容", "reviewed": true },
   "copy.parent.entry.settings": { "en": "Settings", "zh": "学习设置", "reviewed": true },
   "copy.parent.entry.settingsD": { "en": "Time · contrast · motion", "zh": "时长 · 高对比 · 动画", "reviewed": true },
   "copy.parent.entry.backup": { "en": "Backup & restore", "zh": "备份与恢复", "reviewed": true },

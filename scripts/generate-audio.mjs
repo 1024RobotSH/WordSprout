@@ -20,14 +20,14 @@
  * 生成规则（PRD 12.5）：
  *   草稿预览：public/audio/{type}_{audioId}_{accent}_v{version}.wav（draft 状态即可播放）
  *   审核发布：加 --approve 时用 ffmpeg 转 m4a，并把该行状态改为 approved
- *   音素（phoneme）默认跳过：TTS 会把字母音读成字母名，需真人录制 26 个字母音
- *   （双口音共 52 条；命名同规则，wav 或 m4a 放入 public/audio 后手动置 approved）
+ *   音素（phoneme）同样由 Piper 生成：使用 Piper 的 `[[IPA]]` 音素输入（espeak 音素模式），
+ *   避免把字母读成字母名（如 letter_a 传入 [[æ]] → /æ/；双口音共 52 条）。
  *
  * 用法：
  *   node scripts/generate-audio.mjs [--provider=piper|edge] [--accent=en-US|en-GB]
- *     [--only=word_hello,word_bye] [--force] [--approve] [--with-phonemes] [--dry-run]
+ *     [--only=word_hello,letter_a] [--force] [--approve] [--dry-run]
  */
-import { spawnSync } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { basename, dirname, join } from 'node:path';
@@ -54,7 +54,6 @@ const only = opt('only', '')
   .filter(Boolean);
 const force = flag('force');
 const approve = flag('approve');
-const withPhonemes = flag('with-phonemes');
 const dryRun = flag('dry-run');
 
 const FFMPEG = process.env.FFMPEG_BIN || 'ffmpeg';
@@ -97,40 +96,53 @@ let skipped = 0;
 let failed = 0;
 let changed = false;
 
-const runTts = (row, rawPath) => {
+const runProcess = (cmd, args, input) =>
+  new Promise((resolve, reject) => {
+    const child = spawn(cmd, args, { stdio: [input == null ? 'ignore' : 'pipe', 'ignore', 'pipe'] });
+    let stderr = '';
+    child.stderr?.on('data', (chunk) => {
+      stderr += chunk.toString();
+    });
+    child.on('error', (err) => reject(new Error(`无法启动 ${cmd}：${err.message}`)));
+    child.on('close', (code) => {
+      if (code === 0) resolve();
+      else reject(new Error(stderr.trim().slice(0, 200) || `${cmd} 退出异常 (${code})`));
+    });
+    if (input != null) {
+      child.stdin?.write(input);
+      child.stdin?.end();
+    }
+  });
+
+const runTts = async (row, rawPath) => {
   if (provider === 'piper') {
     const model = models[row.accent];
     if (!model) throw new Error(`缺少 ${row.accent} 的 Piper 模型路径`);
-    const r = spawnSync(PIPER_BIN, ['--model', model, '--output_file', rawPath], {
-      input: row.text,
-      encoding: 'utf8',
-    });
-    if (r.error) throw new Error(`无法启动 piper（${PIPER_BIN}）：${r.error.message}`);
-    if (r.status !== 0) throw new Error((r.stderr || '').trim().slice(0, 200) || 'piper 退出异常');
+    // 音素行：用 [[IPA]] 音素输入，避免 TTS 把字母读成字母名
+    const isPhoneme = row.type === 'phoneme';
+    const ipa = String(row.ipa ?? '').replace(/\//g, '').trim();
+    const input = isPhoneme ? `[[${ipa}]]` : row.text;
+    const extra = isPhoneme ? ['--length-scale', '1.15'] : [];
+    await runProcess(PIPER_BIN, ['--model', model, '--output_file', rawPath, ...extra], input);
     return basename(model).replace(/\.onnx$/i, '');
+  }
+  if (row.type === 'phoneme') {
+    throw new Error('edge provider 不支持音素输入，请使用 --provider=piper');
   }
   // edge-tts 输出 mp3 到临时目录，再转 wav
   const mp3 = rawPath.replace(/\.wav$/i, '.mp3');
-  const r = spawnSync(EDGE_BIN, ['--voice', edgeVoices[row.accent], '--text', row.text, '--write-media', mp3], {
-    encoding: 'utf8',
-  });
-  if (r.error) throw new Error(`无法启动 edge-tts（${EDGE_BIN}）：${r.error.message}`);
-  if (r.status !== 0) throw new Error((r.stderr || '').trim().slice(0, 200) || 'edge-tts 退出异常');
+  await runProcess(EDGE_BIN, ['--voice', edgeVoices[row.accent], '--text', row.text, '--write-media', mp3]);
   if (!hasFfmpeg) throw new Error('edge-tts 需要 ffmpeg 转换为 wav，请先安装 ffmpeg');
-  const conv = spawnSync(FFMPEG, ['-y', '-loglevel', 'error', '-i', mp3, rawPath], { encoding: 'utf8' });
+  await runProcess(FFMPEG, ['-y', '-loglevel', 'error', '-i', mp3, rawPath]);
   rmSync(mp3, { force: true });
-  if (conv.status !== 0) throw new Error((conv.stderr || '').trim().slice(0, 200) || 'ffmpeg 转换失败');
   return edgeVoices[row.accent];
 };
 
+const pending = [];
 for (const row of data.scripts) {
   if (row.status === 'deprecated' || row.status === 'approved') continue;
   if (accentFilter && row.accent !== accentFilter) continue;
   if (only.length > 0 && !only.includes(row.audioId)) continue;
-  if (row.type === 'phoneme' && !withPhonemes) {
-    skipped++;
-    continue;
-  }
   const baseName = `${row.type}_${row.audioId}_${row.accent}_v${row.version}`;
   const wavPath = join(outDir, `${baseName}.wav`);
   const m4aPath = join(outDir, `${baseName}.m4a`);
@@ -142,40 +154,47 @@ for (const row of data.scripts) {
     skipped++;
     continue;
   }
-  try {
-    const rawPath = join(tmpDir, `${baseName}.wav`);
-    const voice = runTts(row, rawPath);
-    if (approve) {
-      if (!hasFfmpeg) throw new Error('--approve 需要 ffmpeg 转为 m4a，请先安装 ffmpeg');
-      const conv = spawnSync(FFMPEG, ['-y', '-loglevel', 'error', '-i', rawPath, '-c:a', 'aac', '-b:a', '128k', m4aPath], {
-        encoding: 'utf8',
-      });
-      rmSync(rawPath, { force: true });
-      if (conv.status !== 0) throw new Error((conv.stderr || '').trim().slice(0, 200) || 'ffmpeg 转 m4a 失败');
-      rmSync(wavPath, { force: true });
-      row.status = 'approved';
-      row.provider = provider;
-      row.voice = voice;
-      changed = true;
-    } else {
-      // 草稿预览：直接落到 public/audio 的 wav，前端 draft 态即可播放
-      writeFileSync(wavPath, readFileSync(rawPath));
-      rmSync(rawPath, { force: true });
-    }
-    generated++;
-    console.log(`[ok] ${baseName}.${approve ? 'm4a' : 'wav'}`);
-  } catch (e) {
-    failed++;
-    console.error(`[fail] ${baseName}: ${e instanceof Error ? e.message : String(e)}`);
-  }
+  pending.push(row);
 }
+
+const concurrency = Math.max(1, Number(process.env.AUDIO_CONCURRENCY || 4));
+let cursor = 0;
+const worker = async () => {
+  while (cursor < pending.length) {
+    const row = pending[cursor++];
+    const baseName = `${row.type}_${row.audioId}_${row.accent}_v${row.version}`;
+    const wavPath = join(outDir, `${baseName}.wav`);
+    const m4aPath = join(outDir, `${baseName}.m4a`);
+    try {
+      const rawPath = join(tmpDir, `${baseName}.wav`);
+      const voice = await runTts(row, rawPath);
+      if (approve) {
+        if (!hasFfmpeg) throw new Error('--approve 需要 ffmpeg 转为 m4a，请先安装 ffmpeg');
+        await runProcess(FFMPEG, ['-y', '-loglevel', 'error', '-i', rawPath, '-c:a', 'aac', '-b:a', '128k', m4aPath]);
+        rmSync(rawPath, { force: true });
+        rmSync(wavPath, { force: true });
+        row.status = 'approved';
+        row.provider = provider;
+        row.voice = voice;
+        changed = true;
+      } else {
+        // 草稿预览：直接落到 public/audio 的 wav，前端 draft 态即可播放
+        writeFileSync(wavPath, readFileSync(rawPath));
+        rmSync(rawPath, { force: true });
+      }
+      generated++;
+      console.log(`[ok] ${baseName}.${approve ? 'm4a' : 'wav'}`);
+    } catch (e) {
+      failed++;
+      console.error(`[fail] ${baseName}: ${e instanceof Error ? e.message : String(e)}`);
+    }
+  }
+};
+await Promise.all(Array.from({ length: Math.min(concurrency, pending.length) }, worker));
 
 if (changed) {
   writeFileSync(scriptsPath, `${JSON.stringify(data, null, 2)}\n`);
   console.log(`[audio] 已更新 audio-scripts.json（approved 行 ${data.scripts.filter((s) => s.status === 'approved').length} 条）`);
-}
-if (!withPhonemes && !only.length) {
-  console.log('[audio] 提示：phoneme 音素行已跳过，请用真人录制 26 个字母音（双口音共 52 条）后手动置为 approved（TTS 会把字母音读成字母名）');
 }
 console.log(`[audio] 完成：生成 ${generated}，跳过 ${skipped}，失败 ${failed}`);
 process.exitCode = failed > 0 ? 1 : 0;

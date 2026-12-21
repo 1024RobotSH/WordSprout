@@ -22,7 +22,7 @@ const profileRow = (id: string): BackupFile['profiles'][number] => ({
     id: `settings_${id}`, profileId: id, accent: 'en-US', volume: 0.8, sfxEnabled: true, animationsEnabled: true,
     captionsEnabled: true, zhAssist: 'initial', dailyReminderEnabled: true, studyReminderMinutes: 10,
     dailySoftLimitMinutes: 15, highContrast: false, longerResponseTime: false, rewardAnimations: true,
-    labelOnRetry: false, onboardingDone: false, openedUnits: [], updatedAt: 'x',
+    labelOnRetry: false, onboardingDone: false, openedUnits: [], openedLevels: [], updatedAt: 'x',
   },
   sessions: [], attempts: [], evidence: [], mastery: [], reviewSchedule: [], rewards: [],
 });

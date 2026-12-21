@@ -3,6 +3,7 @@
  * 与 validate:content CLI 共用 scripts/contentValidation.mjs。
  */
 import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
 import {
   checkAudioPairing,
   checkPrerequisiteIntegrity,
@@ -141,6 +142,27 @@ describe('GCODE_TYPE_MAP（PRD 5.2.1）', () => {
     expect(GCODE_TYPE_MAP.G01).toBe('listen_choose_image');
     expect(GCODE_TYPE_MAP.G07).toBe('word_builder');
     expect(GCODE_TYPE_MAP.G23).toBe('letter_trace');
+  });
+});
+
+describe('课程活动覆盖（Phase 6.6 新增题型已接入课程）', () => {
+  const curriculum = JSON.parse(
+    readFileSync(new URL('../src/data/curriculum/curriculum.json', import.meta.url), 'utf8'),
+  ) as { lessons: { activities: { gCode: string; type: string }[] }[] };
+  const used = new Map<string, string>();
+  for (const lesson of curriculum.lessons) {
+    for (const act of lesson.activities) used.set(act.gCode, act.type);
+  }
+
+  it.each([
+    ['G13', 'spot_difference'],
+    ['G14', 'story_sequence'],
+    ['G15', 'story_explorer'],
+    ['G18', 'word_hunt_plus'],
+    ['G21', 'word_chain'],
+    ['G22', 'role_play'],
+  ])('%s 至少被一节课程引用且 type 映射正确', (gCode, type) => {
+    expect(used.get(gCode)).toBe(type);
   });
 });
 

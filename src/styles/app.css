@@ -2484,7 +2484,18 @@ body.hc .gate-card {
   border: 3px solid var(--ink-700);
 }
 
-/* ================= 减少动态效果（系统设置 prefers-reduced-motion） ================= */
+/* ================= 故事页场景图（G15，Twemoji + SVG 拼装） ================= */
+.story-scene {
+  display: block;
+  width: min(100%, 320px);
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 6px 16px rgba(31, 58, 46, 0.12);
+}
+
+/* ================= 减少动态效果（系统设置 prefers-reduced-motion / 设置项 animationsEnabled） ================= */
 @media (prefers-reduced-motion: reduce) {
   *,
   *:before,
@@ -2492,4 +2503,17 @@ body.hc .gate-card {
     animation: none !important;
     transition: none !important;
   }
+}
+body.reduce-motion *,
+body.reduce-motion *:before,
+body.reduce-motion *:after {
+  animation: none !important;
+  transition: none !important;
+}
+body.captions-off .prompt-sub {
+  display: none;
+}
+.reward-anim-off .bob,
+.reward-anim-off .result-card {
+  animation: none !important;
 }
