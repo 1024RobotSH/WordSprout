@@ -11493,6 +11493,846 @@
       "version": 1,
       "provider": "piper",
       "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g14_l3_1_1",
+      "type": "story",
+      "text": "A ship sails on the sea. A fish swims to the ship. The ship stops at the shop.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g14_l3_1_1",
+      "type": "story",
+      "text": "A ship sails on the sea. A fish swims to the ship. The ship stops at the shop.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g14_l3_4_1",
+      "type": "story",
+      "text": "A king sits on his big chair. He finds a ring on the floor. The king sings a happy song.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g14_l3_4_1",
+      "type": "story",
+      "text": "A king sits on his big chair. He finds a ring on the floor. The king sings a happy song.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g14_l3_7_1",
+      "type": "story",
+      "text": "A frog hops down the road. A crab waves from the sand. The crab holds up a stop sign.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g14_l3_7_1",
+      "type": "story",
+      "text": "A frog hops down the road. A crab waves from the sand. The crab holds up a stop sign.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g14_l5_1_1",
+      "type": "story",
+      "text": "A little duck sits by the pond. A green frog hops into the pond. Splash! The duck swims with the frog.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g14_l5_1_1",
+      "type": "story",
+      "text": "A little duck sits by the pond. A green frog hops into the pond. Splash! The duck swims with the frog.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g14_l5_3_1",
+      "type": "story",
+      "text": "A kid rides a bike to the park. She sees a kite in the sky. She has a big smile.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g14_l5_3_1",
+      "type": "story",
+      "text": "A kid rides a bike to the park. She sees a kite in the sky. She has a big smile.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g14_l5_1_2",
+      "type": "story",
+      "text": "A little seed rests in the mud. The sun shines and the rain falls. A pretty flower opens.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g14_l5_1_2",
+      "type": "story",
+      "text": "A little seed rests in the mud. The sun shines and the rain falls. A pretty flower opens.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g14_l5_3_2",
+      "type": "story",
+      "text": "A dog looks for his bone. He looks under the bed. The dog finds his bone.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g14_l5_3_2",
+      "type": "story",
+      "text": "A dog looks for his bone. He looks under the bed. The dog finds his bone.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l3-1-1_p1",
+      "type": "story",
+      "text": "A ship sails on the sea.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l3-1-1_p1",
+      "type": "story",
+      "text": "A ship sails on the sea.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l3-1-1_p2",
+      "type": "story",
+      "text": "A fish swims to the ship.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l3-1-1_p2",
+      "type": "story",
+      "text": "A fish swims to the ship.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l3-1-1_p3",
+      "type": "story",
+      "text": "The ship stops at the shop.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l3-1-1_p3",
+      "type": "story",
+      "text": "The ship stops at the shop.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-1_p1",
+      "type": "story",
+      "text": "A little duck sits by the pond.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-1_p1",
+      "type": "story",
+      "text": "A little duck sits by the pond.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-1_p2",
+      "type": "story",
+      "text": "A green frog hops into the pond.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-1_p2",
+      "type": "story",
+      "text": "A green frog hops into the pond.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-1_p3",
+      "type": "story",
+      "text": "Splash! The duck swims with the frog.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-1_p3",
+      "type": "story",
+      "text": "Splash! The duck swims with the frog.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-1_p4",
+      "type": "story",
+      "text": "They play all day. What fun!",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-1_p4",
+      "type": "story",
+      "text": "They play all day. What fun!",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-1_p1",
+      "type": "story",
+      "text": "The king likes to bake.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-1_p1",
+      "type": "story",
+      "text": "The king likes to bake.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-1_p2",
+      "type": "story",
+      "text": "He makes a cake for the queen.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-1_p2",
+      "type": "story",
+      "text": "He makes a cake for the queen.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-1_p3",
+      "type": "story",
+      "text": "The cake is hot and yummy.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-1_p3",
+      "type": "story",
+      "text": "The cake is hot and yummy.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-1_p4",
+      "type": "story",
+      "text": "The queen is happy. Thank you, King!",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-1_p4",
+      "type": "story",
+      "text": "The queen is happy. Thank you, King!",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-1_p1",
+      "type": "story",
+      "text": "A kid rides a bike to the park.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-1_p1",
+      "type": "story",
+      "text": "A kid rides a bike to the park.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-1_p2",
+      "type": "story",
+      "text": "She sees a kite in the sky.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-1_p2",
+      "type": "story",
+      "text": "She sees a kite in the sky.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-1_p3",
+      "type": "story",
+      "text": "A dog runs with her. It is fun!",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-1_p3",
+      "type": "story",
+      "text": "A dog runs with her. It is fun!",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-1_p4",
+      "type": "story",
+      "text": "The kid has a big smile.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-1_p4",
+      "type": "story",
+      "text": "The kid has a big smile.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-1_p1",
+      "type": "story",
+      "text": "A little dog walks and walks. It is tired.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-1_p1",
+      "type": "story",
+      "text": "A little dog walks and walks. It is tired.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-1_p2",
+      "type": "story",
+      "text": "It sees a kid in the garden.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-1_p2",
+      "type": "story",
+      "text": "It sees a kid in the garden.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-1_p3",
+      "type": "story",
+      "text": "The kid pats the dog. The dog is not sad.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-1_p3",
+      "type": "story",
+      "text": "The kid pats the dog. The dog is not sad.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-1_p4",
+      "type": "story",
+      "text": "The dog is home. It is happy!",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-1_p4",
+      "type": "story",
+      "text": "The dog is home. It is happy!",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-2_p1",
+      "type": "story",
+      "text": "A little seed rests in the mud.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-2_p1",
+      "type": "story",
+      "text": "A little seed rests in the mud.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-2_p2",
+      "type": "story",
+      "text": "The sun shines and the rain falls.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-2_p2",
+      "type": "story",
+      "text": "The sun shines and the rain falls.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-2_p3",
+      "type": "story",
+      "text": "A green shoot pushes up. It grows and grows.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-2_p3",
+      "type": "story",
+      "text": "A green shoot pushes up. It grows and grows.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-2_p4",
+      "type": "story",
+      "text": "Little leaves open again and again. What a pretty flower!",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-1-2_p4",
+      "type": "story",
+      "text": "Little leaves open again and again. What a pretty flower!",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-2_p1",
+      "type": "story",
+      "text": "A little cat sits by the gate.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-2_p1",
+      "type": "story",
+      "text": "A little cat sits by the gate.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-2_p2",
+      "type": "story",
+      "text": "The cat is sad. 'Come home,' said Mum.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-2_p2",
+      "type": "story",
+      "text": "The cat is sad. 'Come home,' said Mum.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-2_p3",
+      "type": "story",
+      "text": "The cat runs to Mum. 'Here I am!' said the cat.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-2_p3",
+      "type": "story",
+      "text": "The cat runs to Mum. 'Here I am!' said the cat.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-2_p4",
+      "type": "story",
+      "text": "Mum and the cat smile. They play in the sun.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-2-2_p4",
+      "type": "story",
+      "text": "Mum and the cat smile. They play in the sun.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-2_p1",
+      "type": "story",
+      "text": "A dog looks for his bone. Where is it?",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-2_p1",
+      "type": "story",
+      "text": "A dog looks for his bone. Where is it?",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-2_p2",
+      "type": "story",
+      "text": "He looks under the bed. He looks by the door.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-2_p2",
+      "type": "story",
+      "text": "He looks under the bed. He looks by the door.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-2_p3",
+      "type": "story",
+      "text": "The kids were in the garden. They had a bone.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-2_p3",
+      "type": "story",
+      "text": "The kids were in the garden. They had a bone.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-2_p4",
+      "type": "story",
+      "text": "The dog runs to the kids. 'Here is my bone!'",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-3-2_p4",
+      "type": "story",
+      "text": "The dog runs to the kids. 'Here is my bone!'",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-2_p1",
+      "type": "story",
+      "text": "Once, a little bird sat in the snow.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-2_p1",
+      "type": "story",
+      "text": "Once, a little bird sat in the snow.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-2_p2",
+      "type": "story",
+      "text": "A kid gives her some seeds.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-2_p2",
+      "type": "story",
+      "text": "A kid gives her some seeds.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-2_p3",
+      "type": "story",
+      "text": "'Thank you!' said the bird. She eats the seeds.",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-2_p3",
+      "type": "story",
+      "text": "'Thank you!' said the bird. She eats the seeds.",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-2_p4",
+      "type": "story",
+      "text": "The bird sings. Once again, she is happy!",
+      "accent": "en-US",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_US-amy-medium"
+    },
+    {
+      "audioId": "story_g15_l5-4-2_p4",
+      "type": "story",
+      "text": "The bird sings. Once again, she is happy!",
+      "accent": "en-GB",
+      "status": "approved",
+      "version": 1,
+      "provider": "piper",
+      "voice": "en_GB-alan-medium"
     }
   ]
 }

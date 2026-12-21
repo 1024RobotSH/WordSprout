@@ -13,6 +13,7 @@ import type {
   LevelSummary,
   Unit,
   VocabularyItem,
+  ZhAssist,
 } from '@/data/entities';
 
 export const course: Course = curriculumJson as unknown as Course;
@@ -57,6 +58,11 @@ export function getKnowledgePoint(id: string): KnowledgePoint | undefined {
 
 export function getKnowledgePointTitle(id: string): string {
   return getKnowledgePoint(id)?.title ?? id;
+}
+
+/** 课程标题本地化：按语言设置只显示中文或英文一组，不并排显示双语 */
+export function localizedTitle(item: { title: string; titleZh?: string }, zhAssist: ZhAssist = 'initial'): string {
+  return zhAssist === 'off' ? item.title : (item.titleZh ?? item.title);
 }
 
 /** 知识点 → 词汇（用于课程详情展示目标词） */

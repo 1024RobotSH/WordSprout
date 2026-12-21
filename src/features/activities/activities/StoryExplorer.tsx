@@ -8,8 +8,14 @@ import { useState } from 'react';
 import { Button } from '@/components/ui';
 import { t } from '@/services/copy';
 import { useToast } from '@/components/Toast';
+import { audioManager } from '@/services/audio/AudioManager';
 import { resolveImageSrc } from '@/services/imageAssets';
 import type { ActivityComponentProps } from '../ActivityRenderer';
+
+/** G15 故事页音频 ID：按课程与页码定位（与 audio-scripts.json 中的 story 条目一致） */
+function storyPageAudioId(lessonId: string, pageIndex: number): string {
+  return `story_g15_${lessonId}_p${pageIndex + 1}`;
+}
 
 interface Page {
   emoji: string;
@@ -30,6 +36,16 @@ export function StoryExplorer({ activity, api }: ActivityComponentProps) {
   const [index, setIndex] = useState(0);
   const lastPage = index >= pages.length - 1;
   const page = pages[Math.min(index, Math.max(pages.length - 1, 0))];
+
+  const playPage = (pageIndex: number) => {
+    void audioManager.play(storyPageAudioId(activity.lessonId, pageIndex), api.accent);
+  };
+
+  const nextPage = () => {
+    const nextIndex = Math.min(index + 1, pages.length - 1);
+    setIndex(nextIndex);
+    playPage(nextIndex);
+  };
 
   const tapOption = (option: string) => {
     if (!question) return;
@@ -55,13 +71,18 @@ export function StoryExplorer({ activity, api }: ActivityComponentProps) {
           );
         })()}
         <div style={{ fontSize: 24, fontWeight: 700, lineHeight: 1.5, marginTop: 8 }}>{page?.text ?? ''}</div>
+        <div style={{ marginTop: 10 }}>
+          <Button variant="ghost" size="sm" onClick={() => playPage(index)}>
+            🔊 {t('copy.activity.g15Listen', undefined, zh)}
+          </Button>
+        </div>
         <div className="evi" style={{ marginTop: 8 }}>
           {index + 1} / {Math.max(pages.length, 1)}
         </div>
       </div>
       {!lastPage && (
         <div style={{ textAlign: 'center' }}>
-          <Button size="sm" onClick={() => setIndex((i) => i + 1)}>
+          <Button size="sm" onClick={nextPage}>
             {t('copy.activity.g15Next', undefined, zh)}
           </Button>
         </div>

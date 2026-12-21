@@ -4,16 +4,17 @@
  * 复习入口不受锁定影响。
  */
 import { useEffect, useMemo, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { AppBar } from '@/components/AppBar';
 import { Button, Modal } from '@/components/ui';
 import { SproutBuddy } from '@/components/SproutBuddy';
 import { TabBar } from '@/components/TabBar';
 import { t } from '@/services/copy';
 import { useToast } from '@/components/Toast';
-import { course, getLessonsOfUnit, getUnitsOfLevel } from '@/services/courseData';
+import { course, getLessonsOfUnit, getUnitsOfLevel, localizedTitle } from '@/services/courseData';
 import {
   findNextLesson,
+  getLessonStatus,
   getLevelStatus,
   getUnitStatus,
   type UnlockContext,
@@ -24,7 +25,8 @@ import { db } from '@/services/storage/db';
 import type { LearningSession } from '@/data/entities';
 
 type View = { kind: 'levels' } | { kind: 'units'; level: number } | { kind: 'lessons'; unitId: string };
-type LockTarget = { kind: 'level'; level: number } | { kind: 'unit'; unitId: string };
+type LockTarget = { kind: 'level'; level: number } | { kind: 'unit'; unitId: string } | { kind: 'lesson'; lessonId: string };
+type MapNavState = { view?: 'lessons'; unitId?: string } | null;
 
 const unitEmoji: Record<number, string> = {
   1: '👋', 2: '🪑', 3: '🎨', 4: '🔢', 5: '🐾', 6: '👨‍👩‍👧', 7: '🖐️', 8: '🍎',
@@ -32,11 +34,15 @@ const unitEmoji: Record<number, string> = {
 
 export function MapPage() {
   const navigate = useNavigate();
+  const location = useLocation();
   const { show } = useToast();
   const { profile, settings, ready } = useApp();
   const [completedLessonIds, setCompletedLessonIds] = useState<Set<string>>(new Set());
   const [masteryStates, setMasteryStates] = useState<CheckpointMastery[]>([]);
-  const [view, setView] = useState<View>({ kind: 'levels' });
+  const [view, setView] = useState<View>(() => {
+    const st = location.state as MapNavState;
+    return st?.view === 'lessons' && st.unitId ? { kind: 'lessons', unitId: st.unitId } : { kind: 'levels' };
+  });
   const [lockTarget, setLockTarget] = useState<LockTarget | null>(null);
 
   useEffect(() => {
@@ -84,11 +90,14 @@ export function MapPage() {
   const nextLesson = findNextLesson(levels, units, lessons, ctx);
   const currentLevel = nextLesson ? nextLesson.level : 0;
 
+  const zh = settings?.zhAssist;
+  const viewLevel = view.kind === 'units' ? course.levels.find((l) => l.level === view.level) : undefined;
+  const viewUnit = view.kind === 'lessons' ? course.units.find((u) => u.id === view.unitId) : undefined;
   const title = view.kind === 'levels'
-    ? t('copy.map.title', undefined, settings?.zhAssist)
+    ? t('copy.map.title', undefined, zh)
     : view.kind === 'units'
-      ? `${course.levels.find((l) => l.level === view.level)?.titleZh ?? ''} · ${t('copy.map.unitsTitle', undefined, settings?.zhAssist)}`
-      : (course.units.find((u) => u.id === view.unitId)?.titleZh ?? '');
+      ? `${viewLevel ? localizedTitle(viewLevel, zh) : ''} · ${t('copy.map.unitsTitle', undefined, zh)}`
+      : (viewUnit ? localizedTitle(viewUnit, zh) : '');
 
   const back = () => {
     if (view.kind === 'lessons') {
@@ -128,7 +137,7 @@ export function MapPage() {
                       if (status === 'locked') {
                         setLockTarget({ kind: 'level', level: level.level });
                       } else if (status === 'coming') {
-                        show(t('copy.common.comingSoon', { name: level.titleZh }, settings?.zhAssist));
+                        show(t('copy.common.comingSoon', { name: localizedTitle(level, zh) }, zh));
                       } else {
                         setView({ kind: 'units', level: level.level });
                       }
@@ -138,12 +147,12 @@ export function MapPage() {
                       {status === 'done' ? '✓' : status === 'locked' ? '🔒' : status === 'coming' ? '⏳' : level.emoji}
                     </div>
                     <div className="level-info">
-                      <div className="lt">{level.titleZh} · {level.title}</div>
-                      <div className="ld">{level.description}</div>
+                      <div className="lt">{localizedTitle(level, zh)}</div>
+                      {zh !== 'off' && <div className="ld">{level.description}</div>}
                       <div className="level-prog">
                         <i
                           style={{
-                            width: `${status === 'done' ? 100 : levelProgress(level, units, completedLessonIds)}%`,
+                            width: `${levelProgress(level, units, completedLessonIds)}%`,
                             background: status === 'done' ? 'var(--green-500)' : status === 'current' ? 'var(--orange-500)' : 'var(--locked-bg)',
                           }}
                         />
@@ -169,8 +178,8 @@ export function MapPage() {
               <div className="map-hero">
                 <span aria-hidden="true" style={{ fontSize: 40 }}>🌱</span>
                 <div>
-                  <b>{course.levels.find((l) => l.level === view.level)?.titleZh}</b>
-                  <span>{course.levels.find((l) => l.level === view.level)?.description}</span>
+                  <b>{viewLevel ? localizedTitle(viewLevel, zh) : ''}</b>
+                  <span>{zh === 'off' ? '' : (viewLevel?.description ?? '')}</span>
                 </div>
               </div>
               {getUnitsOfLevel(view.level).map((unit) => {
@@ -182,11 +191,11 @@ export function MapPage() {
                     className="level-row"
                     onClick={() => (status === 'locked' ? setLockTarget({ kind: 'unit', unitId: unit.id }) : setView({ kind: 'lessons', unitId: unit.id }))}
                   >
-                    <div className={`level-node ${status === 'done' ? 'done' : status === 'locked' ? 'lock' : status === 'current' ? 'now' : ''}`}>
-                      {status === 'done' ? '✓' : status === 'locked' ? '🔒' : unitEmoji[unit.order] ?? '📚'}
+                    <div className={`level-node ${status === 'done' ? 'done' : status === 'locked' || status === 'upcoming' ? 'lock' : status === 'current' ? 'now' : ''}`}>
+                      {status === 'done' ? '✓' : status === 'locked' || status === 'upcoming' ? '🔒' : unitEmoji[unit.order] ?? '📚'}
                     </div>
                     <div className="level-info">
-                      <div className="lt">{unit.titleZh} · {unit.title}</div>
+                      <div className="lt">{localizedTitle(unit, zh)}</div>
                       <div className="ld">
                         {t('copy.map.lessonsUnit', { n: unit.lessonIds.length }, settings?.zhAssist)}
                         {doneCount > 0 ? ` · ${doneCount}/${unit.lessonIds.length}` : ''}
@@ -198,8 +207,8 @@ export function MapPage() {
                         : status === 'current'
                           ? t('copy.map.unitNow', undefined, settings?.zhAssist)
                           : status === 'upcoming'
-                            ? t('copy.map.unitUpcoming', undefined, settings?.zhAssist)
-                            : t('copy.map.unitLocked', undefined, settings?.zhAssist)}
+                            ? `🔒 ${t('copy.map.unitUpcoming', undefined, settings?.zhAssist)}`
+                            : `🔒 ${t('copy.map.unitLocked', undefined, settings?.zhAssist)}`}
                     </span>
                   </button>
                 );
@@ -211,9 +220,21 @@ export function MapPage() {
             <>
               {getLessonsOfUnit(view.unitId).map((lesson) => {
                 const done = completedLessonIds.has(lesson.lessonId);
+                const status = viewUnit ? getLessonStatus(lesson, viewUnit, units, levels, ctx) : 'locked';
+                const locked = !done && (status === 'locked' || status === 'upcoming');
                 return (
-                  <button key={lesson.lessonId} className="level-row" onClick={() => navigate(`/lesson/${lesson.lessonId}`)}>
-                    <div className={`level-node ${done ? 'done' : 'now'}`}>{done ? '✓' : lesson.order}</div>
+                  <button
+                    key={lesson.lessonId}
+                    className="level-row"
+                    onClick={() =>
+                      locked
+                        ? setLockTarget({ kind: 'lesson', lessonId: lesson.lessonId })
+                        : navigate(`/lesson/${lesson.lessonId}`)
+                    }
+                  >
+                    <div className={`level-node ${done ? 'done' : locked ? 'lock' : 'now'}`}>
+                      {done ? '✓' : locked ? '🔒' : lesson.order}
+                    </div>
                     <div className="level-info">
                       <div className="lt">{lesson.title}</div>
                       <div className="ld">
@@ -221,8 +242,12 @@ export function MapPage() {
                         {t('copy.map.objectivesCount', { n: lesson.learningObjectives.length }, settings?.zhAssist)}
                       </div>
                     </div>
-                    <span className={`level-badge ${done ? 'chip' : 'chip orange'}`}>
-                      {done ? t('copy.map.done', undefined, settings?.zhAssist) : t('copy.map.continue', undefined, settings?.zhAssist)}
+                    <span className={`level-badge ${done || locked ? 'chip' : 'chip orange'}`}>
+                      {done
+                        ? t('copy.map.done', undefined, settings?.zhAssist)
+                        : locked
+                          ? `🔒 ${t('copy.map.unitLocked', undefined, settings?.zhAssist)}`
+                          : t('copy.map.continue', undefined, settings?.zhAssist)}
                     </span>
                   </button>
                 );
@@ -243,13 +268,26 @@ export function MapPage() {
               settings?.zhAssist,
             );
           }
+          if (lockTarget.kind === 'lesson') {
+            const lesson = course.lessons.find((l) => l.lessonId === lockTarget.lessonId);
+            const lessonUnit = lesson ? course.units.find((u) => u.id === lesson.unitId) : undefined;
+            const idx = lesson && lessonUnit ? lessonUnit.lessonIds.indexOf(lesson.lessonId) : -1;
+            const prevLesson = lessonUnit && idx > 0
+              ? course.lessons.find((l) => l.lessonId === lessonUnit.lessonIds[idx - 1])
+              : undefined;
+            return t(
+              'copy.lock.lessonBody',
+              { lesson: lesson?.title ?? '', prev: prevLesson?.title ?? '' },
+              settings?.zhAssist,
+            );
+          }
           const unit = course.units.find((u) => u.id === lockTarget.unitId);
           const levelUnits = unit ? getUnitsOfLevel(unit.level) : [];
           const prevUnit = unit ? levelUnits.find((u) => u.order === unit.order - 1) : undefined;
           return t(
             'copy.lock.unitBody',
-            { unit: unit?.titleZh ?? '', prev: prevUnit?.titleZh ?? '' },
-            settings?.zhAssist,
+            { unit: unit ? localizedTitle(unit, zh) : '', prev: prevUnit ? localizedTitle(prevUnit, zh) : '' },
+            zh,
           );
         })();
         return (

@@ -63,7 +63,7 @@ export function CompletionPage() {
   }
 
   const goAgain = () => navigate(`/lesson/${lesson.lessonId}/play`);
-  const goHome = () => navigate('/home');
+  const goLessons = () => navigate('/map', { state: { view: 'lessons', unitId: lesson.unitId } });
 
   return (
     <div className={`screen complete ${settings?.rewardAnimations === false ? 'reward-anim-off' : ''}`}>
@@ -110,8 +110,8 @@ export function CompletionPage() {
               <ParentTip text={lesson.parentTip} mini />
               <div style={{ display: 'flex', gap: 14, marginTop: 22, justifyContent: 'center', flexWrap: 'wrap' }}>
                 <Button onClick={goAgain}>{t('copy.complete.learnAgain', undefined, settings?.zhAssist)}</Button>
-                <Button variant="ghost" onClick={goHome}>
-                  {t('copy.complete.home', undefined, settings?.zhAssist)}
+                <Button variant="ghost" onClick={goLessons}>
+                  {t('copy.complete.lessons', undefined, settings?.zhAssist)}
                 </Button>
               </div>
             </div>

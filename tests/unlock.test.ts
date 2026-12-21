@@ -25,7 +25,10 @@ const ctxOf = (completed: string[], extra: Partial<UnlockContext> = {}): UnlockC
 
 const unit = (id: string) => units.find((u) => u.id === id)!;
 const level = (n: number) => levels.find((l) => l.level === n)!;
-const l0LessonIds = units.filter((u) => u.level === 0).flatMap((u) => u.lessonIds);
+// 主线课程（不含词汇拓展单元，拓展单元不参与 Level 完成判定）
+const l0LessonIds = units
+  .filter((u) => u.level === 0 && !u.id.startsWith('u-ext-'))
+  .flatMap((u) => u.lessonIds);
 
 describe('isUnitUnlocked（完成前一单元即解锁）', () => {
   it('未完成任何课程：Unit 0.1 默认解锁，Unit 0.2 锁定', () => {

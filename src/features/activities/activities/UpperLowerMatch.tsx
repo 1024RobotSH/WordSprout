@@ -9,15 +9,14 @@ import { useState } from 'react';
 import { Button } from '@/components/ui';
 import { t } from '@/services/copy';
 import type { ActivityComponentProps } from '../ActivityRenderer';
+import { shuffledLowerOrder, type LetterPair } from './upperLowerOrder';
 
-interface Pair {
-  upper: string;
-  lower: string;
-}
+type Pair = LetterPair;
 
 export function UpperLowerMatch({ activity, api }: ActivityComponentProps) {
   const zh = api.zhAssist;
   const pairs = (activity.config.pairs as Pair[] | undefined) ?? [];
+  const [lowerOrder] = useState<Pair[]>(() => shuffledLowerOrder(pairs));
   const [selected, setSelected] = useState<string | null>(null);
   const [matched, setMatched] = useState<Set<string>>(new Set());
   const [flashWrong, setFlashWrong] = useState<string | null>(null);
@@ -64,7 +63,7 @@ export function UpperLowerMatch({ activity, api }: ActivityComponentProps) {
           ))}
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-          {pairs.map((p) => (
+          {lowerOrder.map((p) => (
             <button
               key={p.lower}
               className={`letter-tile sm ${matched.has(p.upper) ? 'matched' : ''}`}

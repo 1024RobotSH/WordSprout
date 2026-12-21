@@ -11,7 +11,7 @@ import { SproutBuddy } from '@/components/SproutBuddy';
 import { TabBar } from '@/components/TabBar';
 import { useToast } from '@/components/Toast';
 import { t } from '@/services/copy';
-import { course, getLesson, getLessonWords, getUnit } from '@/services/courseData';
+import { course, getLesson, getLessonWords, getUnit, localizedTitle } from '@/services/courseData';
 import { buildDailyPlan, type DailyPlan } from '@/services/plan/dailyPlan';
 import { useApp } from '@/services/storage/AppContext';
 import { db } from '@/services/storage/db';
@@ -56,9 +56,15 @@ export function HomePage() {
       const rewards = await db.rewards.where('profileId').equals(profile.id).toArray();
       const stars = rewards.filter((r) => r.type === 'star').reduce((sum, r) => sum + starValue(r.reason), 0);
       const evidence = await db.evidence.where('profileId').equals(profile.id).toArray();
-      const collectedWords = new Set(
+      const collectedWordKps = new Set(
         evidence.filter((e) => e.knowledgePointId.startsWith('kp:word.')).map((e) => e.knowledgePointId),
-      ).size;
+      );
+      // 与单词宝箱口径一致：完成课程即收集该课全部词汇
+      for (const lesson of course.lessons) {
+        if (!completedLessonIds.has(lesson.lessonId)) continue;
+        for (const wordId of lesson.vocabulary) collectedWordKps.add(`kp:word.${wordId}`);
+      }
+      const collectedWords = collectedWordKps.size;
       const now = new Date();
       const dayKey = localDayKey(now);
       const isToday = (iso: string) => localDayKey(new Date(iso)) === dayKey;
@@ -184,7 +190,7 @@ export function HomePage() {
               </div>
               <div className="sub">
                 {targetUnit && targetLesson
-                  ? t('copy.home.continueSub', { unit: targetUnit.titleZh, lesson: targetLesson.title }, settings?.zhAssist)
+                  ? t('copy.home.continueSub', { unit: localizedTitle(targetUnit, settings?.zhAssist), lesson: targetLesson.title }, settings?.zhAssist)
                   : t('copy.home.continueFirstSub', undefined, settings?.zhAssist)}
               </div>
               {targetWords.length > 0 && (

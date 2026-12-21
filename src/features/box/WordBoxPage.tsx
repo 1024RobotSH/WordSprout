@@ -9,6 +9,7 @@ import { AppBar } from '@/components/AppBar';
 import { TabBar } from '@/components/TabBar';
 import { Button, PicFrame } from '@/components/ui';
 import vocabJson from '@/data/curriculum/vocabulary.json';
+import { course } from '@/services/courseData';
 import { useApp } from '@/services/storage/AppContext';
 import { db } from '@/services/storage/db';
 import { loadCustomWords, type CustomWord } from '@/services/customWords';
@@ -52,10 +53,24 @@ export function WordBoxPage() {
     if (!profile) return;
     let cancelled = false;
     void (async () => {
-      const evidence = await db.evidence.where('profileId').equals(profile.id).toArray();
-      const words = await loadCustomWords(profile.id);
+      const [evidence, sessions, words] = await Promise.all([
+        db.evidence.where('profileId').equals(profile.id).toArray(),
+        db.sessions
+          .where('profileId')
+          .equals(profile.id)
+          .and((s) => s.completed === true)
+          .toArray(),
+        loadCustomWords(profile.id),
+      ]);
       if (!cancelled) {
-        setCollected(new Set(evidence.map((e) => e.knowledgePointId)));
+        const collectedIds = new Set(evidence.map((e) => e.knowledgePointId));
+        // 完成课程即视为接触并收集了该课全部词汇（含未单独做活动的拓展词）
+        const completedLessons = new Set(sessions.map((s) => s.lessonId));
+        for (const lesson of course.lessons) {
+          if (!completedLessons.has(lesson.lessonId)) continue;
+          for (const wordId of lesson.vocabulary) collectedIds.add(`kp:word.${wordId}`);
+        }
+        setCollected(collectedIds);
         setCustom(words);
       }
     })();
@@ -161,7 +176,7 @@ export function WordBoxPage() {
                               <div className="word-box-lock" aria-hidden="true">🔒</div>
                             )}
                             <div className="word-box-word">{w.word}</div>
-                            <div className="word-box-meaning">{isCollected ? (zh ? w.meaningZh : '') : '待探索'}</div>
+                            <div className="word-box-meaning">{isCollected ? (zh ? w.meaningZh : '') : '🔒 待探索'}</div>
                           </div>
                         );
                       })}

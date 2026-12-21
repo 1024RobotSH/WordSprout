@@ -13,31 +13,59 @@ const nowIso = () => new Date().toISOString();
 /** 单次写入的学习时长上限（防止挂机/异常长停留把统计撑大） */
 const MAX_STUDY_FLUSH_MS = 60 * 60_000;
 
-/** 找到当前档案该课的未完成会话（无则创建） */
-export async function ensureSession(profileId: string, lessonId: string): Promise<LearningSession> {
-  const latest = await db.sessions
+/** 同一档案同一课程的并发初始化合并（避免 StrictMode 双执行/快速连点重复建会话） */
+const pendingEnsure = new Map<string, Promise<LearningSession>>();
+
+async function findLatestUnfinishedSession(profileId: string, lessonId: string): Promise<LearningSession | undefined> {
+  const rows = await db.sessions
     .where('profileId')
     .equals(profileId)
     .and((s) => s.lessonId === lessonId && s.completed === false)
-    .reverse()
-    .sortBy('updatedAt');
-  const valid = latest.find((s) => s.courseVersion === course.version);
+    .toArray();
+  rows.sort((a, b) => String(b.updatedAt ?? '').localeCompare(String(a.updatedAt ?? '')));
+  return rows.find((s) => s.courseVersion === course.version);
+}
+
+async function createOrReuseSession(profileId: string, lessonId: string): Promise<LearningSession> {
+  const valid = await findLatestUnfinishedSession(profileId, lessonId);
   if (valid) return valid;
 
+  const now = new Date();
+  const iso = now.toISOString();
   const session: LearningSession = {
-    id: `session_${profileId}_${lessonId}_${Date.now()}`,
+    // 加随机后缀：即使同一毫秒并发创建也不会撞主键
+    id: `session_${profileId}_${lessonId}_${now.getTime()}_${Math.random().toString(36).slice(2, 8)}`,
     lessonId,
     courseVersion: course.version,
     profileId,
-    startedAt: nowIso(),
+    startedAt: iso,
     endedAt: null,
     completed: false,
     resumePoint: null,
     studyByDay: {},
-    updatedAt: nowIso(),
+    updatedAt: iso,
   };
-  await db.sessions.add(session);
-  return session;
+  try {
+    await db.sessions.add(session);
+    return session;
+  } catch (err) {
+    // 极端并发（如多标签页同时进入同一课）撞主键时，回退读取已创建的会话
+    const fallback = await findLatestUnfinishedSession(profileId, lessonId);
+    if (fallback) return fallback;
+    throw err;
+  }
+}
+
+/** 找到当前档案该课的未完成会话（无则创建）；并发调用共享同一个 Promise */
+export function ensureSession(profileId: string, lessonId: string): Promise<LearningSession> {
+  const key = `${profileId}::${lessonId}`;
+  const pending = pendingEnsure.get(key);
+  if (pending) return pending;
+  const task = createOrReuseSession(profileId, lessonId).finally(() => {
+    pendingEnsure.delete(key);
+  });
+  pendingEnsure.set(key, task);
+  return task;
 }
 
 /** 累加本次前台学习时长（按本地自然日归档；由播放器在切后台/离开/完成时调用） */

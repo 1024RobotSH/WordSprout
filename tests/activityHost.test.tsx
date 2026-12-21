@@ -136,6 +136,31 @@ describe('ActivityHost（G08 声音拆分主流程）', () => {
     expect(screen.getByText('You counted the sounds!')).toBeTruthy();
   });
 
+  it('数多了再确认 → 温和提示且不提前结束；清空重数正确后证据不独立', async () => {
+    const writeEvidence = vi.fn().mockResolvedValue({});
+    renderG08(writeEvidence);
+
+    const tap = screen.getByText('👆 一个音');
+    fireEvent.click(tap);
+    fireEvent.click(tap);
+    fireEvent.click(tap);
+    fireEvent.click(tap); // 第 4 次点击不会被立刻拦截，由「数好了」统一判定
+    expect(writeEvidence).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByText('数好了 🌟'));
+    expect(screen.getByText('没有这么多音哦，再听一听')).toBeTruthy();
+    expect(writeEvidence).not.toHaveBeenCalled();
+
+    fireEvent.click(screen.getByText('清空'));
+    fireEvent.click(tap);
+    fireEvent.click(tap);
+    fireEvent.click(tap);
+    fireEvent.click(screen.getByText('数好了 🌟'));
+    await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
+    const input = writeEvidence.mock.calls[0][0];
+    expect(input.evaluation.result).toBe('correct');
+    expect(input.evaluation.independent).toBe(false);
+  });
+
   it('数少就确认 → 温和提示 + 记录明细；补满后再确认 → 证据不独立', async () => {
     const writeEvidence = vi.fn().mockResolvedValue({});
     renderG08(writeEvidence);
@@ -451,6 +476,12 @@ describe('ActivityHost（P0 补齐题型主流程）', () => {
         type: 'story_sequence',
         primarySkill: 'reading',
         config: {
+          storyAudio: 'story_g14_l3_1_1',
+          story: [
+            { emoji: '🥚', text: 'An egg rests in the nest.' },
+            { emoji: '🐣', text: 'A chick pecks out of the egg.' },
+            { emoji: '🐔', text: 'The chick grows into a hen.' },
+          ],
           tiles: [
             { emoji: '🥚', label: 'egg', order: 1 },
             { emoji: '🐣', label: 'chick', order: 2 },
@@ -460,6 +491,12 @@ describe('ActivityHost（P0 补齐题型主流程）', () => {
       }),
       writeEvidence,
     );
+    expect(screen.getByText(/An egg rests in the nest/)).toBeTruthy();
+    expect(screen.getByText(/听故事/)).toBeTruthy();
+    const optionLabels = Array.from(document.querySelectorAll('button.opt')).map((b) =>
+      ['egg', 'chick', 'hen'].find((l) => (b.textContent ?? '').includes(l)),
+    );
+    expect(optionLabels).not.toEqual(['egg', 'chick', 'hen']);
     for (const label of ['egg', 'chick', 'hen']) {
       const btn = Array.from(document.querySelectorAll('button.opt')).find(
         (b) => !(b as HTMLButtonElement).disabled && (b.textContent ?? '').includes(label),
@@ -482,6 +519,7 @@ describe('ActivityHost（P0 补齐题型主流程）', () => {
       }),
       writeEvidence,
     );
+    expect(screen.getByText(/听这一页/)).toBeTruthy();
     fireEvent.click(screen.getByText('我读完啦 🌟'));
     await waitFor(() => expect(writeEvidence).toHaveBeenCalledTimes(1));
     expect(writeEvidence.mock.calls[0][0].evaluation.independent).toBe(true);
@@ -500,6 +538,9 @@ describe('ActivityHost（P0 补齐题型主流程）', () => {
       }),
       writeEvidence,
     );
+    // 明确展示要寻找的目标词，避免孩子不知道要找什么
+    expect(screen.getByText('cat')).toBeTruthy();
+    expect(screen.getByText('dog')).toBeTruthy();
     const opts = document.querySelectorAll('button.opt');
     fireEvent.click(opts[0]);
     fireEvent.click(opts[1]);

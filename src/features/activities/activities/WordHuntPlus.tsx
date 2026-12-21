@@ -8,6 +8,7 @@ import { useState } from 'react';
 import { Button, PicFrame } from '@/components/ui';
 import { t } from '@/services/copy';
 import { useToast } from '@/components/Toast';
+import { audioManager } from '@/services/audio/AudioManager';
 import { getVocabularyByImage } from '@/services/courseData';
 import type { ActivityComponentProps } from '../ActivityRenderer';
 
@@ -33,6 +34,24 @@ export function WordHuntPlus({ activity, api }: ActivityComponentProps) {
     <>
       <div className="prompt">{t('copy.activity.g18Prompt', undefined, zh)}</div>
       <div className="prompt-sub">{t('copy.activity.g18Sub', undefined, zh)}</div>
+      <div className="target-words">
+        {targets.map((imageId) => {
+          const vocab = getVocabularyByImage(imageId);
+          const isFound = found.includes(imageId);
+          return (
+            <button
+              key={imageId}
+              className={`target-word ${isFound ? 'found' : ''}`}
+              onClick={() => void audioManager.play(vocab?.audio ?? imageId, api.accent)}
+            >
+              <span aria-hidden="true">🔊</span>
+              <span>{vocab?.word ?? imageId}</span>
+              {zh && vocab?.meaningZh && <span className="zh">{vocab.meaningZh}</span>}
+              {isFound && <span aria-hidden="true">✅</span>}
+            </button>
+          );
+        })}
+      </div>
       <div className="opt-grid c3" style={{ gap: 12 }}>
         {options.map((imageId) => {
           const vocab = getVocabularyByImage(imageId);

@@ -67,7 +67,7 @@ export function WordBuilder({ activity, api, target }: ActivityComponentProps) {
         {graphemes.map((_, i) => (
           <div
             key={i}
-            className={`letter-tile slot sm ${filled[i] ? '' : 'empty'} ${flashIndex === i ? 'wrong' : ''}`}
+            className={`letter-tile slot sm ${filled[i] ? 'filled' : 'empty'} ${flashIndex === i ? 'wrong' : ''}`}
             style={flashIndex === i ? { borderColor: 'var(--gentle-error)' } : undefined}
           >
             {filled[i] ?? '?'}

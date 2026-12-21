@@ -2,18 +2,20 @@
  * G08 声音拆分 sound_boxes（PRD 5.2.1 / 3.4 音素分解，Elkonin 声音格点击版）
  * 配置：targetWord、soundCount、phonemeAudioIds[]（各音素音频，如 [letter_s, letter_i, letter_t]）
  * 交互（点击为主路径）：
- * - 听单词 → 每听到一个音点一下「👆 一个音」，格子逐一点亮
- * - 点超了（> soundCount）→ 温和提示 + 记录错误明细（判定不独立）
- * - 提前确认（< soundCount）→ 温和提示再听 + 记录错误明细
- * - 数满后出现每个音的播放按钮（音素示范），确认 → 正确反馈层
+ * - 听单词 → 每听到一个音点一下「👆 一个音」，自己决定数到几个（不预先显示答案格数）
+ * - 点「数好了」时判定：少于或多于目标音数 → 温和提示 + 记录错误明细（判定不独立）
+ * - 数对后确认 → 正确反馈层；答错后给出每个音的播放按钮作为提示
  */
-import { useRef, useState } from 'react';
+import { useState } from 'react';
 import { Button, PicFrame } from '@/components/ui';
 import { t } from '@/services/copy';
 import { useToast } from '@/components/Toast';
 import { audioManager } from '@/services/audio/AudioManager';
 import { getVocabularyByWord } from '@/services/courseData';
 import type { ActivityComponentProps } from '../ActivityRenderer';
+
+/** 最多可点的次数上限（与答案无关，避免提前暴露目标音数） */
+const MAX_TAPS = 6;
 
 export function SoundBoxes({ activity, api, target }: ActivityComponentProps) {
   const { show } = useToast();
@@ -24,25 +26,13 @@ export function SoundBoxes({ activity, api, target }: ActivityComponentProps) {
   const vocab = getVocabularyByWord(targetWord);
 
   const [filled, setFilled] = useState(0);
-  const [flash, setFlash] = useState(false);
-  // ref 计数：连续快速点击时状态闭包会过期，ref 同步更新保证点超判定正确
-  const filledRef = useRef(0);
+  const [showPhonemes, setShowPhonemes] = useState(false);
 
   const tapSound = () => {
-    if (filledRef.current >= soundCount) {
-      // 点超：温和提示 + 记录明细（不结束题目）
-      api.recordMistake('extra');
-      setFlash(true);
-      show(t('copy.activity.g08Extra', undefined, zh));
-      window.setTimeout(() => setFlash(false), 600);
-      return;
-    }
-    filledRef.current += 1;
-    setFilled(filledRef.current);
+    setFilled((n) => Math.min(MAX_TAPS, n + 1));
   };
 
   const clear = () => {
-    filledRef.current = 0;
     setFilled(0);
   };
 
@@ -50,13 +40,19 @@ export function SoundBoxes({ activity, api, target }: ActivityComponentProps) {
     if (filled < soundCount) {
       // 数少了：温和提示再听 + 记录明细（不结束题目）
       api.recordMistake('too-few');
+      setShowPhonemes(true);
       show(t('copy.activity.g08TooFew', undefined, zh));
+      return;
+    }
+    if (filled > soundCount) {
+      // 数多了：温和提示再听 + 记录明细（不结束题目）
+      api.recordMistake('extra');
+      setShowPhonemes(true);
+      show(t('copy.activity.g08Extra', undefined, zh));
       return;
     }
     api.confirmCorrect();
   };
-
-  const full = filled === soundCount;
 
   return (
     <>
@@ -65,22 +61,31 @@ export function SoundBoxes({ activity, api, target }: ActivityComponentProps) {
       <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 6 }}>
         <PicFrame emoji={vocab?.emoji ?? target.emoji ?? '🔤'} imageId={vocab?.image ?? target.imageId} className="inline" />
       </div>
-      <div style={{ textAlign: 'center', marginBottom: 14 }}>
+      <div style={{ textAlign: 'center', marginBottom: 10 }}>
         <Button size="sm" onClick={api.playPrompt} disabled={api.phase !== 'answering' && api.phase !== 'retry' && api.phase !== 'hint2'}>
           🔊 {t('copy.activity.listenAgain', undefined, zh)}
         </Button>
       </div>
 
-      <div className="word-slots" style={flash ? { border: 'none' } : undefined}>
-        {Array.from({ length: soundCount }, (_, i) => (
-          <div key={i} className={`letter-tile slot sm ${i < filled ? '' : 'empty'}`} style={flash && i === soundCount - 1 ? { borderColor: 'var(--gentle-error)' } : undefined}>
-            {i < filled ? '●' : '?'}
-          </div>
-        ))}
+      <div className="sound-dots" role="status" aria-live="polite" aria-label={`已数 ${filled} 个音`}>
+        {filled === 0 ? (
+          <span className="sound-dots-empty">{t('copy.activity.g08TapHint', undefined, zh)}</span>
+        ) : (
+          Array.from({ length: filled }, (_, i) => (
+            <span key={i} className="sound-dot">
+              {i + 1}
+            </span>
+          ))
+        )}
       </div>
 
-      <div style={{ display: 'flex', gap: 22, justifyContent: 'center', marginTop: 20, flexWrap: 'wrap', alignItems: 'center' }}>
-        <button className="letter-tile sm" style={{ fontSize: 22 }} onClick={tapSound} disabled={full || api.phase !== 'answering'}>
+      <div style={{ display: 'flex', gap: 22, justifyContent: 'center', marginTop: 12, flexWrap: 'wrap', alignItems: 'center' }}>
+        <button
+          className="letter-tile sm"
+          style={{ fontSize: 22 }}
+          onClick={tapSound}
+          disabled={filled >= MAX_TAPS || api.phase !== 'answering'}
+        >
           {t('copy.activity.g08Tap', undefined, zh)}
         </button>
         <Button variant="ghost" size="sm" onClick={clear} disabled={filled === 0}>
@@ -91,7 +96,7 @@ export function SoundBoxes({ activity, api, target }: ActivityComponentProps) {
         </Button>
       </div>
 
-      {full && (
+      {showPhonemes && phonemeAudioIds.length > 0 && (
         <div style={{ textAlign: 'center', marginTop: 16 }}>
           <div style={{ fontSize: 16, fontWeight: 700, color: 'var(--ink-500)', marginBottom: 8 }}>
             {t('copy.activity.g08EachSound', undefined, zh)}

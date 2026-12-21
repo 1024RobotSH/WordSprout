@@ -51,6 +51,11 @@ export interface LessonMeta {
   order: number;
 }
 
+/** 词汇拓展单元（独立于主线课程，不参与 Level 完成判定，避免影响已有进度与解锁） */
+export function isExtensionUnit(unit: Pick<UnitMeta, 'id'>): boolean {
+  return unit.id.startsWith('u-ext-');
+}
+
 /** 该 Unit 的检查点是否通过（或已被家长手动开放） */
 export function isUnitCheckpointPassed(unit: UnitMeta, ctx: UnlockContext): boolean {
   if (ctx.openedUnits.includes(unit.id)) return true;
@@ -73,9 +78,11 @@ export function hasLevelContent(level: LevelMeta, units: readonly UnitMeta[]): b
   return units.some((u) => u.level === level.level && u.lessonIds.length > 0);
 }
 
-/** Level 是否全部课程已完成（无课程的 Level 不视为完成，避免误解锁） */
+/** Level 是否全部课程已完成（仅统计主线单元；无课程的 Level 不视为完成，避免误解锁） */
 export function isLevelCompleted(level: LevelMeta, units: readonly UnitMeta[], ctx: UnlockContext): boolean {
-  const lessonIds = units.filter((u) => u.level === level.level).flatMap((u) => u.lessonIds);
+  const lessonIds = units
+    .filter((u) => u.level === level.level && !isExtensionUnit(u))
+    .flatMap((u) => u.lessonIds);
   return lessonIds.length > 0 && lessonIds.every((id) => ctx.completedLessonIds.has(id));
 }
 
@@ -164,30 +171,39 @@ export function getLevelStatus(
   ctx: UnlockContext,
 ): LevelStatus {
   if (!hasLevelContent(level, units)) return 'coming';
-  if (isLevelCompleted(level, units, ctx)) return 'done';
+  if (isLevelCompleted(level, units, ctx)) {
+    // 主线完成但词汇拓展未完成时仍显示“继续”，让新内容在地图上可见
+    const allLessonIds = units.filter((u) => u.level === level.level).flatMap((u) => u.lessonIds);
+    const allDone = allLessonIds.length > 0 && allLessonIds.every((id) => ctx.completedLessonIds.has(id));
+    if (allDone) return 'done';
+    return isLevelUnlocked(level, levels, units, ctx) ? 'current' : 'locked';
+  }
   return isLevelUnlocked(level, levels, units, ctx) ? 'current' : 'locked';
 }
 
-/** 当前学习路径上第一个“已解锁且未完成”的 lesson（PRD 7.6 规则 2） */
+/** 当前学习路径上第一个“已解锁且未完成”的 lesson（PRD 7.6 规则 2；优先主线课程，全部主线完成后才推荐词汇拓展） */
 export function findNextLesson(
   levels: readonly LevelMeta[],
   units: readonly UnitMeta[],
   lessons: readonly LessonMeta[],
   ctx: UnlockContext,
 ): LessonMeta | null {
-  for (const level of [...levels].sort((a, b) => a.level - b.level)) {
-    if (!isLevelUnlocked(level, levels, units, ctx)) continue;
-    for (const unit of units
-      .filter((u) => u.level === level.level)
-      .sort((a, b) => a.order - b.order)) {
-      if (!isUnitUnlocked(unit, units, levels, ctx)) continue;
-      for (const lessonId of unit.lessonIds) {
-        const lesson = lessons.find((l) => l.lessonId === lessonId);
-        if (!lesson) continue;
-        if (ctx.completedLessonIds.has(lesson.lessonId)) continue;
-        return lesson;
+  const scan = (extension: boolean): LessonMeta | null => {
+    for (const level of [...levels].sort((a, b) => a.level - b.level)) {
+      if (!isLevelUnlocked(level, levels, units, ctx)) continue;
+      for (const unit of units
+        .filter((u) => u.level === level.level && isExtensionUnit(u) === extension)
+        .sort((a, b) => a.order - b.order)) {
+        if (!isUnitUnlocked(unit, units, levels, ctx)) continue;
+        for (const lessonId of unit.lessonIds) {
+          const lesson = lessons.find((l) => l.lessonId === lessonId);
+          if (!lesson) continue;
+          if (ctx.completedLessonIds.has(lesson.lessonId)) continue;
+          return lesson;
+        }
       }
     }
-  }
-  return null;
+    return null;
+  };
+  return scan(false) ?? scan(true);
 }
